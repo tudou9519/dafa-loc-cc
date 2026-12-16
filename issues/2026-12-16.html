@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>创刊号：决策模型开源潮 + 1亿 Token 免费额度扎堆 · 大发 AI 免费情报站</title><meta name="description" content="今天最热的免费线有两条：一是「决策模型」成新赛道，NVIDIA 把 8B 决策模型开源权重免费放出，Google 的 Gemini Decision 2 在 AI Studio 有免费原型层；二是免费额度继续内卷，Inception 新户送 1 亿 Token、七牛云实名后每日 1 亿 Token、联通云 Coding Plan 免费名额先到先得。国内工具党看 WorkBuddy 限免延到 12-31、TRAE 每月 500 积分。">
+<meta property="og:title" content="创刊号：决策模型开源潮 + 1亿 Token 免费额度扎堆 · 大发 AI 免费情报站"><meta property="og:description" content="今天最热的免费线有两条：一是「决策模型」成新赛道，NVIDIA 把 8B 决策模型开源权重免费放出，Google 的 Gemini Decision 2 在 AI Studio 有免费原型层；二是免费额度继续内卷，Inception 新户送 1 亿 Token、七牛云实名后每日 1 亿 Token、联通云 Coding Plan 免费名额先到先得。国内工具党看 WorkBuddy 限免延到 12-31、TRAE 每月 500 积分。">
+<style>:root{--acc:#d92b1f;--bg:#fff8f0;--card:#ffffff;--glow:rgba(255,140,40,.35);--grad:linear-gradient(135deg,#e63a1e,#f59e0b);--head:rgba(255,248,240,.88);--hot:#e8760a;--ink:#23150a;--line:#f3ddc8;--mut:#7a5c48;--tagbg:#fff0e2;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:var(--head);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;box-shadow:0 8px 24px var(--glow)}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--acc)}
+.hero{padding:64px 0 34px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.55;pointer-events:none}
+.kicker{display:inline-block;padding:4px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:999px;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:20px 0 14px}
+h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:760px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:140px}
+.stat b{display:block;font-size:26px;color:var(--acc)}
+.stat span{font-size:13px;color:var(--mut)}
+.issue-head{margin:44px 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.issue-head h2{font-size:28px;margin:0}
+.date{color:var(--mut);font-size:15px}
+.intro{color:var(--mut);max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .top{display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;padding:3px 11px;border-radius:999px;background:var(--tagbg);color:var(--acc);font-weight:700;letter-spacing:1px}
+.hot{margin-left:auto;font-size:13px;color:var(--hot);font-weight:800}
+.card h3{margin:0;font-size:19px;line-height:1.45}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.meta{font-size:14px;background:var(--tagbg);border-radius:12px;padding:10px 14px}
+.meta b{color:var(--acc)}
+.foot{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.go{margin-left:auto;background:var(--grad);color:#fff;padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.go:hover{opacity:.88}
+.archive{margin:30px 0 60px;display:grid;gap:12px}
+.arc{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.arc:hover{border-color:var(--acc)}
+.arc .d{color:var(--acc);font-weight:800;white-space:nowrap}
+.arc .t{font-weight:700}
+.arc .n{margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:56px}
+.note{background:var(--tagbg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--mut);font-size:14px;margin:26px 0}
+@media(max-width:640px){.nav nav{gap:12px;font-size:14px}.hero{padding:42px 0 22px}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark">发</span>大发 AI 免费情报站</a>
+<nav><a href="../index.html">今日一期</a><a href="../archive.html">往期归档</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<section class="wrap">
+<div class="issue-head"><h2>创刊号：决策模型开源潮 + 1亿 Token 免费额度扎堆</h2><span class="date">2026-12-16 · 第 1 期 · 12 条</span></div>
+<p class="intro">今天最热的免费线有两条：一是「决策模型」成新赛道，NVIDIA 把 8B 决策模型开源权重免费放出，Google 的 Gemini Decision 2 在 AI Studio 有免费原型层；二是免费额度继续内卷，Inception 新户送 1 亿 Token、七牛云实名后每日 1 亿 Token、联通云 Coding Plan 免费名额先到先得。国内工具党看 WorkBuddy 限免延到 12-31、TRAE 每月 500 积分。</p>
+<div class="grid"><article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★★</span></div>
+<h3>1. NVIDIA Nemotron 3.5 Decision：8B 决策模型开源权重免费下载</h3><p>12 月 15 日发布，NVIDIA 首个开源决策模型。不生成文本，而是对给定选项返回概率，专为 Agent 流水线里的快速分类、路由、安全检查设计。8.49B 参数、128K 上下文，NVFP4 与 BF16 两种权重，OpenMDW 1.1 许可可商用，可用自己的数据后训练。</p>
+<div class="meta"><b>免费内容：</b> Hugging Face 免费下载权重，可商用；也可经 OpenRouter 等 API 调用</div>
+<div class="foot"><span>来源：The AI Driver&#x27;s Course（12-16）</span><a class="go" href="https://www.aidriverscourse.com/news/nvidia-releases-nemotron-3-5-decision-an-8b" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★★★</span></div>
+<h3>2. Google Gemini Decision 2：AI Studio 免费原型层可用</h3><p>12 月 15 日发布的多模态决策模型，一次前向打分文本/图像/音频/视频/PDF，256K 上下文，延迟 120–170ms，Artificial Analysis 决策指数并列第一。正式价 $0.10/百万输入 Token、输出免费，AI Studio 提供无成本原型层先试。</p>
+<div class="meta"><b>免费内容：</b> Google AI Studio 免费原型额度；输出 Token 不收费</div>
+<div class="foot"><span>来源：Atlasnote AI Daily（12-16）</span><a class="go" href="https://www.atlasnote.ai/en/brief/2026-12-16-daily" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源工具</span><span class="hot">热度 ★★★★</span></div>
+<h3>3. Sakana Code + Fugu Max v2：编程 Agent 开源</h3><p>Sakana AI 12 月 15 日开源 Sakana Code 编程 Agent（Apache 2.0），默认搭载 Fugu Max v2 多模型编排引擎，可在开源/闭源/自定义模型间路由。想研究多模型调度实现的可以直接拉代码。</p>
+<div class="meta"><b>免费内容：</b> 代码 Apache 2.0 免费；Fugu Max v2 API 为付费（$1/$4.5 每百万 Token）</div>
+<div class="foot"><span>来源：Atlasnote AI Daily（12-16）</span><a class="go" href="https://www.atlasnote.ai/en/brief/2026-12-16-daily" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新户赠额</span><span class="hot">热度 ★★★★★</span></div>
+<h3>4. Inception Mercury 3：新账户送 1 亿 Token</h3><p>扩散式大模型 Mercury 3，1M 上下文、单次最多输出 131K Token。每个新账户一次性赠 1 亿 Token（全模型共享），无需绑支付方式；上线期 API 五折。适合跑批量任务和长上下文实验。</p>
+<div class="meta"><b>免费内容：</b> 新户 1 亿 Token 一次性赠额，无需绑卡</div>
+<div class="foot"><span>来源：Token FBI 免费额度情报站（12-16 更新）</span><a class="go" href="https://token-fbi.com/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>5. 七牛云 Conatus Free：实名后每日 1 亿 Token</h3><p>1024 免费模型季活动到 12 月 31 日：实名认证后每日 1 亿 Token，额度每日 0 点重置不结转；单笔充值满 100 元提至每日 10 亿（不充也够用）。本月内有效，过期作废，早领早用。</p>
+<div class="meta"><b>免费内容：</b> 每日 1 亿 Token 至 12-31，需实名认证</div>
+<div class="foot"><span>来源：Token FBI 免费额度情报站（12-16 更新）</span><a class="go" href="https://token-fbi.com/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★</span></div>
+<h3>6. 联通云 Coding Plan 免费体验：12,000 个名额先到先得</h3><p>Coding Plan Lite 与 Pro 免费体验 ¥0/月，额度 1.8 万次/月起、Pro 最高 9 万次/月，合计 12,000 个专属免费名额，领取后 API Key 有效期 31 天。编程 Agent 重度用户值得抢。</p>
+<div class="meta"><b>免费内容：</b> ¥0/月体验，名额有限，Key 有效期 31 天</div>
+<div class="foot"><span>来源：Token FBI 免费额度情报站（12-16 更新）</span><a class="go" href="https://token-fbi.com/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★</span></div>
+<h3>7. WorkBuddy：Hy4 flash 限免延至 12-31</h3><p>腾讯 WorkBuddy 的 Hy4 flash 模型限时免费延长到 12 月 31 日，每日分配免费额度；免费档每月 500 积分，签到每日再补 100。已经在用的别忘了每天签到。</p>
+<div class="meta"><b>免费内容：</b> 限免至 12-31；免费档 500 积分/月 + 签到 100/日</div>
+<div class="foot"><span>来源：Token FBI 免费额度情报站（12-16 更新）</span><a class="go" href="https://token-fbi.com/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★</span></div>
+<h3>8. 字节 TRAE AI IDE：免费档每月 500 积分</h3><p>TRAE 免费档 ¥0：每月 500 积分、全部功能免费、2 个云端任务并发；经分享链接注册并登录桌面端另得 2,500 积分（31 天有效）。国产 AI IDE 里免费力度靠前。</p>
+<div class="meta"><b>免费内容：</b> 500 积分/月长期免费；新人分享注册另得 2,500 积分</div>
+<div class="foot"><span>来源：Token FBI 免费额度情报站（12-16 更新）</span><a class="go" href="https://token-fbi.com/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">长期免费</span><span class="hot">热度 ★★★★</span></div>
+<h3>9. OpenRouter :free 模型：每天 50 次免费调用</h3><p>带 :free 后缀的模型变体免费调用，20 次/分钟、50 次/天，含 Nemotron 3、Gemma 4 等新模型；账户累计充值满 $10 后每日上限提至 1,000 次。无截止时间，适合给 Agent 做免费兜底模型。</p>
+<div class="meta"><b>免费内容：</b> 50 次/天免费（20 RPM），充值满 $10 升 1,000 次/天</div>
+<div class="foot"><span>来源：Perq 免费层对照表（12-14 核实）</span><a class="go" href="https://perq.sh/blog/llm-api-free-tiers-dec-2026" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">长期免费</span><span class="hot">热度 ★★★★</span></div>
+<h3>10. Groq 免费层：gpt-oss 每天 20 万 Token</h3><p>GroqCloud 免费计划无需绑卡：gpt-oss-120b/20b、Qwen3.8-27b 等约 30 次/分钟、1,000 次/天、每天 20 万 Token，Whisper 语音转写也在免费层。主打极低延迟，适合实时 Agent。</p>
+<div class="meta"><b>免费内容：</b> 免费层长期可用，无需绑卡，按模型限速</div>
+<div class="foot"><span>来源：StartupCredits 免费 API 清单（12-05 核实）</span><a class="go" href="https://startupcredits.fyi/blog/free-llm-api/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">长期免费</span><span class="hot">热度 ★★★</span></div>
+<h3>11. Cloudflare Workers AI：每天 10,000 Neurons</h3><p>Workers 免费/付费计划都含每日 10,000 Neurons，约等于 151 次短请求（gpt-oss-120b 量级）。边缘部署、低延迟，注意部分模型为付费模型别误调。</p>
+<div class="meta"><b>免费内容：</b> 10,000 Neurons/天，每日重置</div>
+<div class="foot"><span>来源：Perq 免费层对照表（12-14 核实）</span><a class="go" href="https://perq.sh/blog/llm-api-free-tiers-dec-2026" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">长期免费</span><span class="hot">热度 ★★★</span></div>
+<h3>12. 智谱 Z.AI GLM Flash 系列：输入输出全免费</h3><p>GLM-4.7-Flash、GLM-4.5-Flash、GLM-4.6V-Flash 三款模型输入输出均免费（有限速，文档未公布具体数值），其余 GLM 模型付费。国内直连、中文好，适合日常轻任务。</p>
+<div class="meta"><b>免费内容：</b> 三款 Flash 模型免费调用，有限速</div>
+<div class="foot"><span>来源：LLM Latency 免费 API 实测（12-16 更新）</span><a class="go" href="https://llmlatency.dev/free-llm-api" target="_blank" rel="noopener">免费直达 →</a></div>
+</article></div>
+<div class="note">提醒：免费额度规则变化快，限时活动注意截止日；需要实名/绑卡的已在条目里标明。所有链接为来源直达，领取前请在官方页面核对当天口径。</div>
+</section>
+<footer><div class="wrap">© 2026 dafa.loc.cc · 大发 AI 免费情报站<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。</div></footer>
+</body></html>
