@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mistral 5 开源权重突袭 + Ateve 每天 2000 次免费搜索 + 国内新人额度扎堆 · 大发 AI 免费情报站</title><meta name="description" content="今天的主线是「免费的东西变大了」：Mistral 昨天没开发布会、直接甩出两款开放权重预览模型，Sabi 的 27B 模型 Apache 2.0 可商用、16GB 量化版一张消费卡就能跑。Agent 工具党看 Ateve 和 Firecrawl：一个每天 1,000 次搜索加 1,000 次抓取不用绑卡，一个不用注册不用 Key 就能搜和抓。国内普通用户优先领有截止日的：超算互联网新户免费 1,000 万 Token、华为云码道新户 300 积分、千问办公首次激活桌面端送 30 天会员，都在 12 月 31 日前后关窗或需尽快激活。提醒一句：昨天 TRAE 的 Kuka-T 和 MiniMax M4 限免都已到点，别再试了。">
+<meta property="og:title" content="Mistral 5 开源权重突袭 + Ateve 每天 2000 次免费搜索 + 国内新人额度扎堆 · 大发 AI 免费情报站"><meta property="og:description" content="今天的主线是「免费的东西变大了」：Mistral 昨天没开发布会、直接甩出两款开放权重预览模型，Sabi 的 27B 模型 Apache 2.0 可商用、16GB 量化版一张消费卡就能跑。Agent 工具党看 Ateve 和 Firecrawl：一个每天 1,000 次搜索加 1,000 次抓取不用绑卡，一个不用注册不用 Key 就能搜和抓。国内普通用户优先领有截止日的：超算互联网新户免费 1,000 万 Token、华为云码道新户 300 积分、千问办公首次激活桌面端送 30 天会员，都在 12 月 31 日前后关窗或需尽快激活。提醒一句：昨天 TRAE 的 Kuka-T 和 MiniMax M4 限免都已到点，别再试了。">
+<style>:root{--acc:#d92b1f;--bg:#fff8f0;--card:#ffffff;--glow:rgba(255,140,40,.35);--grad:linear-gradient(135deg,#e63a1e,#f59e0b);--head:rgba(255,248,240,.88);--hot:#e8760a;--ink:#23150a;--line:#f3ddc8;--mut:#7a5c48;--tagbg:#fff0e2;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:var(--head);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;box-shadow:0 8px 24px var(--glow)}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--acc)}
+.hero{padding:64px 0 34px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.55;pointer-events:none}
+.kicker{display:inline-block;padding:4px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:999px;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:20px 0 14px}
+h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:760px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:140px}
+.stat b{display:block;font-size:26px;color:var(--acc)}
+.stat span{font-size:13px;color:var(--mut)}
+.issue-head{margin:44px 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.issue-head h2{font-size:28px;margin:0}
+.date{color:var(--mut);font-size:15px}
+.intro{color:var(--mut);max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .top{display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;padding:3px 11px;border-radius:999px;background:var(--tagbg);color:var(--acc);font-weight:700;letter-spacing:1px}
+.hot{margin-left:auto;font-size:13px;color:var(--hot);font-weight:800}
+.card h3{margin:0;font-size:19px;line-height:1.45}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.meta{font-size:14px;background:var(--tagbg);border-radius:12px;padding:10px 14px}
+.meta b{color:var(--acc)}
+.foot{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.go{margin-left:auto;background:var(--grad);color:#fff;padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.go:hover{opacity:.88}
+.archive{margin:30px 0 60px;display:grid;gap:12px}
+.arc{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.arc:hover{border-color:var(--acc)}
+.arc .d{color:var(--acc);font-weight:800;white-space:nowrap}
+.arc .t{font-weight:700}
+.arc .n{margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:56px}
+.note{background:var(--tagbg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--mut);font-size:14px;margin:26px 0}
+@media(max-width:640px){.nav nav{gap:12px;font-size:14px}.hero{padding:42px 0 22px}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark">发</span>大发 AI 免费情报站</a>
+<nav><a href="../index.html">今日一期</a><a href="../archive.html">往期归档</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<section class="wrap">
+<div class="issue-head"><h2>Mistral 5 开源权重突袭 + Ateve 每天 2000 次免费搜索 + 国内新人额度扎堆</h2><span class="date">2026-12-18 · 第 3 期 · 10 条</span></div>
+<p class="intro">今天的主线是「免费的东西变大了」：Mistral 昨天没开发布会、直接甩出两款开放权重预览模型，Sabi 的 27B 模型 Apache 2.0 可商用、16GB 量化版一张消费卡就能跑。Agent 工具党看 Ateve 和 Firecrawl：一个每天 1,000 次搜索加 1,000 次抓取不用绑卡，一个不用注册不用 Key 就能搜和抓。国内普通用户优先领有截止日的：超算互联网新户免费 1,000 万 Token、华为云码道新户 300 积分、千问办公首次激活桌面端送 30 天会员，都在 12 月 31 日前后关窗或需尽快激活。提醒一句：昨天 TRAE 的 Kuka-T 和 MiniMax M4 限免都已到点，别再试了。</p>
+<div class="grid"><article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★★</span></div>
+<h3>1. Mistral 5 Nano / Flash：95B 与 422B 开放权重预览，单卡可跑 Nano</h3><p>12 月 17 日 Mistral 没开发布会，官方账号直接甩出两条磁力链接，权重随后上 Hugging Face。Nano 95.2B 总参数、6.7B 激活，1M 上下文、图文输入，官方称单张 H100/Hopper 就能跑；Flash 422.1B 总参数、24.1B 激活。两款与 NVIDIA 在 Nemotron Coalition 下联合预训练，目前都是预览版，外部红队结果还没公布，基准分数为厂商自报。</p>
+<div class="meta"><b>免费内容：</b> Hugging Face 免费下载；改版 MIT 许可，模型即服务或年营收超 10 亿美元需另签协议</div>
+<div class="foot"><span>来源：Mistral 官方 Hugging Face 模型卡（12-17）</span><a class="go" href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★★</span></div>
+<h3>2. Sabi-Noema-1.5：27B Apache 2.0 开源，16GB 量化版一张卡跑</h3><p>12 月 17 日发布，基于 Qwen3.8-27B，用 LoopRes 把中间层跑两遍，27B 权重做出 96 层深度，256K 上下文、多模态。BF16 约 55GB，GGUF Q4 量化约 16GB。坑要先说清：原版 vLLM/SGLang/llama.cpp 会静默跳过第二遍，必须装官方插件或补丁，否则跑的是打折版。暂无官方托管 API，只能自部署。</p>
+<div class="meta"><b>免费内容：</b> Apache 2.0 免费下载、可商用；需官方补丁才能跑满</div>
+<div class="foot"><span>来源：GPUJournal（12-17，读 Sabi 官方发布与模型卡）</span><a class="go" href="https://gpujournal.ai/story/sabi-noema-1-5-open-weights-dec-17" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★★★</span></div>
+<h3>3. Ateve：Agent 搜索 API 每天 1,000 次搜索 + 1,000 次抓取，不用绑卡</h3><p>12 月 17 日上 Product Hunt，主打给 AI Agent 用的网页搜索：返回带来源和摘要的结果，Fetch 把网址转成干净 Markdown，Decisions API 限时免费。免费档每天各 1,000 次、不用绑卡，比 Exa 每月 10 美元免费额度、Tavily 每月 1,000 次的口径大方得多；新公司，稳定性自己先小流量验证，别一上来把生产全压上去。</p>
+<div class="meta"><b>免费内容：</b> 免费档 1,000 搜索/天 + 1,000 抓取/天，无需绑卡；Decisions API 限时免费</div>
+<div class="foot"><span>来源：ToolsDig 按 Ateve 官方定价页核实（12-17）</span><a class="go" href="https://toolscout-e2i.pages.dev/posts/ateve-agent-search-api-pricing-exa-comparison" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★</span></div>
+<h3>4. Firecrawl Local + Keyless：不用注册不用 Key，本地免费抓网页</h3><p>Firecrawl 推出本地开源版：抓取、爬站、解析在本机跑，不花额度、数据不外发，可接 Claude Code/Cursor/Codex 当 MCP 工具。云端搜索走 Keyless 模式，不用账号不用 API Key，按 IP 每日限额；注册免费账号另有每月 1,000 credits、无需绑卡。给 Agent 配联网能力，这条是今天最省事的入口。</p>
+<div class="meta"><b>免费内容：</b> 本地版开源免费；Keyless 云搜索按 IP 每日限额；免费账号 1,000 credits/月</div>
+<div class="foot"><span>来源：Firecrawl 官方博客</span><a class="go" href="https://www.firecrawl.dev/blog/firecrawl-local" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★</span></div>
+<h3>5. Google Gemini Live Duplex 1：AI Studio 免费层可试全双工语音</h3><p>12 月 16 日发布，Google 首个全双工模型：同时看、听、说，你可以打断它、它也能插话。AI Studio 和 API 都有免费层，付费档音频 0.09 美元/分钟。目前主要针对英语优化，Gemini App 里上的是另一个 Live 1，Duplex 还没进 App。免费层内容可能被用于改进 Google 产品，试的时候别共享敏感屏幕。</p>
+<div class="meta"><b>免费内容：</b> AI Studio 免费层可试；需 Google 账号；免费层数据可能用于改进产品</div>
+<div class="foot"><span>来源：据 Google 发布与定价页报道（12-17 核实）</span><a class="go" href="https://www.brainyaitips.com/ai-news/bzcvrmm0/gemini-live-duplex-1-can-listen-watch-and-talk-at-the-same-time-and-its-free-to-try" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新户赠额</span><span class="hot">热度 ★★★★★</span></div>
+<h3>6. 超算互联网 SCNet：新户免费 1,000 万 Token，首单包扩至 6 款</h3><p>12 月 17 日新变化：0.1 元新客首单包从 4 款扩到 6 款，DeepSeek-V4.1-Flash-1017 提到 1 亿 Token，新增 261214 版 1 亿与 MiniMax-M4 1,000 万。纯免费的是新户注册领 1,000 万 Token（GLM-5.3-Flash，1024K 上下文），到账 30 天有效、每账号一次，活动到 12 月 31 日 23:59。注意赠送额度用完后继续调用会自动扣现金余额，用到快完就停。网上「免费 1 亿」是把客户端应用额度与通用 API 额度混了，以活动页为准。</p>
+<div class="meta"><b>免费内容：</b> 新户免费 1,000 万 Token，30 天有效，12-31 前领；用完自动扣余额需留意</div>
+<div class="foot"><span>来源：赛博鸡蛋 12-17 期（附官方活动入口）</span><a class="go" href="https://saibodan.com/episodes/deals-2026-12-17" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★</span></div>
+<h3>7. Agnes AI：文本/图片/视频 Flash 模型限时 0 元调用</h3><p>据 12 月 17 日核实，中国站 Agnes 3.0 Flash 文本、Image 2.0/2.1/2.5 Flash 图片、Video 2.5 Flash 视频，用免费 Key 调用按 0 元计费，只受每分钟请求数限制（动态调整，以控制台为准）。Pro 系列和普通 Video 2.5 收费，付费订阅的 Key 不参与限免。截止日官方未写明，属于随时可能结束的限免，先用先得。</p>
+<div class="meta"><b>免费内容：</b> 指定 Flash 型号 0 元，仅限免费 Key，有 RPM 限制，截止未公布</div>
+<div class="foot"><span>来源：优榜 AI 导航按官方页面核实（12-17）</span><a class="go" href="https://www.ybqs.cn/token/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新户赠额</span><span class="hot">热度 ★★★★</span></div>
+<h3>8. 华为云码道：新户注册送 300 积分，学生认证再送 4,000</h3><p>据 12 月 17 日核到的口径：新用户注册华为云码道代码智能体得 300 积分，可调用内置模型（Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash 等），自发放起 30 天有效，注册窗口到 12 月 31 日 0 点；完成学生认证另得 4,000 积分、90 天有效。个人体验版积分用完后模型调用会停止，老用户不重复发放。</p>
+<div class="meta"><b>免费内容：</b> 新户 300 积分（30 天），12-31 0 点前注册；学生另加 4,000 积分</div>
+<div class="foot"><span>来源：华为云官方活动页口径（12-17 核实）</span><a class="go" href="https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★</span></div>
+<h3>9. 千问办公：首次激活桌面端送 30 天个人基础版会员</h3><p>阿里千问办公（QwenWork）桌面端活动仍在：此前没在桌面端发起过任务、且当前没有付费会员的账号，下载桌面端完成新手任务，送 30 天个人基础版会员（含每月 500 积分，活动期标准模式纯文本任务不限量）；已是付费会员的改领 500 积分。注意「激活」指在桌面端发起任务，只安装或登录不算。仅电脑端，结束时间以官方公告为准。</p>
+<div class="meta"><b>免费内容：</b> 首次激活送 30 天会员（500 积分/月）；仅桌面端，需完成新手任务</div>
+<div class="foot"><span>来源：阿里云开发者社区（12-17）</span><a class="go" href="https://developer.aliyun.com/article/1800497" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新户赠额</span><span class="hot">热度 ★★★</span></div>
+<h3>10. 秒悟 Meoo：新户首月 5,000 积分，免费版每天登录再领</h3><p>阿里秒悟（Meoo）一句话生成网页/应用：据 12 月 17 日核实，新用户首月 5,000 积分，免费版每天登录再领 500 积分，可用 Qwen4-Max、DeepSeek V4.1 Flash、Kimi K3.1 Pro 等及图像视频模型，按积分扣费（如 DeepSeek V4.1 Flash 每千输入 Token 扣 2 积分）。每日赠分口径不同来源有出入，以产品内显示为准；积分只限产品内使用。</p>
+<div class="meta"><b>免费内容：</b> 新户首月 5,000 积分 + 每日登录赠分；限产品内使用</div>
+<div class="foot"><span>来源：佩妮AI录按官方活动核实（12-17）</span><a class="go" href="https://pl88.cn/token-wool/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article></div>
+<div class="note">提醒：开放权重不等于无条件商用，Mistral 5 的许可对模型即服务和年营收超 10 亿美元的组织另有要求，商用前读许可原文；免费层数据可能被用于改进产品（如 Gemini Live 免费层），敏感内容别往里放。限时活动注意截止日和自动扣费：赠送额度用完后可能自动扣现金余额的条目已在文中标明。所有链接为来源直达，领取前请在官方页面核对当天口径。</div>
+</section>
+<footer><div class="wrap">© 2026 dafa.loc.cc · 大发 AI 免费情报站<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。<br>联系方式 / Contact：X <a href="https://x.com/tudou9519" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">@tudou9519</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9600075ec814441ac01bd5ce32e21a3"}'></script></body></html>

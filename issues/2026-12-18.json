@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-18",
+ "no": 3,
+ "title": "Mistral 5 开源权重突袭 + Ateve 每天 2000 次免费搜索 + 国内新人额度扎堆",
+ "intro": "今天的主线是「免费的东西变大了」：Mistral 昨天没开发布会、直接甩出两款开放权重预览模型，Sabi 的 27B 模型 Apache 2.0 可商用、16GB 量化版一张消费卡就能跑。Agent 工具党看 Ateve 和 Firecrawl：一个每天 1,000 次搜索加 1,000 次抓取不用绑卡，一个不用注册不用 Key 就能搜和抓。国内普通用户优先领有截止日的：超算互联网新户免费 1,000 万 Token、华为云码道新户 300 积分、千问办公首次激活桌面端送 30 天会员，都在 12 月 31 日前后关窗或需尽快激活。提醒一句：昨天 TRAE 的 Kuka-T 和 MiniMax M4 限免都已到点，别再试了。",
+ "note": "提醒：开放权重不等于无条件商用，Mistral 5 的许可对模型即服务和年营收超 10 亿美元的组织另有要求，商用前读许可原文；免费层数据可能被用于改进产品（如 Gemini Live 免费层），敏感内容别往里放。限时活动注意截止日和自动扣费：赠送额度用完后可能自动扣现金余额的条目已在文中标明。所有链接为来源直达，领取前请在官方页面核对当天口径。",
+ "items": [
+  {
+   "name": "Mistral 5 Nano / Flash：95B 与 422B 开放权重预览，单卡可跑 Nano",
+   "tag": "开源模型",
+   "score": "★★★★★",
+   "detail": "12 月 17 日 Mistral 没开发布会，官方账号直接甩出两条磁力链接，权重随后上 Hugging Face。Nano 95.2B 总参数、6.7B 激活，1M 上下文、图文输入，官方称单张 H100/Hopper 就能跑；Flash 422.1B 总参数、24.1B 激活。两款与 NVIDIA 在 Nemotron Coalition 下联合预训练，目前都是预览版，外部红队结果还没公布，基准分数为厂商自报。",
+   "meta": "Hugging Face 免费下载；改版 MIT 许可，模型即服务或年营收超 10 亿美元需另签协议",
+   "source": "Mistral 官方 Hugging Face 模型卡（12-17）",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "name": "Sabi-Noema-1.5：27B Apache 2.0 开源，16GB 量化版一张卡跑",
+   "tag": "开源模型",
+   "score": "★★★★★",
+   "detail": "12 月 17 日发布，基于 Qwen3.8-27B，用 LoopRes 把中间层跑两遍，27B 权重做出 96 层深度，256K 上下文、多模态。BF16 约 55GB，GGUF Q4 量化约 16GB。坑要先说清：原版 vLLM/SGLang/llama.cpp 会静默跳过第二遍，必须装官方插件或补丁，否则跑的是打折版。暂无官方托管 API，只能自部署。",
+   "meta": "Apache 2.0 免费下载、可商用；需官方补丁才能跑满",
+   "source": "GPUJournal（12-17，读 Sabi 官方发布与模型卡）",
+   "url": "https://gpujournal.ai/story/sabi-noema-1-5-open-weights-dec-17"
+  },
+  {
+   "name": "Ateve：Agent 搜索 API 每天 1,000 次搜索 + 1,000 次抓取，不用绑卡",
+   "tag": "免费 API",
+   "score": "★★★★★",
+   "detail": "12 月 17 日上 Product Hunt，主打给 AI Agent 用的网页搜索：返回带来源和摘要的结果，Fetch 把网址转成干净 Markdown，Decisions API 限时免费。免费档每天各 1,000 次、不用绑卡，比 Exa 每月 10 美元免费额度、Tavily 每月 1,000 次的口径大方得多；新公司，稳定性自己先小流量验证，别一上来把生产全压上去。",
+   "meta": "免费档 1,000 搜索/天 + 1,000 抓取/天，无需绑卡；Decisions API 限时免费",
+   "source": "ToolsDig 按 Ateve 官方定价页核实（12-17）",
+   "url": "https://toolscout-e2i.pages.dev/posts/ateve-agent-search-api-pricing-exa-comparison"
+  },
+  {
+   "name": "Firecrawl Local + Keyless：不用注册不用 Key，本地免费抓网页",
+   "tag": "免费工具",
+   "score": "★★★★",
+   "detail": "Firecrawl 推出本地开源版：抓取、爬站、解析在本机跑，不花额度、数据不外发，可接 Claude Code/Cursor/Codex 当 MCP 工具。云端搜索走 Keyless 模式，不用账号不用 API Key，按 IP 每日限额；注册免费账号另有每月 1,000 credits、无需绑卡。给 Agent 配联网能力，这条是今天最省事的入口。",
+   "meta": "本地版开源免费；Keyless 云搜索按 IP 每日限额；免费账号 1,000 credits/月",
+   "source": "Firecrawl 官方博客",
+   "url": "https://www.firecrawl.dev/blog/firecrawl-local"
+  },
+  {
+   "name": "Google Gemini Live Duplex 1：AI Studio 免费层可试全双工语音",
+   "tag": "免费工具",
+   "score": "★★★★",
+   "detail": "12 月 16 日发布，Google 首个全双工模型：同时看、听、说，你可以打断它、它也能插话。AI Studio 和 API 都有免费层，付费档音频 0.09 美元/分钟。目前主要针对英语优化，Gemini App 里上的是另一个 Live 1，Duplex 还没进 App。免费层内容可能被用于改进 Google 产品，试的时候别共享敏感屏幕。",
+   "meta": "AI Studio 免费层可试；需 Google 账号；免费层数据可能用于改进产品",
+   "source": "据 Google 发布与定价页报道（12-17 核实）",
+   "url": "https://www.brainyaitips.com/ai-news/bzcvrmm0/gemini-live-duplex-1-can-listen-watch-and-talk-at-the-same-time-and-its-free-to-try"
+  },
+  {
+   "name": "超算互联网 SCNet：新户免费 1,000 万 Token，首单包扩至 6 款",
+   "tag": "新户赠额",
+   "score": "★★★★★",
+   "detail": "12 月 17 日新变化：0.1 元新客首单包从 4 款扩到 6 款，DeepSeek-V4.1-Flash-1017 提到 1 亿 Token，新增 261214 版 1 亿与 MiniMax-M4 1,000 万。纯免费的是新户注册领 1,000 万 Token（GLM-5.3-Flash，1024K 上下文），到账 30 天有效、每账号一次，活动到 12 月 31 日 23:59。注意赠送额度用完后继续调用会自动扣现金余额，用到快完就停。网上「免费 1 亿」是把客户端应用额度与通用 API 额度混了，以活动页为准。",
+   "meta": "新户免费 1,000 万 Token，30 天有效，12-31 前领；用完自动扣余额需留意",
+   "source": "赛博鸡蛋 12-17 期（附官方活动入口）",
+   "url": "https://saibodan.com/episodes/deals-2026-12-17"
+  },
+  {
+   "name": "Agnes AI：文本/图片/视频 Flash 模型限时 0 元调用",
+   "tag": "限时活动",
+   "score": "★★★★",
+   "detail": "据 12 月 17 日核实，中国站 Agnes 3.0 Flash 文本、Image 2.0/2.1/2.5 Flash 图片、Video 2.5 Flash 视频，用免费 Key 调用按 0 元计费，只受每分钟请求数限制（动态调整，以控制台为准）。Pro 系列和普通 Video 2.5 收费，付费订阅的 Key 不参与限免。截止日官方未写明，属于随时可能结束的限免，先用先得。",
+   "meta": "指定 Flash 型号 0 元，仅限免费 Key，有 RPM 限制，截止未公布",
+   "source": "优榜 AI 导航按官方页面核实（12-17）",
+   "url": "https://www.ybqs.cn/token/"
+  },
+  {
+   "name": "华为云码道：新户注册送 300 积分，学生认证再送 4,000",
+   "tag": "新户赠额",
+   "score": "★★★★",
+   "detail": "据 12 月 17 日核到的口径：新用户注册华为云码道代码智能体得 300 积分，可调用内置模型（Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash 等），自发放起 30 天有效，注册窗口到 12 月 31 日 0 点；完成学生认证另得 4,000 积分、90 天有效。个人体验版积分用完后模型调用会停止，老用户不重复发放。",
+   "meta": "新户 300 积分（30 天），12-31 0 点前注册；学生另加 4,000 积分",
+   "source": "华为云官方活动页口径（12-17 核实）",
+   "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+  },
+  {
+   "name": "千问办公：首次激活桌面端送 30 天个人基础版会员",
+   "tag": "限时活动",
+   "score": "★★★★",
+   "detail": "阿里千问办公（QwenWork）桌面端活动仍在：此前没在桌面端发起过任务、且当前没有付费会员的账号，下载桌面端完成新手任务，送 30 天个人基础版会员（含每月 500 积分，活动期标准模式纯文本任务不限量）；已是付费会员的改领 500 积分。注意「激活」指在桌面端发起任务，只安装或登录不算。仅电脑端，结束时间以官方公告为准。",
+   "meta": "首次激活送 30 天会员（500 积分/月）；仅桌面端，需完成新手任务",
+   "source": "阿里云开发者社区（12-17）",
+   "url": "https://developer.aliyun.com/article/1800497"
+  },
+  {
+   "name": "秒悟 Meoo：新户首月 5,000 积分，免费版每天登录再领",
+   "tag": "新户赠额",
+   "score": "★★★",
+   "detail": "阿里秒悟（Meoo）一句话生成网页/应用：据 12 月 17 日核实，新用户首月 5,000 积分，免费版每天登录再领 500 积分，可用 Qwen4-Max、DeepSeek V4.1 Flash、Kimi K3.1 Pro 等及图像视频模型，按积分扣费（如 DeepSeek V4.1 Flash 每千输入 Token 扣 2 积分）。每日赠分口径不同来源有出入，以产品内显示为准；积分只限产品内使用。",
+   "meta": "新户首月 5,000 积分 + 每日登录赠分；限产品内使用",
+   "source": "佩妮AI录按官方活动核实（12-17）",
+   "url": "https://pl88.cn/token-wool/"
+  }
+ ]
+}
