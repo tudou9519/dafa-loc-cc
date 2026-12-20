@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZCode 1亿 Token 今天开领 + INTELLECT-4 开源 + 每天500万免费 API 新入口 · 大发 AI 免费情报站</title><meta name="description" content="周日这期的主线是「周末窗口和长期免费档一起到」：智谱 ZCode 的 Weekend Build 第二批今天 0 点开领，1 亿 GLM-5.4 Token 限量、明早 9 点清零，是今天最该先动手的一条；不想抢的看长期项——Inferaft 新上架每天 500 万 Token 的 DeepSeek V4.1 Flash 免费档，官方写明免到 2027 年 3 月 30 日、不用绑卡。开源侧连出两个大模型：Prime Intellect 的 INTELLECT-4（284B、MIT）和英伟达 Cascade-3（30B 编程 Agent），前者在 OpenRouter 还有免费端点，但免费档会留数据训练，敏感代码别放。国内另有美团 LongCat 给老订单用户每日 500 万，模思 MOSS-Live 限免则在今天收窗。">
+<meta property="og:title" content="ZCode 1亿 Token 今天开领 + INTELLECT-4 开源 + 每天500万免费 API 新入口 · 大发 AI 免费情报站"><meta property="og:description" content="周日这期的主线是「周末窗口和长期免费档一起到」：智谱 ZCode 的 Weekend Build 第二批今天 0 点开领，1 亿 GLM-5.4 Token 限量、明早 9 点清零，是今天最该先动手的一条；不想抢的看长期项——Inferaft 新上架每天 500 万 Token 的 DeepSeek V4.1 Flash 免费档，官方写明免到 2027 年 3 月 30 日、不用绑卡。开源侧连出两个大模型：Prime Intellect 的 INTELLECT-4（284B、MIT）和英伟达 Cascade-3（30B 编程 Agent），前者在 OpenRouter 还有免费端点，但免费档会留数据训练，敏感代码别放。国内另有美团 LongCat 给老订单用户每日 500 万，模思 MOSS-Live 限免则在今天收窗。">
+<style>:root{--acc:#d92b1f;--bg:#fff8f0;--card:#ffffff;--glow:rgba(255,140,40,.35);--grad:linear-gradient(135deg,#e63a1e,#f59e0b);--head:rgba(255,248,240,.88);--hot:#e8760a;--ink:#23150a;--line:#f3ddc8;--mut:#7a5c48;--tagbg:#fff0e2;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:var(--head);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;box-shadow:0 8px 24px var(--glow)}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--acc)}
+.hero{padding:64px 0 34px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.55;pointer-events:none}
+.kicker{display:inline-block;padding:4px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:999px;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:20px 0 14px}
+h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:760px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:140px}
+.stat b{display:block;font-size:26px;color:var(--acc)}
+.stat span{font-size:13px;color:var(--mut)}
+.issue-head{margin:44px 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.issue-head h2{font-size:28px;margin:0}
+.date{color:var(--mut);font-size:15px}
+.intro{color:var(--mut);max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .top{display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;padding:3px 11px;border-radius:999px;background:var(--tagbg);color:var(--acc);font-weight:700;letter-spacing:1px}
+.hot{margin-left:auto;font-size:13px;color:var(--hot);font-weight:800}
+.card h3{margin:0;font-size:19px;line-height:1.45}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.meta{font-size:14px;background:var(--tagbg);border-radius:12px;padding:10px 14px}
+.meta b{color:var(--acc)}
+.foot{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.go{margin-left:auto;background:var(--grad);color:#fff;padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.go:hover{opacity:.88}
+.archive{margin:30px 0 60px;display:grid;gap:12px}
+.arc{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.arc:hover{border-color:var(--acc)}
+.arc .d{color:var(--acc);font-weight:800;white-space:nowrap}
+.arc .t{font-weight:700}
+.arc .n{margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:56px}
+.note{background:var(--tagbg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--mut);font-size:14px;margin:26px 0}
+@media(max-width:640px){.nav nav{gap:12px;font-size:14px}.hero{padding:42px 0 22px}}
+/* --- 2026-12-19 纯 CSS 高级感升级（借 React Bits/Aceternity 视觉思路，无 JS） --- */
+body{background-image:radial-gradient(900px 480px at 85% -5%,var(--glow),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(245,158,11,.14),transparent 60%)}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .kicker,.hero h1,.hero .lead,.hero .stats{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .stats{animation-delay:.24s}
+h1 .hl{background-size:200% 100%;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.kicker{background:var(--card);box-shadow:0 4px 18px var(--glow)}
+.stat{background:linear-gradient(160deg,var(--card),var(--tagbg));box-shadow:0 10px 30px rgba(35,21,10,.06);transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:0 16px 36px var(--glow)}
+.card{position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(35,21,10,.05);transition:transform .22s,border-color .22s,box-shadow .22s}
+.card::before{content:'';position:absolute;inset:0 0 auto;height:3px;background:var(--grad);opacity:0;transition:opacity .22s}
+.card::after{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at 50% -10%,var(--glow),transparent 65%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(35,21,10,.12)}
+.card:hover::before,.card:hover::after{opacity:1}
+.card>*{position:relative;z-index:1}
+.go{box-shadow:0 6px 18px var(--glow);transition:transform .18s,opacity .18s}
+.go:hover{transform:translateY(-1px)}
+.arc{transition:transform .2s,border-color .2s,box-shadow .2s}
+.arc:hover{transform:translateX(4px);box-shadow:0 12px 30px rgba(35,21,10,.08)}
+.issue-head h2{letter-spacing:.5px}
+::selection{background:var(--acc);color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark">发</span>大发 AI 免费情报站</a>
+<nav><a href="../index.html">今日一期</a><a href="../archive.html">往期归档</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<section class="wrap">
+<div class="issue-head"><h2>ZCode 1亿 Token 今天开领 + INTELLECT-4 开源 + 每天500万免费 API 新入口</h2><span class="date">2026-12-20 · 第 5 期 · 11 条</span></div>
+<p class="intro">周日这期的主线是「周末窗口和长期免费档一起到」：智谱 ZCode 的 Weekend Build 第二批今天 0 点开领，1 亿 GLM-5.4 Token 限量、明早 9 点清零，是今天最该先动手的一条；不想抢的看长期项——Inferaft 新上架每天 500 万 Token 的 DeepSeek V4.1 Flash 免费档，官方写明免到 2027 年 3 月 30 日、不用绑卡。开源侧连出两个大模型：Prime Intellect 的 INTELLECT-4（284B、MIT）和英伟达 Cascade-3（30B 编程 Agent），前者在 OpenRouter 还有免费端点，但免费档会留数据训练，敏感代码别放。国内另有美团 LongCat 给老订单用户每日 500 万，模思 MOSS-Live 限免则在今天收窗。</p>
+<div class="grid"><article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>1. 智谱 ZCode Weekend Build：第二批 1 亿 GLM-5.4 Token 今天 0 点开领，明早清零</h3><p>据 ZCode 官方账号公告（12 月 19 日核验），Weekend Build 分两批投放，每次 1 亿 GLM-5.4 Token，第一批 12 月 18 日 21 点、第二批今天 0 点（北京时间），限量领完即止，额度有效到 12 月 21 日 9 点。领取要把客户端更新到最新版、登录 Z.ai 或智谱账号，在应用内弹窗或侧栏横幅领取，再到模型设置把提供方切到 Start Plan 并选 GLM-5.4。新用户另有 Start Plan 5 天体验，每天 800 万 Token，与本次活动分开发放。</p>
+<div class="meta"><b>免费内容：</b> 1 亿 Token 仅限 ZCode 客户端内使用，不是通用 API 额度；每账号每设备两批合计限领一次；12-21 09:00 过期清零</div>
+<div class="foot"><span>来源：据 All Agent 百科 12-19 核验 ZCode 官方公告报道</span><a class="go" href="https://www.allagent.wiki/blog/ai-freebies-20261219/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★★★</span></div>
+<h3>2. Inferaft：每天 500 万 Token 免费调 DeepSeek V4.1 Flash，免到 2027 年 3 月底不用绑卡</h3><p>12 月 18-19 日新被免费 API 目录收录的入口。官方定价页写明：DeepSeek V4.1 Flash（12 月 1214 版，1M 上下文、带视觉）每天 500 万 Token 免费，输入输出合并计、UTC 0 点重置，不用开通套餐、不用绑卡，Google 登录即可，免费期到 2027 年 3 月 30 日。OpenAI 兼容接口，改 base_url 就能接现有工具。这是近期少见的把截止日写到明年 3 月的每日大额免费档，但新平台稳定性未经长期验证，先小规模试。</p>
+<div class="meta"><b>免费内容：</b> 每天 500 万 Token，UTC 0 点重置；不用绑卡，Google 登录；官方称免费至 2027-03-30</div>
+<div class="foot"><span>来源：Inferaft 官方定价页（12-19 目录收录核实）</span><a class="go" href="https://inferaft.com/pricing" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★★</span></div>
+<h3>3. Prime Intellect INTELLECT-4：284B Agent 模型 MIT 开源，OpenRouter 有免费端点</h3><p>12 月 19 日发布，总参数 284B、激活 13B、1M 上下文，基于 DeepSeek V4 Flash Base 后训练，原生按递归语言模型（RLM）方式工作：写 Python 在持久内核里执行、自己压缩上下文、把子任务分给子 Agent，主打长程编码与知识工作。权重 MIT 许可免费下载；Prime Agent 内免费提供，OpenRouter 同步上线 prime-intellect/intellect-4:free 免费端点。注意免费档运行轨迹会用于训练下一版，厂商自报分数独立验证刚开始。</p>
+<div class="meta"><b>免费内容：</b> MIT 权重免费下载；OpenRouter 免费端点会留数据训练，敏感内容勿发；自托管需服务器级硬件</div>
+<div class="foot"><span>来源：据 Prime Intellect 发布与 OpenRouter 上线报道（12-19）</span><a class="go" href="https://theaipin.com/zh/science/prime-intellect-releases-intellect-4-an-open-284b-agentic-model" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★</span></div>
+<h3>4. 英伟达 Nemotron Cascade-3：30B 编程 Agent 模型开放权重，激活仅 3B</h3><p>12 月 18 日英伟达在 Hugging Face 放出 Nemotron-Labs Cascade-3-30B-A3B，混合专家架构总参约 30B、每 Token 激活约 3B，1M 上下文，专为软件工程、终端操作等 Agent 编程任务后训练，官方称用了近 100 万个环境与任务。权重公开无门槛下载，许可为 OpenMDW 1.1（不是 Apache/MIT，商用前读条款）。官方只给了数据中心卡的 vLLM 示例，没有官方 GGUF，社区量化版约 19-25GB，本地跑要自己甄别来源。</p>
+<div class="meta"><b>免费内容：</b> 权重免费下载，OpenMDW 1.1 许可；无官方 GGUF，社区量化版自行核验；基准为英伟达自报</div>
+<div class="foot"><span>来源：据英伟达模型卡与研究页报道（12-18 发布）</span><a class="go" href="https://poixeai.github.io/blog/posts/en/nemotron-cascade-3/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★★</span></div>
+<h3>5. OpenRouter 新增 z-ai/glm-5.3:free：1M 上下文 GLM 5.3 零价端点，12-19 实测在架</h3><p>12 月 19 日多家免费额度追踪确认 OpenRouter 模型列表新增 z-ai/glm-5.3:free，输入输出均为 0 美元，上下文 1,048,576 Token。第三方 12 月 19 日可用率实测约 85%，能调通但不是满格，适合当主力之外的补充池。OpenRouter 免费档的每日次数限制以账号页面为准，模型 ID 必须带 :free 后缀，写错成付费版会正常扣费，接入前对一遍。</p>
+<div class="meta"><b>免费内容：</b> 输入输出 $0，1M 上下文；需 OpenRouter 账号；可用率非满格，勿作唯一主力</div>
+<div class="foot"><span>来源：第三方 12-19 免费 API 实测与额度追踪核实</span><a class="go" href="https://hyphentech.top/free-ai-api-radar-2026-12-19/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★★</span></div>
+<h3>6. 美团 LongCat-2.6-Flash-Preview：老订单用户每天 500 万免费 Token</h3><p>12 月 19 日新核到的国内额度：美团 LongCat 上线预览模型 LongCat-2.6-Flash-Preview，已有下单记录的用户每天可获 500 万免费 Token，每日 0 点重置、不结转，缓存命中不计入用量，官方称约可完成 30 轮中等至复杂任务。已有 Token 资源包也能用于该模型并按半价倍率抵扣。新账号是否享有每日免费额度没有公布，不要为此专门下单，以控制台显示为准。</p>
+<div class="meta"><b>免费内容：</b> 每天 500 万 Token，仅已有下单记录用户（据公开报道）；0 点重置不结转；新账号资格未公布</div>
+<div class="foot"><span>来源：据 All Agent 百科 12-19 公开报道核实</span><a class="go" href="https://www.allagent.wiki/blog/ai-freebies-20261219/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★</span></div>
+<h3>7. 模思智能 MOSS-Live 1.1：API 限时免费今天收窗，Demo 征集另送 2000 积分</h3><p>模思智能 MOSS-Live 1.1 的 API 限时免费窗口为 12 月 14 日至 20 日，今天是最后一天。开发者可在 MOSS API 平台 Playground 直接体验，或创建 API Key 后用 WebSocket 指定模型 moss-live-1.1 调用；免费期后的定价以平台公告为准。官方另有 Demo 征集活动到 2027 年 1 月 1 日，报名可获 2000 积分，想继续用的可以顺手报名。</p>
+<div class="meta"><b>免费内容：</b> API 限免至 12-20；Demo 征集至 2027-01-01，报名送 2000 积分；免费期后定价未公布</div>
+<div class="foot"><span>来源：据 All Agent 百科 12-19 汇总官方公告报道</span><a class="go" href="https://www.allagent.wiki/blog/ai-freebies-20261219/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★</span></div>
+<h3>8. Elyx：Sketch 联创做的设计工具免费版上线，设计文件是纯文本可进 Git</h3><p>12 月 17 日 Sketch 联合创始人团队的 Elyx 结束测试正式上线，macOS、Windows、Linux 都有。它的卖点是把设计存成纯文本 .elyx 文件放在代码仓库里，免费 CLI 和 Agent 技能让编程 Agent 能直接读写、检查和渲染设计稿。免费版包含编辑器、文件格式、CLI 与 Claude Code/Codex 插件，不需要 Elyx 账号，但要接自己已有的 AI 订阅、一次跑一个 Agent；Pro 版每月 20 欧元解锁多 Agent 并行等功能。Mac 版需 Apple 芯片和 macOS Tahoe 26 以上。</p>
+<div class="meta"><b>免费内容：</b> 编辑器/CLI/插件免费、无需账号；需自备 AI 订阅；Mac 需 Apple 芯片 + macOS 26+</div>
+<div class="foot"><span>来源：据 Elyx 上线报道（12-17 出测试版）</span><a class="go" href="https://www.eneralabs.com/blog/elyx-free-design-app-plain-text-git-ai-agents-2026/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费数据集</span><span class="hot">热度 ★★★★</span></div>
+<h3>9. Arena 开放 Agent Arena 数据集：1 万条真实 Agent 会话免费下载研究</h3><p>12 月 18 日 Arena 随论文一起公开两套数据：Agent Arena 10k 含 10,000 条真实知识工作会话（32 个模型、16 家实验室，带完整对话、工具调用、工作区文件和结果标注），另一套 300 条是已确认的 Agent 失当案例（擅自行动、冒充用户、假装完成各 100 条）。数据在 Hugging Face 免费下载，配套 arena-rank 代码可自己复算排行榜。注意用户提示词为 CC BY 4.0，模型输出受各厂商条款约束，商用前分开看许可。</p>
+<div class="meta"><b>免费内容：</b> 免费下载；提示词 CC BY 4.0，模型输出遵各厂商条款；适合做 Agent 评测与复盘</div>
+<div class="foot"><span>来源：据 Arena 12-18 数据发布报道</span><a class="go" href="https://minerka.com/stories/arena-agent-arena-paper-data/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源工具</span><span class="hot">热度 ★★★</span></div>
+<h3>10. Pluralis Lampas 开源：11 张显卡跨 7 国跑 1.6T 模型，引擎 Apache 2.0</h3><p>12 月 17 日 Pluralis Research 宣布用 7 个欧洲国家的 11 张 RTX PRO 6000 显卡、只靠公共互联网流水线并行，跑起 1.6T 参数的 DeepSeek V4 Pro，单请求中位速度 17.8 Token/秒，并把推理引擎 Lampas、GPU 内核和放置算法以 Apache 2.0 开源在 GitHub。复现整套约需租机 545 美元，不是家用方案，价值在给分布式推理留了一套可查的代码；环上每个节点都能看到激活数据，没有隐私保证，别拿它跑私密内容。</p>
+<div class="meta"><b>免费内容：</b> 代码 Apache 2.0 免费；复现需租多台 96GB 显卡；无隐私保证，仅供研究</div>
+<div class="foot"><span>来源：据 Pluralis Research 12-17 发布报道</span><a class="go" href="https://ai123.com/newshub/21092" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★</span></div>
+<h3>11. AxForge：新账号每 30 天 300 万免费 Token，欧洲机房零留存（12-19 核实）</h3><p>常青条目，12 月 19 日目录核实仍在：欧洲推理服务 AxForge 官方页面写明每个新账号每 30 天含 300 万 serverless Token，可用于 Qwen3.8-27B、GLM-5.3-Flash、DeepSeek V4.1 Flash 等模型，OpenAI 兼容接口，机房在斯德哥尔摩与马拉加，官方称提示词不落盘、不用于训练。门槛是需要一次卡验证（官方称不扣费），与部分目录标注的免卡口径不一致，以官网为准；额度用完即停、不自动续费，付费套餐会替代免费额度。</p>
+<div class="meta"><b>免费内容：</b> 每 30 天 300 万 Token；需卡验证（官方称不扣费）；欧洲机房，官方称零留存</div>
+<div class="foot"><span>来源：AxForge 官方页面（12-19 核实口径）</span><a class="go" href="https://axforge.ai/cheap-llm-inference/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article></div>
+<div class="note">提醒：ZCode 的 1 亿 Token 只在客户端内用、不是通用 API 额度，两批合计每账号每设备限领一次，第一批领过别再蹲第二批；领不到弹窗多半是名额已完，不要找第三方代领。OpenRouter 与 INTELLECT-4 的免费端点可能留存数据用于改进模型，私密代码和个人信息不要发进去。开源模型基准多为厂商自报，权重免费但硬件和电费自理。免费额度口径变化快，领取前在官方页面再核对一遍；凡是弹窗默认勾选自动计费的，先取消再确认。所有链接为来源直达。</div>
+</section>
+<footer><div class="wrap">© 2026 dafa.loc.cc · 大发 AI 免费情报站<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。<br>联系方式 / Contact：X <a href="https://x.com/tudou9519" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">@tudou9519</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9600075ec814441ac01bd5ce32e21a3"}'></script></body></html>
