@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-21",
+ "no": 6,
+ "title": "MOSS 限免今天下午收窗、明天新模型接棒 + 蚂蚁数科冬促 2000 Credits + 10 亿 Token 其实值 42 美元",
+ "intro": "周一这期的主线是「窗口在关、也在开」：模思 MOSS 的 VL 与 Live 限免今天 15:00 恢复计费，但明天 15:00 新的音视频模型 MOSS-MOVA-1.1 上线限免，等于无缝换一波；国内新额度看蚂蚁数科 DTMaaS 冬促，新客 2000 Credits 通调多类模型。海外最热的「10 亿免费 Token」要先泼冷水——Articul8 Bivia 按自家定价折算约值 42 美元，且是决策模型不是聊天模型；创刊号写过的 Inception 1 亿 Token 则被官方告知整个 API 12 月 28 日停服，领了的这周用完并导出数据。开源侧 Loyal 把 35B 模型三值压缩到 16GB 开放权重，LangChain 的 Agent 评估模型在 Vercel 上免到年底。",
+ "note": "提醒：①限免与赠额以官方控制台显示为准，领前看清有效期与是否自动转付费；②大额 Token 先折算成钱再决定值不值得注册；③免费档常有数据留存/训练条款，敏感内容不要发；④本站只整理官方公开免费信息，不放邀请返佣链接。",
+ "items": [
+  {
+   "name": "模思 MOSS：VL/Live 限免今天 15:00 收窗，明天 15:00 MOVA-1.1 音视频模型限免上线",
+   "tag": "限时活动",
+   "score": "★★★★★",
+   "detail": "MOSS 官方平台公告写明：MOSS-VL 系列与 MOSS-Live 1.1 的限时免费预计今天（12 月 21 日）15:00 恢复计费；紧接着明天 12 月 22 日 15:00，MOSS-MOVA-1.1 上线并限时免费，支持文生与首尾帧音视频同步生成。昨天本报写过 Live 收窗，今天的新信息是 VL 一并收窗、且 MOVA 接棒的时间与能力已官方确认。想试视觉理解的赶在今天下午前，想试音视频生成的明天蹲点。",
+   "meta": "VL/Live 限免至 12-21 15:00；MOVA-1.1 12-22 15:00 上线限免，截止日未公布；需 MOSS 平台账号与 API Key",
+   "source": "MOSS 官方平台公告（12-21 核实）",
+   "url": "https://platform.moss.cn/app/api-keys"
+  },
+  {
+   "name": "蚂蚁数科 DTMaaS 冬促：新客免费 2000 Credits，通调文本/图像/视频模型",
+   "tag": "新用户赠额",
+   "score": "★★★★★",
+   "detail": "12 月 19 日新核到的活动：蚂蚁集团旗下蚂蚁数科大模型平台 DTMaaS 支付宝冬促，符合条件的新客限领 1 份 2000 Credits，开通后 1 个月有效，一份额度通调文本、图像、视频、语音、向量等多类模型，官方估算约够 4000 次对话或约 96 张高清图或约 20 秒视频。领取要把活动链接发到支付宝消息里打开核验资格，再回平台建 Token Plan for Agent 类型 API Key。另有注册新客 1000 Credits 的常规档，与冬促包是两回事，以控制台为准。本站不放邀请链接，邀请类加赠不写。",
+   "meta": "2000 Credits，新客限 1 份，开通后 1 个月有效；仅限支付宝冬促入口领取，资格以页面核验为准；中国大陆",
+   "source": "据赛博鸡蛋 12-19 核验蚂蚁数科官方活动页报道",
+   "url": "https://jidan.si/free/586-antdigital-dtmaas-winter-free-2000-credits"
+  },
+  {
+   "name": "Articul8 Bivia「10 亿免费 Token」：前 1 万名可领，折算约值 42 美元，是决策模型",
+   "tag": "新用户赠额",
+   "score": "★★★★",
+   "detail": "这周海外传得最凶的大额赠额。12 月 20 日有作者逐字读了官方产品页：前 10,000 名早期用户最高领 10 亿 Token、无需订阅；但页面同屏标价每百万输入 Token 0.042 美元，10 亿折算约 42 美元。更关键的是 Bivia 是决策模型——读文本/图片/PDF/音视频后返回带置信度的结构化决策，不生成文章，当通用聊天模型会失望。官方未公布剩余名额与截止日，实际到账以账号余额为准。做 Agent 路由/判断环节的人值得领，普通聊天用户跳过。",
+   "meta": "最高 10 亿 Token（约值 $42），前 1 万名；决策模型非通用 LLM；名额与截止日官方未公布",
+   "source": "据 DEV 社区 12-20 逐字核验 Articul8 官方产品页报道",
+   "url": "https://dev.to/tomtoptomtop/1-billion-free-tokens-worth-42-reading-the-articul8-and-inception-fine-prdevtoolsapillmaiint-3fga"
+  },
+  {
+   "name": "Inception 1 亿免费 Token 更新：官方称 Mercury API 12 月 28 日停服，这周用完",
+   "tag": "限时活动",
+   "score": "★★★★",
+   "detail": "创刊号收过 Inception 新账号送 1 亿 Token、无需绑卡。12 月 20 日核到实质变化：其官方快速开始页顶部横幅写明 Mercury API 正在下线，完整可用到 12 月 28 日，之后服务停止、Key 失效、平台数据删除。也就是说现在仍可注册领额度，但只剩一周使用期。已领的把批量评测/跑批排在这周，并提前导出要保留的数据；没领的除非有现成任务要跑，否则不必为一周窗口新接入。",
+   "meta": "1 亿 Token 仍可领；API 12-28 停服、数据删除；无需绑卡，OpenAI 兼容接口",
+   "source": "据 DEV 社区 12-20 引 Inception 官方文档横幅报道",
+   "url": "https://dev.to/tomtoptomtop/1-billion-free-tokens-worth-42-reading-the-articul8-and-inception-fine-prdevtoolsapillmaiint-3fga"
+  },
+  {
+   "name": "Loyal Pack of Pups：35B 三值权重 MoE 开源，整包 16.05GB，Apache 2.0",
+   "tag": "开源模型",
+   "score": "★★★★",
+   "detail": "12 月 19 日 Loyal AI 在 X 官宣、权重上架 Hugging Face：基于 Qwen4-35B-A3B 的三值权重混合专家模型，含 Engram 查找表与分词器整包 16.05GB，而同模型 16 位存储约 111GB，官方称保留约 92% 基座分数、宣称低至 3.4GB 内存可跑（不同来源口径 8.8–16GB，以自己硬件实测为准）。Apache 2.0 许可，本地私有部署的门槛被压到消费级。分数为厂商自报，独立验证刚开始。",
+   "meta": "Apache 2.0 权重免费下载，16.05GB；内存口径各源不一需实测；基准为厂商自报",
+   "source": "据 Loyal AI 12-19 官宣与 Hugging Face 上架报道",
+   "url": "https://emergent.fm/items/101"
+  },
+  {
+   "name": "LangChain raven-1：Agent 轨迹评估模型在 Vercel AI Gateway 免费到 12 月 31 日",
+   "tag": "免费 API",
+   "score": "★★★★",
+   "detail": "Vercel 官方更新日志 12 月 18 日宣布：LangChain 的 raven-1 上架 AI Gateway，免费至 12 月 31 日。它不是聊天模型，而是给整个 Agent 运行轨迹打分的决策/评估模型，一次可读入消息、工具调用与结果全记录，上下文达 500 万 Token。用 AI SDK 构建 Agent 的人可以在年底前零成本把评估环节跑通，之后价格以 Vercel 页面为准。",
+   "meta": "免费至 2026-12-31；需 Vercel AI Gateway 账号；评估模型，非通用对话",
+   "source": "Vercel 官方更新日志（12-18）",
+   "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free"
+  },
+  {
+   "name": "Arena API 老用户送 25 美元额度：仅限此前已注册账号，领取后 30 天有效",
+   "tag": "新用户赠额",
+   "score": "★★★",
+   "detail": "Arena API 12 月中旬向所有人开放后，12 月 18–19 日多家追踪确认：此前已注册的早期账号可领 25 美元全模型 API 额度，领取后 30 天有效，入口在 Arena 发的邮件里点 Claim 按钮。新注册用户没有这 25 美元，不要为此新开号。另有限时充值双倍额度（上限 250 美元）属付费活动，本站只报免费部分。官方未公布领取截止日，收到邮件的尽早领。",
+   "meta": "$25 额度，仅限早期已注册账号；领取后 30 天有效；新号无此额度",
+   "source": "据 AI Promo Now 与社区 12-18/19 核实报道",
+   "url": "https://www.aipromonow.com/en/promos/arena-api-early-users-25-credits"
+  },
+  {
+   "name": "腾讯 EdgeOne Makers 免费版：每月 50 万内置模型 Token，免绑卡（12-20 核实仍在）",
+   "tag": "免费 API",
+   "score": "★★★",
+   "detail": "长期免费档，12 月 20 日免费额度目录复核仍在架：EdgeOne Makers 免费版每账号每月 50 万 Token，内置 DeepSeek、MiniMax、混元等模型经统一网关调用，兼容 OpenAI 与 Anthropic 协议，不用绑信用卡、不用自备各家 Key，同账号所有项目共享额度。适合给小项目/Agent 原型接模型接口。官方未写截止日，额度规则可能调整，以控制台为准。",
+   "meta": "每月 50 万 Token，自动到账；免绑卡；仅限内置模型，自带 Key 调用不占此额度",
+   "source": "免费额度目录 12-20 复核与腾讯 EdgeOne 公开说明",
+   "url": "https://freetokens.custats.info/offers/tencent-edgeone-makers-free-llm-api.html"
+  },
+  {
+   "name": "Zapier MCP 工具调用限时免费：到 2027 年 1 月 5 日不扣 Tasks，免费版每天 250 次",
+   "tag": "限时活动",
+   "score": "★★★",
+   "detail": "Zapier 官方文档写明：2026 年 11 月 23 日至 2027 年 1 月 5 日美东中午，通过 MCP 的成功工具调用不消耗 Tasks 额度；免费版与试用账号每天最多 250 次，付费套餐不限次数。把 Claude/ChatGPT/Cursor 接到 Zapier MCP 后，可在窗口内零成本把跨应用自动化链路跑通。1 月 5 日后每次成功调用恢复扣 1 个 Task，搭工作流时按恢复计费后的成本规划。",
+   "meta": "免费至 2027-01-05 美东中午；免费版 250 次/天；失败调用不扣额度",
+   "source": "Zapier 官方 MCP 文档（12-21 核实）",
+   "url": "https://docs.zapier.com/mcp/usage"
+  },
+  {
+   "name": "Tarry：MIT 开源的本地个人 Agent，手机发消息、家里电脑干活",
+   "tag": "免费工具",
+   "score": "★★★",
+   "detail": "12 月 20 日新上架的开源工具：Tarry 在自家电脑上运行 Claude Code 或 Codex，你从手机发消息派活，结果以待办、书签、日历与笔记形式落回桌面，数据留在本地而非云端聊天记录。MIT 许可免费。刚发布、独立评测还没有，适合愿意折腾本地 Agent 的人尝鲜；模型本身的调用费用仍按你自己的 Claude/Codex 账号算。",
+   "meta": "MIT 开源免费；需自备电脑与 Claude Code/Codex 账号；新发布，稳定性未验证",
+   "source": "据 Fresh Weights 12-20 收录报道",
+   "url": "https://freshweights.com/launch/tarry-chat-with-a-personal-agent-running-on-a-home-pc/"
+  }
+ ]
+}
