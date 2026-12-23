@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>登黄龙岛领千问办公一年会员 + Kimi K3.2 Flash 全量上线 + Claude 免费档换上 Sonnet 5.6 · 大发 AI 免费情报站</title><meta name="description" content="今天的主线是「免费入口换挡」：浙江黄龙岛把 Token 做成公共服务，预约登岛就能申领千问办公一年会员，长期旅居创业者全年约 10 亿 Token；Kimi 首款 Flash 模型昨天全量铺进网页、App、Work 和 Code，百万上下文先在产品里免费用起来，API 和权重还要等几周；Anthropic 前天把 Sonnet 5.6 直接设成 Claude 免费档默认模型，免费用户不用领、打开就是新模型。开源侧昨天密集放权重——APUS Reflex 4、英伟达 Dory2.0-4B、蚂蚁 Ichnia-base、上智院 Sage-A1.5-27B。最赶时间的一条在文末：腾讯云 OpenClaw 免费服务器明天（12 月 24 日）截止，每天只有 100 个名额。今天也剔除了两条「旧闻回锅」：网上热传的 Qwen3.5 三款和美团 LongCat-2.0 开源，实际分别是今年 2 月和 6 月的发布，不冒充新消息收进来。">
+<meta property="og:title" content="登黄龙岛领千问办公一年会员 + Kimi K3.2 Flash 全量上线 + Claude 免费档换上 Sonnet 5.6 · 大发 AI 免费情报站"><meta property="og:description" content="今天的主线是「免费入口换挡」：浙江黄龙岛把 Token 做成公共服务，预约登岛就能申领千问办公一年会员，长期旅居创业者全年约 10 亿 Token；Kimi 首款 Flash 模型昨天全量铺进网页、App、Work 和 Code，百万上下文先在产品里免费用起来，API 和权重还要等几周；Anthropic 前天把 Sonnet 5.6 直接设成 Claude 免费档默认模型，免费用户不用领、打开就是新模型。开源侧昨天密集放权重——APUS Reflex 4、英伟达 Dory2.0-4B、蚂蚁 Ichnia-base、上智院 Sage-A1.5-27B。最赶时间的一条在文末：腾讯云 OpenClaw 免费服务器明天（12 月 24 日）截止，每天只有 100 个名额。今天也剔除了两条「旧闻回锅」：网上热传的 Qwen3.5 三款和美团 LongCat-2.0 开源，实际分别是今年 2 月和 6 月的发布，不冒充新消息收进来。">
+<style>:root{--acc:#d92b1f;--bg:#fff8f0;--card:#ffffff;--glow:rgba(255,140,40,.35);--grad:linear-gradient(135deg,#e63a1e,#f59e0b);--head:rgba(255,248,240,.88);--hot:#e8760a;--ink:#23150a;--line:#f3ddc8;--mut:#7a5c48;--tagbg:#fff0e2;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:var(--head);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;box-shadow:0 8px 24px var(--glow)}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--acc)}
+.hero{padding:64px 0 34px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.55;pointer-events:none}
+.kicker{display:inline-block;padding:4px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:999px;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:20px 0 14px}
+h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:760px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:140px}
+.stat b{display:block;font-size:26px;color:var(--acc)}
+.stat span{font-size:13px;color:var(--mut)}
+.issue-head{margin:44px 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.issue-head h2{font-size:28px;margin:0}
+.date{color:var(--mut);font-size:15px}
+.intro{color:var(--mut);max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .top{display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;padding:3px 11px;border-radius:999px;background:var(--tagbg);color:var(--acc);font-weight:700;letter-spacing:1px}
+.hot{margin-left:auto;font-size:13px;color:var(--hot);font-weight:800}
+.card h3{margin:0;font-size:19px;line-height:1.45}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.meta{font-size:14px;background:var(--tagbg);border-radius:12px;padding:10px 14px}
+.meta b{color:var(--acc)}
+.foot{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.go{margin-left:auto;background:var(--grad);color:#fff;padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.go:hover{opacity:.88}
+.archive{margin:30px 0 60px;display:grid;gap:12px}
+.arc{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.arc:hover{border-color:var(--acc)}
+.arc .d{color:var(--acc);font-weight:800;white-space:nowrap}
+.arc .t{font-weight:700}
+.arc .n{margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:56px}
+.note{background:var(--tagbg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--mut);font-size:14px;margin:26px 0}
+@media(max-width:640px){.nav nav{gap:12px;font-size:14px}.hero{padding:42px 0 22px}}
+/* --- 2026-12-19 纯 CSS 高级感升级（借 React Bits/Aceternity 视觉思路，无 JS） --- */
+body{background-image:radial-gradient(900px 480px at 85% -5%,var(--glow),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(245,158,11,.14),transparent 60%)}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .kicker,.hero h1,.hero .lead,.hero .stats{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .stats{animation-delay:.24s}
+h1 .hl{background-size:200% 100%;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.kicker{background:var(--card);box-shadow:0 4px 18px var(--glow)}
+.stat{background:linear-gradient(160deg,var(--card),var(--tagbg));box-shadow:0 10px 30px rgba(35,21,10,.06);transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:0 16px 36px var(--glow)}
+.card{position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(35,21,10,.05);transition:transform .22s,border-color .22s,box-shadow .22s}
+.card::before{content:'';position:absolute;inset:0 0 auto;height:3px;background:var(--grad);opacity:0;transition:opacity .22s}
+.card::after{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at 50% -10%,var(--glow),transparent 65%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(35,21,10,.12)}
+.card:hover::before,.card:hover::after{opacity:1}
+.card>*{position:relative;z-index:1}
+.go{box-shadow:0 6px 18px var(--glow);transition:transform .18s,opacity .18s}
+.go:hover{transform:translateY(-1px)}
+.arc{transition:transform .2s,border-color .2s,box-shadow .2s}
+.arc:hover{transform:translateX(4px);box-shadow:0 12px 30px rgba(35,21,10,.08)}
+.issue-head h2{letter-spacing:.5px}
+::selection{background:var(--acc);color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark">发</span>大发 AI 免费情报站</a>
+<nav><a href="../index.html">今日一期</a><a href="../archive.html">往期归档</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<section class="wrap">
+<div class="issue-head"><h2>登黄龙岛领千问办公一年会员 + Kimi K3.2 Flash 全量上线 + Claude 免费档换上 Sonnet 5.6</h2><span class="date">2026-12-23 · 第 8 期 · 10 条</span></div>
+<p class="intro">今天的主线是「免费入口换挡」：浙江黄龙岛把 Token 做成公共服务，预约登岛就能申领千问办公一年会员，长期旅居创业者全年约 10 亿 Token；Kimi 首款 Flash 模型昨天全量铺进网页、App、Work 和 Code，百万上下文先在产品里免费用起来，API 和权重还要等几周；Anthropic 前天把 Sonnet 5.6 直接设成 Claude 免费档默认模型，免费用户不用领、打开就是新模型。开源侧昨天密集放权重——APUS Reflex 4、英伟达 Dory2.0-4B、蚂蚁 Ichnia-base、上智院 Sage-A1.5-27B。最赶时间的一条在文末：腾讯云 OpenClaw 免费服务器明天（12 月 24 日）截止，每天只有 100 个名额。今天也剔除了两条「旧闻回锅」：网上热传的 Qwen3.5 三款和美团 LongCat-2.0 开源，实际分别是今年 2 月和 6 月的发布，不冒充新消息收进来。</p>
+<div class="grid"><article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>1. 黄龙岛「Token 自由岛」：预约登岛领千问办公一年会员，旅居创业者全年约 10 亿 Token</h3><p>12 月 22 日，浙江嵊泗县联合阿里公益、千问办公宣布把黄龙岛打造成国内首个「Token Free」海岛：游客按规则预约登岛、凭指定住宿订单在社区中心核验，可免费申领千问办公一年会员，离岛后仍可继续用；长期旅居的创业者可另行申请专项 AI 权益，个人全年可免费申领约 10 亿千问办公 Token，参与岛上公益改造任务还能再拿额外 Token。注意这不是线上福利——必须真的上岛核验，Token 也只在千问办公产品内以积分形式使用，不是通用 API 额度。适合本来就想去舟山旅居的数字游民，专程为会员跑一趟先算路费。</p>
+<div class="meta"><b>免费内容：</b> 千问办公一年会员（登岛核验领取）+ 旅居创业者约 10 亿 Token/年；需预约登岛并凭住宿订单核验，名额与规则以活动方公告为准</div>
+<div class="foot"><span>来源：据 IT之家 12-22 引嵊泗县/阿里公益/千问办公联合宣布报道，浙江日报同步报道</span><a class="go" href="https://www.ithome.com/1/045/545.htm" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★★</span></div>
+<h3>2. Kimi K3.2 Flash：昨天全量上线网页/App/Work/Code，百万上下文先免费用</h3><p>12 月 22 日月之暗面发布首款 Flash 模型 Kimi K3.2 Flash：100 万 Token 上下文、原生支持图片和视频输入，主打日常高频活（改代码、跑测试、文档抽取、并行探索），官方明说复杂任务仍不如 K3.1 Pro。产品端昨天起在 Kimi.ai、Kimi App、Kimi Work、Kimi Code 陆续上线，官方称 12 小时内覆盖全量用户——今天打开应该就能切到它。API 和模型权重官方写明未来几周才开放，API 定价已公布（输入 2 元/百万 Token、缓存命中 0.04 元），但现在还调不到、更没开源，别被「已开源」标题骗。免费账号的可用额度以客户端显示为准。</p>
+<div class="meta"><b>免费内容：</b> 产品端已上线可直接试（免费额度以客户端为准）；API 与权重未来几周开放，API 输入 2 元/百万 Token</div>
+<div class="foot"><span>来源：Kimi 官方博客 12-22 发布页</span><a class="go" href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★★</span></div>
+<h3>3. Claude 免费档默认模型换成 Sonnet 5.6：不用领，打开就是新模型</h3><p>12 月 21 日 Anthropic 发布 Opus 5.6 与 Sonnet 5.6，并把 Sonnet 5.6 直接设为 claude.ai 免费计划的默认模型——免费用户什么都不用做，新开对话就是这一代，官方称其日常回答更清楚、高频任务更可靠，API 价格与上一代相同（输入 2 美元/输出 10 美元每百万 Token，API 本身收费）。同批还有假期额度：符合条件的付费套餐 12 月 21 日到 1 月 3 日用量上限最高 2 倍，老用户另有一次免费额度重置需在太平洋时间 12 月 24 日 23:59 前用掉。免费档的用量上限官方未公布新数字，以账号显示为准；部分敏感请求会被新安全分类器转到旧模型。</p>
+<div class="meta"><b>免费内容：</b> 免费档默认即 Sonnet 5.6，无需领取；付费档假期用量最高 2 倍至 1-03（太平洋时间），免费重置 12-24 23:59 前用掉</div>
+<div class="foot"><span>来源：Anthropic 官方发布页（12-21）</span><a class="go" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>4. 腾讯云 OpenClaw 免费服务器：2 核 4G + 1000 AI 积分，明天 12-24 截止、每天 100 个名额</h3><p>这条不是新活动，但明天就关窗，所以今天必须提醒：腾讯云 OpenClaw 云服务器（AI 型 2 核 4G3M，含 1000 AI 积分）免费领 30 天，活动截止 12 月 24 日 23:59，每天限量 100 个名额、先到先得。开通后 30 天内按指引完成 Agent 数据迁移，回到活动页主动点「领取奖励」可再续 3 个月免费——不点不会自动到账。需腾讯云国内站账号完成个人或企业实名，协作者/子用户不能参加。免费期到期后按刊例价续费，到期前看清续费提示；QClaw 本体也在 12 月 24 日停运，老用户数据迁移别拖过明天。</p>
+<div class="meta"><b>免费内容：</b> 免费 30 天（2 核 4G3M + 1000 AI 积分），迁移成功再续 3 个月；截止 12-24 23:59，每日 100 个名额，需国内站实名账号</div>
+<div class="foot"><span>来源：腾讯云官方活动页 + 羊毛Go 12-22 核验领取流程</span><a class="go" href="https://cloud.tencent.com/act/pro/datamigration" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★</span></div>
+<h3>5. APUS Reflex 4 开源：35B-A3B 决策模型，号称千万上下文、16GB Mac 可跑</h3><p>12 月 22 日 APUS AI 发布并开源决策模型 Reflex 4：35B 总参数、每 Token 激活 3B，Apache 2.0，权重和推理代码在 Hugging Face，另有 MLX/GGUF 量化版。官方卖点是自研稀疏注意力 + SSD 缓存 KV，号称原生最高 1000 万 Token 上下文、最低 16GB 统一内存 Mac 可本地推理（16GB 适合 1M 以内日常任务，满血千万上下文建议 32GB 以上加充足 NVMe）。要泼的冷水也在官方仓库里：GGUF 版模型卡写明长文档模式仍是实验性质，1M 和 10M 都未做端到端验证；长上下文六榜 69.9% 综合第一是厂商口径。想玩本地 Agent 决策的可以下量化版试，生产别急。</p>
+<div class="meta"><b>免费内容：</b> 权重免费下载，Apache 2.0；16GB Mac 可跑日常档，千万上下文需 32GB+ 与大 SSD 且官方标注未端到端验证</div>
+<div class="foot"><span>来源：据 DoNews/同花顺 12-22 引 APUS AI 发布报道，权重在 Hugging Face 官方仓库</span><a class="go" href="https://huggingface.co/apus-ailab/APUS-Reflex4-10M" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★</span></div>
+<h3>6. 英伟达 Dory2.0-4B 开源：4B 小模型同一权重可「循环思考」1–4 圈</h3><p>12 月 22 日英伟达 Nemotron Labs 在 Hugging Face 放出 Dory2.0-4B：只有 40 亿参数，同一份权重可按请求把共享层循环跑 1 到 4 圈，简单活跑 1 圈求快、难题跑 4 圈求准，官方推荐默认 2 圈。OpenMDW 1.1 许可（可商用），有 BF16、NVFP4、GGUF 三种格式，上下文最高 256K，仅支持英文。英伟达自测 AIME25 从 1 圈的 74.8 升到 4 圈的 94.6、输出还更短——全是单次自测、无独立复现。工具链是短板：vLLM 和 llama.cpp 支持都还在上游评审中，目前要用官方指定分支，不是下载即跑。</p>
+<div class="meta"><b>免费内容：</b> 权重免费下载，OpenMDW 1.1 可商用；256K 上下文、英文为主；推理框架支持未合并进正式版</div>
+<div class="foot"><span>来源：据 AI Frontier Post 12-22 核查英伟达研究公告与 Hugging Face 模型卡报道</span><a class="go" href="https://aifrontierpost.com/articles/nvidia-dory2-looped-model-4b-dec22/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★</span></div>
+<h3>7. 蚂蚁 Ichnia-base 开源：35B-A3B 深度研究 Agent，Apache 2.0 附训练轨迹</h3><p>蚂蚁 AQ-MedAI 团队 12 月 21 日晚把 Ichnia-base 权重上传 Hugging Face、22 日补齐模型卡与 Apache 2.0 许可证：35B 总参数、约 3B 激活，基于 Qwen3.6-35B-A3B，专为多步深度研究训练——跨来源查证、对比冲突答案、跟踪待验证项，上下文 262K，单任务预算最高 300 轮研究。附带公开 6,309 条训练轨迹数据集。作者自报 BrowseComp 88.1%、带工具的 Humanity&#x27;s Last Exam 文本子集 63.5%，称 40B 以下同类领先，无独立复现。注意：放出的只有通用研究版，论文里的医疗专用版 Ichnia-med 权重不在本次开源内，别拿它做医疗用途。</p>
+<div class="meta"><b>免费内容：</b> 权重 + 6,309 条训练轨迹免费下载，Apache 2.0；BF16 约 70GB 量级需自备算力；医疗版未开源</div>
+<div class="foot"><span>来源：Hugging Face 官方仓库 AQ-MedAI/Ichnia（12-22 模型卡）</span><a class="go" href="https://huggingface.co/AQ-MedAI/Ichnia" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★★</span></div>
+<h3>8. 上智院 Sage-A1.5-27B 开源：27B 稠密科研 Agent，Apache 2.0</h3><p>上海人工智能实验室 12 月 21 日在 ModelScope 与 Hugging Face 放出 Sage-A1.5-27B，22 日 HF 模型卡公开：27B 稠密模型，基于 Qwen3.8-27B，面向多步科研任务，能把问题拆给子 Agent 并行查证、冲突时改计划，上下文 256K（YaRN 可扩到 512K），Apache 2.0，附 vLLM/SGLang 部署命令。实验室自测 GAIA 93.2、高于其对比表里的 Kimi-K3 与 GLM-5.3，但同一张表里自家 10 月的 MoE 版 Sage-A1.5 还有 95.2，分数全是自报、无第三方复现。权重文件 55.59GB，不是笔记本模型，下载前先确认显存。</p>
+<div class="meta"><b>免费内容：</b> 权重免费下载，Apache 2.0；55.59GB BF16，需服务器级显存自部署，无托管 API</div>
+<div class="foot"><span>来源：据 Poixe AI 12-22 核查 InternScience 官方模型卡报道</span><a class="go" href="https://poixeai.github.io/blog/posts/zh/sage-a1-5-27b-research-agent/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源模型</span><span class="hot">热度 ★★★</span></div>
+<h3>9. LiveKit WakeWord 2 开源：唤醒词引擎 Apache 2.0，浏览器到 ESP32 都能跑</h3><p>12 月 22 日 LiveKit 发布 WakeWord 2 开源唤醒词库：代码、预训练编码器和模型权重全部 Apache 2.0，自己训练的唤醒词模型可直接商用。官方自测在带噪声、同音词、多说话人的真实测试集上，0.5 次误唤醒/小时下检出率 89%，约为次优模型两倍；训练一条短语约 11 分钟（数据中心 GPU、约 1000 条生成音频）。标准模型约 7MB，可在浏览器、服务器、Python/Swift/Node 本地运行，音频不出设备；微型版 451KB 可跑 ESP32。旧版 openWakeWord 模型不兼容新客户端，升级要重新训练短语；训练音频生成若用 LiveKit 云服务会消耗其额度，本地推理本身不收费。</p>
+<div class="meta"><b>免费内容：</b> 代码与权重免费，Apache 2.0 可商用；本地运行不收费，训练需 GPU 或云额度</div>
+<div class="foot"><span>来源：LiveKit 官方博客 12-22 发布页</span><a class="go" href="https://livekit.com/blog/livekit-wakeword-2" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★</span></div>
+<h3>10. Synap 免费 API 条款更新：首日 10 万 Token，之后每天 3 万，不用绑卡</h3><p>免费网关 Synap by Linkrra 12 月 21 日更新了免费条款，12 月 22 日有第三方无卡实测开通并调用成功：只免费一个模型 qwen3-coder-30b，Google 或邮箱登录建 Key，不用绑卡；首日 10 万 Token + 50 次请求，之后每天 3 万 Token + 25 次请求，每 Key 每分钟 10 次、单次输出上限 4096 Token，输入输出都计数，UTC 0 点重置。旧口径「前 7 天每天 10 万」已作废，按新口径算。额度不大，适合给编程工具当备用小水管；小网关稳定性与数据条款自查，敏感代码别发。</p>
+<div class="meta"><b>免费内容：</b> 首日 10 万 Token/50 次，之后 3 万 Token/25 次每天；不用绑卡，仅 qwen3-coder-30b 一款模型</div>
+<div class="foot"><span>来源：Synap 官方文档免费条款 + 第三方 12-22 无卡实测核对（12-23 复核）</span><a class="go" href="https://synap402.com/docs" target="_blank" rel="noopener">免费直达 →</a></div>
+</article></div>
+<div class="note">提醒：①黄龙岛会员要按规则预约登岛、凭住宿订单核验，不是线上点一下就领，Token 只限千问办公产品内使用；②Kimi K3.2 Flash 的 API 还没开、权重还没放，网上「已开源」的说法不成立，免费额度以客户端显示为准；③开源权重分数多为厂商自测、无独立复现，下载前先看许可证和硬件要求；④免费网关类服务稳定性与数据条款自查，敏感内容不要发；⑤本站只整理官方公开免费信息，不放邀请返佣链接。</div>
+</section>
+<footer><div class="wrap">© 2026 dafa.loc.cc · 大发 AI 免费情报站<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。<br>联系方式 / Contact：X <a href="https://x.com/tudou9519" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">@tudou9519</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9600075ec814441ac01bd5ce32e21a3"}'></script></body></html>
