@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devin 绑 ChatGPT 免费 30 天 + GLM-5.4 权重开放 + 微信小程序 10 亿 Token 报名只剩一周 · 大发 AI 免费情报站</title><meta name="description" content="今天的主线是「假期免费窗口集中开」：Cognition 昨晚宣布 ChatGPT 用户连接账号就能免费拿 Devin 30 天、最高相当于 Max 档用量，1 月 3 日前兑换；智谱 GLM-5.4 昨天把 754B 权重真正放上 Hugging Face，但 780GB 的体量注定是给有集群的人，普通人更值得领的是同批限免——WorkBuddy 国际版 Kimi K3.2 Flash 零积分到 12 月 26 日、OpenRouter 上 Inworld 三款实时语音模型免费到 12 月 31 日、Sybil 43 个开源模型限免跨年。国内最赶时间的是微信小程序成长计划：10 亿 Token 加 10 万张生图，报名 12 月 31 日截止，且今天起官方启动调用来源治理，只能在小程序内用、不能当通用 API。另外提醒两条昨天报过的收窗：腾讯云 OpenClaw 免费服务器今天 23:59 截止，Claude 付费档免费额度重置要在太平洋时间今天 23:59 前用掉。">
+<meta property="og:title" content="Devin 绑 ChatGPT 免费 30 天 + GLM-5.4 权重开放 + 微信小程序 10 亿 Token 报名只剩一周 · 大发 AI 免费情报站"><meta property="og:description" content="今天的主线是「假期免费窗口集中开」：Cognition 昨晚宣布 ChatGPT 用户连接账号就能免费拿 Devin 30 天、最高相当于 Max 档用量，1 月 3 日前兑换；智谱 GLM-5.4 昨天把 754B 权重真正放上 Hugging Face，但 780GB 的体量注定是给有集群的人，普通人更值得领的是同批限免——WorkBuddy 国际版 Kimi K3.2 Flash 零积分到 12 月 26 日、OpenRouter 上 Inworld 三款实时语音模型免费到 12 月 31 日、Sybil 43 个开源模型限免跨年。国内最赶时间的是微信小程序成长计划：10 亿 Token 加 10 万张生图，报名 12 月 31 日截止，且今天起官方启动调用来源治理，只能在小程序内用、不能当通用 API。另外提醒两条昨天报过的收窗：腾讯云 OpenClaw 免费服务器今天 23:59 截止，Claude 付费档免费额度重置要在太平洋时间今天 23:59 前用掉。">
+<style>:root{--acc:#d92b1f;--bg:#fff8f0;--card:#ffffff;--glow:rgba(255,140,40,.35);--grad:linear-gradient(135deg,#e63a1e,#f59e0b);--head:rgba(255,248,240,.88);--hot:#e8760a;--ink:#23150a;--line:#f3ddc8;--mut:#7a5c48;--tagbg:#fff0e2;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:var(--head);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;box-shadow:0 8px 24px var(--glow)}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--acc)}
+.hero{padding:64px 0 34px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.55;pointer-events:none}
+.kicker{display:inline-block;padding:4px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:999px;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:20px 0 14px}
+h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:760px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:140px}
+.stat b{display:block;font-size:26px;color:var(--acc)}
+.stat span{font-size:13px;color:var(--mut)}
+.issue-head{margin:44px 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.issue-head h2{font-size:28px;margin:0}
+.date{color:var(--mut);font-size:15px}
+.intro{color:var(--mut);max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .top{display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;padding:3px 11px;border-radius:999px;background:var(--tagbg);color:var(--acc);font-weight:700;letter-spacing:1px}
+.hot{margin-left:auto;font-size:13px;color:var(--hot);font-weight:800}
+.card h3{margin:0;font-size:19px;line-height:1.45}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.meta{font-size:14px;background:var(--tagbg);border-radius:12px;padding:10px 14px}
+.meta b{color:var(--acc)}
+.foot{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.go{margin-left:auto;background:var(--grad);color:#fff;padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.go:hover{opacity:.88}
+.archive{margin:30px 0 60px;display:grid;gap:12px}
+.arc{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.arc:hover{border-color:var(--acc)}
+.arc .d{color:var(--acc);font-weight:800;white-space:nowrap}
+.arc .t{font-weight:700}
+.arc .n{margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:56px}
+.note{background:var(--tagbg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--mut);font-size:14px;margin:26px 0}
+@media(max-width:640px){.nav nav{gap:12px;font-size:14px}.hero{padding:42px 0 22px}}
+/* --- 2026-12-19 纯 CSS 高级感升级（借 React Bits/Aceternity 视觉思路，无 JS） --- */
+body{background-image:radial-gradient(900px 480px at 85% -5%,var(--glow),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(245,158,11,.14),transparent 60%)}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .kicker,.hero h1,.hero .lead,.hero .stats{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .stats{animation-delay:.24s}
+h1 .hl{background-size:200% 100%;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.kicker{background:var(--card);box-shadow:0 4px 18px var(--glow)}
+.stat{background:linear-gradient(160deg,var(--card),var(--tagbg));box-shadow:0 10px 30px rgba(35,21,10,.06);transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:0 16px 36px var(--glow)}
+.card{position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(35,21,10,.05);transition:transform .22s,border-color .22s,box-shadow .22s}
+.card::before{content:'';position:absolute;inset:0 0 auto;height:3px;background:var(--grad);opacity:0;transition:opacity .22s}
+.card::after{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at 50% -10%,var(--glow),transparent 65%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(35,21,10,.12)}
+.card:hover::before,.card:hover::after{opacity:1}
+.card>*{position:relative;z-index:1}
+.go{box-shadow:0 6px 18px var(--glow);transition:transform .18s,opacity .18s}
+.go:hover{transform:translateY(-1px)}
+.arc{transition:transform .2s,border-color .2s,box-shadow .2s}
+.arc:hover{transform:translateX(4px);box-shadow:0 12px 30px rgba(35,21,10,.08)}
+.issue-head h2{letter-spacing:.5px}
+::selection{background:var(--acc);color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark">发</span>大发 AI 免费情报站</a>
+<nav><a href="../index.html">今日一期</a><a href="../archive.html">往期归档</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<section class="wrap">
+<div class="issue-head"><h2>Devin 绑 ChatGPT 免费 30 天 + GLM-5.4 权重开放 + 微信小程序 10 亿 Token 报名只剩一周</h2><span class="date">2026-12-24 · 第 9 期 · 11 条</span></div>
+<p class="intro">今天的主线是「假期免费窗口集中开」：Cognition 昨晚宣布 ChatGPT 用户连接账号就能免费拿 Devin 30 天、最高相当于 Max 档用量，1 月 3 日前兑换；智谱 GLM-5.4 昨天把 754B 权重真正放上 Hugging Face，但 780GB 的体量注定是给有集群的人，普通人更值得领的是同批限免——WorkBuddy 国际版 Kimi K3.2 Flash 零积分到 12 月 26 日、OpenRouter 上 Inworld 三款实时语音模型免费到 12 月 31 日、Sybil 43 个开源模型限免跨年。国内最赶时间的是微信小程序成长计划：10 亿 Token 加 10 万张生图，报名 12 月 31 日截止，且今天起官方启动调用来源治理，只能在小程序内用、不能当通用 API。另外提醒两条昨天报过的收窗：腾讯云 OpenClaw 免费服务器今天 23:59 截止，Claude 付费档免费额度重置要在太平洋时间今天 23:59 前用掉。</p>
+<div class="grid"><article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>1. Devin 绑 ChatGPT 免费 30 天：最高 Max 档用量，1 月 3 日前兑换、不用绑卡</h3><p>12 月 23 日 Cognition 宣布：连接 ChatGPT 账号即可免费使用编程 Agent Devin，最高相当于 Devin Max 套餐（200 美元/月档）的用量，官方动图写明含 200 美元 Devin Cloud 额度，30 天从兑换日算起，兑换截止 1 月 3 日。面向 Devin 免费档用户与新用户，新用户在注册流程里用 ChatGPT 登录领取；需同时连接 GitHub 账号，且 ChatGPT 保持连接期间才有效。要泼的冷水：模型跑 GPT、消耗的是你自己的 ChatGPT 套餐额度，据 Devin 文档可连接的是 Go/Plus/Pro/Business，ChatGPT 免费档与企业档不支持——所以它更像「付费 ChatGPT 用户白拿一个月 Devin 云端机时」，不是零门槛白嫖。不用绑卡，期满不会自动扣费。</p>
+<div class="meta"><b>免费内容：</b> 免费 30 天（最高 Max 档用量，含 200 美元云端额度）；1 月 3 日前兑换，需付费 ChatGPT 套餐 + GitHub，不用绑卡</div>
+<div class="foot"><span>来源：Cognition 官方 X 12-23 宣布，多家媒体同日核对领取页与文档口径</span><a class="go" href="https://app.devin.ai/chatgpt" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源权重</span><span class="hot">热度 ★★★★★</span></div>
+<h3>2. 智谱 GLM-5.4 权重开放：754B 旗舰可免费下载，780GB 只适合有集群的人</h3><p>12 月 23 日 Z.ai 把 GLM-5.4 权重放上 Hugging Face，这是它首个 Loop Transformer 旗舰：中间 28 层跑两遍换更深推理，官方称智力比肩 2T–3T 参数模型（厂商口径，无独立复现）。754B 参数、100 万上下文、读文图视频；默认 MXFP8 权重约 780GB，BF16 版约 1.5TB，官方 vLLM 配方起步就是 4 张 GB300 或 8 张 B300——个人电脑别想了。许可证是自有 GLM-5.4 License：个人与绝大多数企业可免费商用，但年收入超 10 亿美元的「模型即服务」厂商须先过 Z.ai 安全审查（该门槛发布当天从 100 亿美元改到 10 亿美元）。普通人的免费入口仍是智谱平台的 Flash 免费模型，GLM-5.4 本体 API 收费。</p>
+<div class="meta"><b>免费内容：</b> 权重免费下载（MXFP8 约 780GB / BF16 约 1.5TB）；个人可免费商用，超 10 亿美元收入的 MaaS 厂商需安全审查</div>
+<div class="foot"><span>来源：Z.ai 官方 Hugging Face 仓库 12-23 发布，许可证与体积经多家媒体读原文核对</span><a class="go" href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源权重</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>3. 蚂蚁 Agent-Venus 开源：125B/35B 多模态 Agent 模型，权重已上 Hugging Face</h3><p>蚂蚁 Venus 团队（inclusionAI）本周放出 Agent-Venus 系列：面向操作工具、文件、浏览器和桌面应用的多模态 MoE Agent 模型。125BA6B 版总参数 125B、激活 6B，基于 Qwen3.8-Flash-Next，Qwen 社区许可证 1.0；35BA3B 版总参数 35B、激活 3B，Apache 2.0。官方称大版在 20 项能力基准中 17 项第一——厂商自测，无独立复现，且官方明说 vLLM 启动命令只做过配置检查、未做端到端 GPU 推理验证，35B 版示例为单卡、125B 版需四卡。想试 Agent 模型的开发者可以下 35B 版，商用前先分清两个版本的许可证不同。</p>
+<div class="meta"><b>免费内容：</b> 两版权重免费下载；35B 版 Apache 2.0、125B 版 Qwen 社区许可证 1.0，官方推理命令未做端到端验证</div>
+<div class="foot"><span>来源：蚂蚁 inclusionAI 官方 Hugging Face 模型卡（仓库 12-22 创建）</span><a class="go" href="https://huggingface.co/inclusionAI/Agent-Venus-125BA6B" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>4. WorkBuddy 国际版 Kimi K3.2 Flash 零积分：12 月 23–26 日限免，国内版不参加</h3><p>Kimi K3.2 Flash 前天全量上线后，WorkBuddy 昨天接入该模型，国际版 12 月 23 日到 26 日零积分使用：在客户端模型列表里手动切到 Kimi K3.2 Flash 即可（别用 Auto 自动路由），100 万上下文、原生图片视频输入，正好趁 API 还没开放先在真实文件上试。注意边界：零积分只限 WorkBuddy 国际版，国内版按正常积分计费，跑大批量前先在账号中心确认有没有扣积分；具体截止时刻官方未公布，按 26 日当天尽早用完算。</p>
+<div class="meta"><b>免费内容：</b> 国际版零积分使用至 12-26（截止时刻官方未公布）；国内版正常扣积分，需 WorkBuddy 账号</div>
+<div class="foot"><span>来源：据 WorkBuddy 官方账号帖与 AI Promo Now 12-23 核对，国内接入经网易等报道</span><a class="go" href="https://www.aipromonow.com/en/promos/workbuddy-international-kimi-k3-2-flash-free" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>5. 微信小程序成长计划：10 亿 Token + 10 万张生图，报名 12 月 31 日截止</h3><p>这条不是新活动，但报名只剩一周且规则今天变严，所以今天必须报：微信小程序/小游戏成长计划二期送 10 亿 Token 加 10 万张 AI 生图，资源包自申请成功起 6 个月有效，没有云开发环境的另送 6 个月个人版环境、已有的改发 120 元代金券；一账号限参加一次，个人开发者可参加。关键限制今天起生效：官方 12 月 24 日起启动调用来源治理，免费额度只能在小程序基础库、小程序调用的云函数/云托管、云开发控制台三类来源抵扣，其他来源改扣套餐或调用失败——它不是通用 API Key，想拿去供本地 Agent 用的别指望。报名在微信公众平台「行业能力→小程序成长计划」，小游戏走「功能→游戏能力地图→研发能力→AI 成长计划」。</p>
+<div class="meta"><b>免费内容：</b> 10 亿 Token + 10 万张生图，6 个月有效；报名至 12-31，一账号一次，仅限小程序内三类来源调用</div>
+<div class="foot"><span>来源：腾讯云 CloudBase 官方文档 12-23 核实（docs.cloudbase.net/ai/ai-inspire-plan）</span><a class="go" href="https://docs.cloudbase.net/ai/ai-inspire-plan" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>6. OpenRouter 上 Inworld 三款实时语音模型免费：TTS-2/STT-1.5 到 12 月 31 日</h3><p>OpenRouter 本周接入 Inworld 作为推理商，其 Realtime API alpha 里的三款语音模型限时 $0：Realtime TTS-2、TTS-2 Flash（流式合成，官方称首段音频低至 50ms）和 Realtime STT-1.5（流式转写），免费到 12 月 31 日，须选带 :free 的模型 ID，付费版并存别选错。走的是 Realtime WebSocket 接口而非普通 Chat Completions，账号需开通 Realtime 预览且有余额门槛以页面为准；免费模型通用限速适用（每分钟 20 次、未购额度每天 50 次）。做语音 Agent、实时字幕的这周可以零成本测一轮。</p>
+<div class="meta"><b>免费内容：</b> 三款 :free 实时语音端点 $0 至 12-31；需 OpenRouter 账号与 Realtime 预览，免费限速适用</div>
+<div class="foot"><span>来源：OpenRouter 官方 Inworld 模型页与官方 X 12-23 宣布</span><a class="go" href="https://openrouter.ai/inworld" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>7. Sybil 43 个开源模型限免跨年：网页与 API 全免到 1 月 2 日凌晨（北京时间）</h3><p>Manifold Labs 的开源模型聚合站 Sybil 限时全免：43 个开源模型（DeepSeek、GLM、MiniMax、Qwen 等）在网页聊天和 API 都免费、不扣积分不用绑卡，邮箱或 Google 注册即可，OpenAI 兼容接口改 Base URL 就能接。免费期到太平洋时间 2027 年 1 月 1 日 09:00，即北京时间 1 月 2 日凌晨 1 点；之后没有免费档，只有付费套餐与预付额度。两个前提：免费账号有请求限速（具体数值看响应头、文档未写死），且官方 Billing 文档明说限免期未付费请求可能被存储——跑公开评测可以，敏感代码和隐私数据不要发。此为 12 月 23 日对官网与定价页的核对，未注册实测生成。</p>
+<div class="meta"><b>免费内容：</b> 43 个模型网页/API 全免至北京时间 2027-01-02 01:00；不用绑卡，限免期请求可能被存储</div>
+<div class="foot"><span>来源：据白嫖 BaiPiao 12-23 核对 Sybil 官网、定价页与官方文档</span><a class="go" href="https://baipiao.org/free/api/sybil-free-open-models-api/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费 API</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>8. 商汤 SenseNova 公测免费池：每周 120 万积分，12-24 核实仍在</h3><p>长期公测条目、今天核实仍有效才收：商汤日日新 Token Plan 公测期 Free 档 ¥0/月，通用积分池滚动 5 小时 12 万、每周 120 万，Flash-Lite 专属池另有 5 小时 6 万、每周 60 万，接口兼容 OpenAI/Anthropic 格式，手机号验证注册拿 Key 即可、不用绑卡，文生图 U1.6 Lite 公测期无水印。公测结束日官方未公布、只写「限时放量」，积分规则此前调整过，额度耗尽等窗口滚动恢复、不能充值续期。适合零成本试国产多模态与给编程工具挂免费后端，不适合高并发生产。</p>
+<div class="meta"><b>免费内容：</b> 公测 ¥0：通用池 12 万/5 小时、120 万/周 + Flash-Lite 池 6 万/5 小时；手机号验证，结束日未公布</div>
+<div class="foot"><span>来源：商汤 SenseNova 官方订阅方案页，12-24 经免费额度汇总回官方复核</span><a class="go" href="https://blog.8ooc.cn/posts/cheap-api-price-summary/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新用户赠额</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>9. 百度千帆新人包：17 个模型各送 100 万 Token，12-24 核实仍在</h3><p>新用户赠额条目、今天核实仍有效：百度千帆首次开通自动发放 17 个预置模型各 100 万 Token（合计 1700 万），有效期 3 个月，仅抵扣预置模型在线推理、不支持批量推理，活动截止日官方未公布。需要百度云账号完成开通流程，超额后按各模型刊例价计费，领之前先在控制台确认免费额度到账再调用，避免误扣余额。适合想一口气横测多家国产模型的新账号，老账号不补发。</p>
+<div class="meta"><b>免费内容：</b> 17 模型 × 100 万 Token，3 个月有效；首次开通自动发放，仅限预置模型在线推理</div>
+<div class="foot"><span>来源：百度千帆官方页，12-24 经免费额度汇总回官方复核</span><a class="go" href="https://blog.8ooc.cn/posts/cheap-api-price-summary/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>10. 英伟达 NOCA 开源更新：沙箱里跑电脑操作 Agent，v0.0.2 昨天发布</h3><p>英伟达开源的电脑操作 Agent 研究工具包 NOCA 昨天发布 v0.0.2 并登上 GitHub Trending：Agent 本体锁在沙箱里，去驱动隔离目标机上的桌面、浏览器和终端，Apache 2.0。本版新增对 Qwen、DeepSeek、Kimi、GLM、Gemma、Nemotron 等模型的兼容设置与仓库内 Codex harness、Docker 镜像。官方称其在 OSWorld 360 任务上平均部分得分 90.8%——英伟达自测且头条成绩用的是 Claude/GPT 模型，不是开箱即用的成品安全产品，研究者与想自建电脑 Agent 的开发者值得看，普通用户不用装。</p>
+<div class="meta"><b>免费内容：</b> Apache 2.0 开源免费；v0.0.2 于 12-23 发布，研究软件非成品，模型调用费自理</div>
+<div class="foot"><span>来源：英伟达 NOCA GitHub 仓库与发布记录 12-23</span><a class="go" href="https://linkora.top/news/nvidia-noca-open-computer-agent-secure-computer-use-december-2026" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>11. Google Creative Lab 开源 GemJam：8 个音乐技能教 Agent 做浏览器音乐应用</h3><p>12 月 23 日 Google Creative Lab 在 GitHub 开源 GemJam：一组 8 个 Agent 技能，把乐理、记谱、Web Audio 播放、和声分析与 MIDI 控制教给 AI Agent，附 5 个 Next.js 示例应用，面向做数字音乐老师、浏览器乐器类产品的开发者。技能本身免费开源，但示例里 Gemini 请求需要自备 API Key（可用 AI Studio 免费层额度）。小众但完整，想给 Agent 加音乐能力的可以直接抄作业。</p>
+<div class="meta"><b>免费内容：</b> 8 个技能 + 5 个示例应用开源免费；Gemini 调用需自备 Key</div>
+<div class="foot"><span>来源：据 the decoder 12-23 报道 Google Creative Lab GitHub 发布</span><a class="go" href="https://rotative.derc.dev/story/google-creative-lab-open-sources-ai-music-skills-on-840b007c" target="_blank" rel="noopener">免费直达 →</a></div>
+</article></div>
+<div class="note">提醒：①Devin 免费期模型跑在你自己的 ChatGPT 套餐额度上，据其文档 ChatGPT 免费档与企业档不支持连接，先确认套餐再领；②GLM-5.4 与 Agent-Venus 分数多为厂商自测，权重免费不等于跑得动，下载前看许可证与硬件；③Sybil 官方写明限免期未付费请求可能被存储，敏感代码和隐私数据不要发；④微信小程序 10 亿 Token 只能在小程序基础库、云函数/云托管、云开发控制台三类来源抵扣，今天起来源治理生效，别当通用 API 用；⑤本站只整理官方公开免费信息，不放邀请返佣链接。</div>
+</section>
+<footer><div class="wrap">© 2026 dafa.loc.cc · 大发 AI 免费情报站<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。<br>联系方式 / Contact：X <a href="https://x.com/tudou9519" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">@tudou9519</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9600075ec814441ac01bd5ce32e21a3"}'></script></body></html>
