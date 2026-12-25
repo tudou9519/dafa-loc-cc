@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>混元 Hy4.1 flash 正式开源、WorkBuddy 限免到 1 月底 + Claude 免费重置今天 15:59 到期 + dl.new 每周 1000 万 Token 不用绑卡 · 大发 AI 免费情报站</title><meta name="description" content="圣诞节这天的主线是「昨天开的窗、今天别错过收窗」：腾讯混元 Hy4.1 flash 昨天正式发布并开源权重，WorkBuddy 里限免到 2027 年 1 月 31 日、OpenCode 里也限时免费，这是普通人今天最值得先领的一条；Claude 付费档那次免费额度重置则在今天北京时间 15:59 到期，不手动点就作废。海外新额度里门槛最低的是 dl.new：GitHub 登录、不用绑卡，每周 1000 万 DeepSeek V4.1 Flash Token；AxForge、Lyceum、Nebius 也都有新赠额，但都要先过银行卡验证或绑卡开账单，领之前先看清。国内方面，上海电信 AI STORE 的 1 亿 Token 第三期今天开领（仅上海电信手机号），智谱 ZCode 新用户 5 天每天 800 万 Token 昨天核实仍在。开源侧最热的是 Fermion 把 26.4B 推理模型压到 4.8GB 的 Neutrino-2，数字全是厂商自报、许可证也有限制，先看清再下。">
+<meta property="og:title" content="混元 Hy4.1 flash 正式开源、WorkBuddy 限免到 1 月底 + Claude 免费重置今天 15:59 到期 + dl.new 每周 1000 万 Token 不用绑卡 · 大发 AI 免费情报站"><meta property="og:description" content="圣诞节这天的主线是「昨天开的窗、今天别错过收窗」：腾讯混元 Hy4.1 flash 昨天正式发布并开源权重，WorkBuddy 里限免到 2027 年 1 月 31 日、OpenCode 里也限时免费，这是普通人今天最值得先领的一条；Claude 付费档那次免费额度重置则在今天北京时间 15:59 到期，不手动点就作废。海外新额度里门槛最低的是 dl.new：GitHub 登录、不用绑卡，每周 1000 万 DeepSeek V4.1 Flash Token；AxForge、Lyceum、Nebius 也都有新赠额，但都要先过银行卡验证或绑卡开账单，领之前先看清。国内方面，上海电信 AI STORE 的 1 亿 Token 第三期今天开领（仅上海电信手机号），智谱 ZCode 新用户 5 天每天 800 万 Token 昨天核实仍在。开源侧最热的是 Fermion 把 26.4B 推理模型压到 4.8GB 的 Neutrino-2，数字全是厂商自报、许可证也有限制，先看清再下。">
+<style>:root{--acc:#d92b1f;--bg:#fff8f0;--card:#ffffff;--glow:rgba(255,140,40,.35);--grad:linear-gradient(135deg,#e63a1e,#f59e0b);--head:rgba(255,248,240,.88);--hot:#e8760a;--ink:#23150a;--line:#f3ddc8;--mut:#7a5c48;--tagbg:#fff0e2;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:var(--head);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;box-shadow:0 8px 24px var(--glow)}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--acc)}
+.hero{padding:64px 0 34px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.55;pointer-events:none}
+.kicker{display:inline-block;padding:4px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:999px;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:20px 0 14px}
+h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:760px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:140px}
+.stat b{display:block;font-size:26px;color:var(--acc)}
+.stat span{font-size:13px;color:var(--mut)}
+.issue-head{margin:44px 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.issue-head h2{font-size:28px;margin:0}
+.date{color:var(--mut);font-size:15px}
+.intro{color:var(--mut);max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .top{display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;padding:3px 11px;border-radius:999px;background:var(--tagbg);color:var(--acc);font-weight:700;letter-spacing:1px}
+.hot{margin-left:auto;font-size:13px;color:var(--hot);font-weight:800}
+.card h3{margin:0;font-size:19px;line-height:1.45}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.meta{font-size:14px;background:var(--tagbg);border-radius:12px;padding:10px 14px}
+.meta b{color:var(--acc)}
+.foot{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.go{margin-left:auto;background:var(--grad);color:#fff;padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.go:hover{opacity:.88}
+.archive{margin:30px 0 60px;display:grid;gap:12px}
+.arc{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.arc:hover{border-color:var(--acc)}
+.arc .d{color:var(--acc);font-weight:800;white-space:nowrap}
+.arc .t{font-weight:700}
+.arc .n{margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:56px}
+.note{background:var(--tagbg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--mut);font-size:14px;margin:26px 0}
+@media(max-width:640px){.nav nav{gap:12px;font-size:14px}.hero{padding:42px 0 22px}}
+/* --- 2026-12-19 纯 CSS 高级感升级（借 React Bits/Aceternity 视觉思路，无 JS） --- */
+body{background-image:radial-gradient(900px 480px at 85% -5%,var(--glow),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(245,158,11,.14),transparent 60%)}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .kicker,.hero h1,.hero .lead,.hero .stats{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .stats{animation-delay:.24s}
+h1 .hl{background-size:200% 100%;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.kicker{background:var(--card);box-shadow:0 4px 18px var(--glow)}
+.stat{background:linear-gradient(160deg,var(--card),var(--tagbg));box-shadow:0 10px 30px rgba(35,21,10,.06);transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:0 16px 36px var(--glow)}
+.card{position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(35,21,10,.05);transition:transform .22s,border-color .22s,box-shadow .22s}
+.card::before{content:'';position:absolute;inset:0 0 auto;height:3px;background:var(--grad);opacity:0;transition:opacity .22s}
+.card::after{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at 50% -10%,var(--glow),transparent 65%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(35,21,10,.12)}
+.card:hover::before,.card:hover::after{opacity:1}
+.card>*{position:relative;z-index:1}
+.go{box-shadow:0 6px 18px var(--glow);transition:transform .18s,opacity .18s}
+.go:hover{transform:translateY(-1px)}
+.arc{transition:transform .2s,border-color .2s,box-shadow .2s}
+.arc:hover{transform:translateX(4px);box-shadow:0 12px 30px rgba(35,21,10,.08)}
+.issue-head h2{letter-spacing:.5px}
+::selection{background:var(--acc);color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark">发</span>大发 AI 免费情报站</a>
+<nav><a href="../index.html">今日一期</a><a href="../archive.html">往期归档</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<section class="wrap">
+<div class="issue-head"><h2>混元 Hy4.1 flash 正式开源、WorkBuddy 限免到 1 月底 + Claude 免费重置今天 15:59 到期 + dl.new 每周 1000 万 Token 不用绑卡</h2><span class="date">2026-12-25 · 第 10 期 · 11 条</span></div>
+<p class="intro">圣诞节这天的主线是「昨天开的窗、今天别错过收窗」：腾讯混元 Hy4.1 flash 昨天正式发布并开源权重，WorkBuddy 里限免到 2027 年 1 月 31 日、OpenCode 里也限时免费，这是普通人今天最值得先领的一条；Claude 付费档那次免费额度重置则在今天北京时间 15:59 到期，不手动点就作废。海外新额度里门槛最低的是 dl.new：GitHub 登录、不用绑卡，每周 1000 万 DeepSeek V4.1 Flash Token；AxForge、Lyceum、Nebius 也都有新赠额，但都要先过银行卡验证或绑卡开账单，领之前先看清。国内方面，上海电信 AI STORE 的 1 亿 Token 第三期今天开领（仅上海电信手机号），智谱 ZCode 新用户 5 天每天 800 万 Token 昨天核实仍在。开源侧最热的是 Fermion 把 26.4B 推理模型压到 4.8GB 的 Neutrino-2，数字全是厂商自报、许可证也有限制，先看清再下。</p>
+<div class="grid"><article class="card">
+<div class="top"><span class="tag">开源权重+限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>1. 腾讯混元 Hy4.1 flash 正式发布并开源：WorkBuddy 限免至 2027 年 1 月 31 日，OpenCode 也限时免费</h3><p>12 月 24 日腾讯混元正式发布 Hy4.1 flash 并同步开源权重（此前公测申请已在本刊第 7 期报过，这次是正式版+权重开放）。总参数 220B、每 Token 激活约 12B，100 万上下文，文本+图片输入，主打日常办公、前端编程和电脑操作；官方称比 Hy4 flash 提速 25%、总 Token 消耗降 30% 以上，OSWorld 2.1 电脑操作成功率 74.9%——均为厂商口径，无独立复现。普通人不用下权重（BF16 约 440GB、INT4 约 215GB）：WorkBuddy 里限免到 2027 年 1 月 31 日，OpenCode 昨天也宣布限时免费（截止日未公布）。API 本身收费，输入 0.5 元/百万 Token、输出 2 元，与上一代同价。许可证是自有 Tencent Hy License：一般使用免费，但年收入超 5000 万美元或月活超 1 亿的「模型即服务」厂商需另行书面授权。</p>
+<div class="meta"><b>免费内容：</b> 权重免费下载；WorkBuddy 限免至 2027-01-31，OpenCode 限时免费（截止未公布）；API 收费，商用大厂需另行授权</div>
+<div class="foot"><span>来源：腾讯混元官方模型卡（Hugging Face）12-24 发布，WorkBuddy/OpenCode 限免经多家媒体同日核对</span><a class="go" href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★★</span></div>
+<h3>2. Claude 付费档免费额度重置今天 15:59 到期：不手动点就作废，2 倍用量持续到 1 月 4 日</h3><p>Anthropic 假期活动分两部分，昨天起进入收窗倒计时：①一次免费额度重置——12 月 21 日太平洋时间 10:00 前已开通的 Pro/Max/Ultra/Team/按席位 Enterprise 套餐可把 5 小时与周用量清零，必须在太平洋时间 12 月 24 日 23:59 前手动使用，即北京时间今天（12 月 25 日）15:59，过期作废；入口在网页/桌面/手机 App 的 Settings &gt; Usage，Claude Code 终端里点不了。②用量按 50% 计入限额（相当于 2 倍额度）自动生效，持续到太平洋时间 2027 年 1 月 3 日 16:00（北京时间 1 月 4 日 08:00）。免费版两项都不参加；开了 usage credits 的账号撞限额时可能不弹重置提醒，别等系统提醒，自己去设置里点。</p>
+<div class="meta"><b>免费内容：</b> 免费重置 1 次，今天北京时间 15:59 前手动使用；2 倍用量至北京时间 2027-01-04 08:00；仅限符合条件的付费套餐</div>
+<div class="foot"><span>来源：Anthropic 官方 Holiday 2026 usage promotion 帮助页，多家媒体 12-24 核对时区换算</span><a class="go" href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费API层</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>3. dl.new 免费档：GitHub 登录不用绑卡，每周 1000 万 DeepSeek V4.1 Flash Token</h3><p>12 月 24 日多家免费额度追踪站把 dl.new 列为当日新上/新核实的最低门槛额度：免费档每周 1000 万 DeepSeek V4.1 Flash Token（按 95.5% 缓存命中口径计数，实际能跑的请求数取决于你的缓存率，官方估算约 100–130 次 Agent 请求/周），每周一 00:00 UTC 重置、不用不结转，用完暂停到下周、不产生超额账单。GitHub 登录即可、不用绑卡，一人一个免费账号且会查 GitHub 账号年龄防滥用。可以建 API Key 用 OpenAI/Anthropic 兼容接口接到 Claude Code、OpenCode、Codex 等现有编程 Agent。注意免费档只有 DeepSeek 一个模型，速度走标准线路（官方称 60 tok/s 以上）。</p>
+<div class="meta"><b>免费内容：</b> 每周 1000 万 Token（95.5% 缓存口径），周一 UTC 零点重置；GitHub 登录、不用绑卡，一人一号</div>
+<div class="foot"><span>来源：dl.new 官方免费档与定价页（12-22 更新口径），12-24 经额度追踪站复核</span><a class="go" href="https://dl.new/free" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>4. 上海电信 AI STORE 1 亿 Token 第三期今天开领：12 月 25–31 日，仅上海电信手机号</h3><p>据 12 月 24 日的福利核实清单，中国电信 AI STORE「12·12 限量福利」第二期昨晚结束，第三期今天（12 月 25 日）开始、到 12 月 31 日：每期可领 1 次、每次 1 亿 Token，领取后 31 天有效。限制很明确：仅限上海电信手机号，数量有限、先到先得。本站未核到官方活动页的直达链接，领取入口与资格以 AI STORE 官方页面当日显示为准；不是上海电信号码的就不用试了。</p>
+<div class="meta"><b>免费内容：</b> 1 亿 Token/期，领后 31 天有效；12-25 至 12-31，仅上海电信手机号，限量</div>
+<div class="foot"><span>来源：据 All Agent 百科 12-24 核实清单报道，官方活动页口径未独立核到</span><a class="go" href="https://www.allagent.wiki/blog/ai-freebies-20261224/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源权重</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>5. Fermion Neutrino-2：26.4B 推理模型压到 4.8GB，轻薄本可跑，许可证有限制</h3><p>Fermion Research 12 月 23 日发布 Neutrino-2，昨天在中文 AI 社区热度很高：把 Thinking Machines Lab 的 Inkling-2-Mini（26.4B 循环推理模型）压缩约 10.9 倍到 4.80GB（Mac 版 4.84GB），权重已上 Hugging Face，一条 pip 安装带本地聊天、浏览器 Studio 和 OpenAI 兼容本地服务。官方称保留原模型 98.8% 基准分、无风扇轻薄本 102 tok/s、131K 上下文——全部是厂商自测，无独立复现，社区正在质疑。许可证不是开源：Fermion Community License 1.1，个人/研究/教育免费，收入与融资均低于 100 万美元的组织注册后可免费商用，更大的组织要买商业授权，产品还需标注「Powered by Neutrino」。想在本地试大模型的可以下，拿去做产品先读许可证。</p>
+<div class="meta"><b>免费内容：</b> 权重免费下载（4.8GB）；个人/研究免费，小组织注册后免费商用，大组织需商业授权</div>
+<div class="foot"><span>来源：Fermion Research 官方发布与更新日志 12-23，许可证条款经多家媒体读原文核对</span><a class="go" href="https://www.fermionresearch.com/changelog/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新用户赠额</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>6. 智谱 ZCode 新用户体验：5 天每天 800 万 Token，含旗舰 GLM-5.4（12-24 核实仍在）</h3><p>这条不是新活动，但昨天核实仍可参加且额度实在：智谱编程 Agent 工具 ZCode 新用户登录可领 Start Plan 体验套餐，为期 5 天、每天 800 万 Token，其中旗舰 GLM-5.4 每天 300 万、GLM-5.3-Flash 每天 500 万，两款额度独立、期满失效。限制：只能在官方 ZCode 电脑客户端内使用，转接到其他工具或改客户端会被暂停体验套餐；国内账号走 BigModel 需手机号+实名。具体额度以登录后 Start Plan 页面实时显示为准。</p>
+<div class="meta"><b>免费内容：</b> 5 天×每天 800 万 Token（GLM-5.4 300 万+Flash 500 万）；仅限 ZCode 客户端，新用户</div>
+<div class="foot"><span>来源：智谱 ZCode 官方文档口径，12-24 经多家福利清单复核仍在</span><a class="go" href="https://zcode.z.ai" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新用户赠额</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>7. 阿里云万镜一刻新人礼：首次登录送 200 积分+标准版会员 5 天（12-24 核实）</h3><p>阿里云的 AI 视频创作平台万镜一刻（故事板/无限画布/Agent 三种模式，从剧本到成片）新用户首次登录赠 200 积分加标准版会员 5 天，12 月 24 日经福利清单按阿里云官方页核实仍在，截止日官方未公布。网页端使用、国内可直连。200 积分能生成多少视频官方口径本站未核到，先用免费额度试流程再决定要不要付费，别一上来买套餐。</p>
+<div class="meta"><b>免费内容：</b> 200 积分+标准版会员 5 天；新用户首次登录，截止日官方未公布</div>
+<div class="foot"><span>来源：据 12-24 福利核实清单按阿里云官方页核对，积分可生成量未核到官方口径</span><a class="go" href="https://www.myaizhinan.com/articles/how-to-use-wonderclip/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费API层</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>8. AxForge 新账号：每 30 天 300 万免费 Token，但要先过银行卡验证</h3><p>欧洲推理服务商 AxForge 12 月 24 日被多家额度追踪站列为新核实条目：每个新账号每 30 天含 300 万免费 serverless Token，OpenAI 兼容接口，可调 Qwen3.8-27B 等开源模型。门槛写在官方条款里：要用 Stripe 做银行卡验证解锁（官方称不扣费），一张卡 12 个月内只能解锁一次，预付卡不行；这属于上线期优惠，条款可能变更。愿意绑卡验证的可以领，不想绑卡的跳过看 dl.new。</p>
+<div class="meta"><b>免费内容：</b> 每 30 天 300 万 Token；需银行卡验证（官方称不扣费），一卡一年解锁一次</div>
+<div class="foot"><span>来源：AxForge 官方条款与定价页，12-24 经额度追踪站复核</span><a class="go" href="https://axforge.ai/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新用户赠额</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>9. Nebius Builder Program 免费加入：Token Factory+AI Cloud+Tavily 等共 125 美元赠额</h3><p>Nebius 的 Builder Program 免费加入，官方页列明四笔赠额：Token Factory 推理 25 美元、AI Cloud GPU 25 美元（官方称不用绑卡，Spot 价格约够 B300 跑一下午或 H100 跑一天）、Tavily 搜索 25 美元、Toloka 评估 50 美元，合计 125 美元；Token Factory 与 Tavily 赠额发放后 90 天过期，只能用于学习/原型、不能跑生产或赚钱业务。要泼的冷水：Token Factory 开账单账户据其文档需要绑卡且可能自动扣费，25 美元赠额能否完全免绑卡使用未核实——领之前先确认账单设置，设好消费上限。注册需填姓名、邮箱、公司/学校、国家和在做什么项目，审批可能要 2 个工作日。</p>
+<div class="meta"><b>免费内容：</b> 共 125 美元赠额（25+25+25+50），部分 90 天过期；免费加入，Token Factory 开账单可能需绑卡</div>
+<div class="foot"><span>来源：Nebius 官方 Builder Program 页与条款，12-24 经额度追踪站复核</span><a class="go" href="https://dev.nebius.com/builders" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新用户赠额</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>10. Lyceum 新账号送 20 美元 API 赠额：需银行卡验证，赠额用完自动按量计费</h3><p>欧洲推理服务商 Lyceum 新账号送 20 美元赠额，12 月 23–24 日经多家免费 API 清单复核仍在：OpenAI 兼容接口，可调 DeepSeek、GLM、Kimi、Qwen 等开源模型。限制：要先在控制台验证银行卡才能领（官方称是 Stripe 保存支付方式、不产生扣费）；赠额花完后就按量从余额/卡里扣，官方建议先给 API Key 设消费上限再用。赠额是否过期官方口径不一，本站未核实，按尽快用完算。</p>
+<div class="meta"><b>免费内容：</b> 20 美元赠额；需银行卡验证（官方称不扣费），用完自动按量计费，先设消费上限</div>
+<div class="foot"><span>来源：Lyceum 官方页面口径，12-23/24 经免费 API 清单复核</span><a class="go" href="https://lyceum.technology/magazine/eu-llm-inference-providers-with-free-pocs-or-trial-credits/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源权重</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>11. OpenFrogNano-4B 全开源：4B 编程 Agent 权重+训练数据+代码 Apache 2.0 放出</h3><p>12 月 24 日据 InfoQ 报道，Tiiny 发布 OpenFrogNano-4B：基于 Qwen3.5-4 的 4B 编程 Agent，用 Loop RL 训练，官方称 SWE-bench Verified 61.33%（基座 40.73%）——厂商自报、无独立复现。难得的是开源程度：不只权重，连顺序检查点、794 条 Loop RL 任务数据集和训练/运行代码都按 Apache 2.0 放出，想研究小模型 Agent 训练的可以直接复现。上下文长度与部署要求报道未提明，下载前看仓库说明。</p>
+<div class="meta"><b>免费内容：</b> 权重+数据集+代码免费，Apache 2.0；跑分厂商自报</div>
+<div class="foot"><span>来源：据 InfoQ 12-24 报道，TPS Report 同日整理</span><a class="go" href="https://tpsreport.news/news/openfrognano-4b-loop-rl-coding-agent" target="_blank" rel="noopener">免费直达 →</a></div>
+</article></div>
+<div class="note">提醒：①Claude 重置只给 12 月 21 日太平洋时间 10:00 前已开通的付费套餐/席位，免费版没有；开了用量积分（usage credits）时系统可能不弹提醒，要自己去 Settings &gt; Usage 手动点。②AxForge、Lyceum 的赠额都要先做银行卡验证（官方称不扣费），Nebius Token Factory 开账单据文档需绑卡且可能自动扣费——不想绑卡的优先 dl.new 和 WorkBuddy。③Neutrino-2 与 Hy4.1 flash 的跑分/速度均为厂商自报、无独立复现，许可证都不是 Apache/MIT，商用前读原文。④电信 1 亿 Token 仅限上海电信手机号、数量有限，本站未核到官方活动页直达链接，以 AI STORE 官方页面当日显示为准。⑤本站只整理官方公开免费信息，不放邀请返佣链接。</div>
+</section>
+<footer><div class="wrap">© 2026 dafa.loc.cc · 大发 AI 免费情报站<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。<br>联系方式 / Contact：X <a href="https://x.com/tudou9519" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">@tudou9519</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9600075ec814441ac01bd5ce32e21a3"}'></script></body></html>
