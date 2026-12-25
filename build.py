@@ -84,17 +84,20 @@ h1 .hl{background-size:200% 100%;animation:shine 5s linear infinite}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 """
 
-def page(title, desc, body, prefix=""):
+def page(title, desc, body, prefix="", path="", jsonld=None):
     vars_css = "".join(f"--{k}:{v};" for k, v in site["theme"].items())
     return f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
+<meta property="og:type" content="website"><meta property="og:url" content="https://{site['domain']}/{path}">
+<link rel="canonical" href="https://{site['domain']}/{path}">
+<script type="application/ld+json">{json.dumps(jsonld or {"@context":"https://schema.org","@type":"WebSite","name":site['name'],"url":f"https://{site['domain']}/","description":site['lead'],"inLanguage":"zh-CN"}, ensure_ascii=False)}</script>
 <style>:root{{{vars_css}}}{CSS}</style></head><body>
 <header><div class="wrap nav">
 <a class="logo" href="{prefix}index.html"><span class="mark">{esc(site['mark'])}</span>{esc(site['name'])}</a>
-<nav><a href="{prefix}index.html">今日一期</a><a href="{prefix}archive.html">往期归档</a><a href="{prefix}feed.xml">RSS</a></nav>
+<nav><a href="{prefix}index.html">今日一期</a><a href="{prefix}best-free-ai.html">免费清单</a><a href="{prefix}archive.html">往期归档</a><a href="{prefix}feed.xml">RSS</a></nav>
 </div></header>
 {body}
 <footer><div class="wrap">{esc(site['footer'])}<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。<br>联系方式 / Contact：X <a href="https://x.com/tudou9519" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">@tudou9519</a></div></footer>
@@ -112,6 +115,7 @@ def issue_block(iss, prefix=""):
     cards = "\n".join(card(it, i + 1) for i, it in enumerate(iss["items"]))
     return f"""<section class="wrap">
 <div class="issue-head"><h2>{esc(iss['title'])}</h2><span class="date">{esc(iss['date'])} · 第 {esc(iss.get('no',''))} 期 · {len(iss['items'])} 条</span></div>
+<p class="intro"><b>先说结论（{esc(iss['date'])}）：</b>本期 {len(iss['items'])} 条免费 AI 情报，最值得先看 {esc('、'.join(it['name'] for it in iss['items'][:3]))}。每条标注免费内容、限制、来源与直达链接，过期条目请以官方页面为准。</p>
 <p class="intro">{esc(iss['intro'])}</p>
 <div class="grid">{cards}</div>
 <div class="note">{esc(iss.get('note',''))}</div>
@@ -143,7 +147,11 @@ arc = "\n".join(
 
 for iss in issues:
     (ROOT / "issues" / f"{iss['date']}.html").write_text(page(
-        f"{iss['title']} · {site['name']}", iss["intro"], issue_block(iss, "../"), "../"), encoding="utf-8")
+        f"{iss['title']} · {site['name']}", iss["intro"], issue_block(iss, "../"), "../",
+        path=f"issues/{iss['date']}.html",
+        jsonld={"@context":"https://schema.org","@type":"ItemList","name":iss["title"],
+                "datePublished":iss["date"],"inLanguage":"zh-CN",
+                "itemListElement":[{"@type":"ListItem","position":i+1,"name":it["name"],"url":it["url"]} for i,it in enumerate(iss["items"])]}), encoding="utf-8")
 
 items_xml = "\n".join(
     f"<item><title>{esc(i['title'])}</title><link>https://{site['domain']}/issues/{i['date']}.html</link>"
@@ -162,4 +170,45 @@ sm = "\n".join(f"<url><loc>{u}</loc></url>" for u in urls)
     encoding="utf-8")
 (ROOT / "robots.txt").write_text(
     f"User-agent: *\nAllow: /\nSitemap: https://{site['domain']}/sitemap.xml\n", encoding="utf-8")
-print(f"built {site['domain']}: {len(issues)} issues, {total_items} items")
+# --- 2026-12-25 AEO 试运行（@boringmarketer playbook）：主题主页面 + llms.txt + AI 爬虫显式放行 ---
+recent = issues[:7]
+seen, best_items = set(), []
+for iss in recent:
+    for it in iss["items"]:
+        if it["url"] in seen: continue
+        seen.add(it["url"]); best_items.append((iss["date"], it))
+best_cards = "\n".join(card(it, i + 1) for i, (d, it) in enumerate(best_items))
+best_body = f"""<section class="wrap">
+<div class="issue-head"><h2>2026 免费 AI 工具与额度清单（近 7 天）</h2><span class="date">更新至 {esc(latest['date'])} · {len(best_items)} 条</span></div>
+<p class="intro"><b>先说结论：</b>这是大发 AI 免费情报站近 7 天收录的免费模型、免费 API 额度、新用户赠额、限时活动与开源权重汇总，共 {len(best_items)} 条，按收录日期倒序。每条标注类型、免费内容、限制、来源和直达链接；免费额度会过期，领取前请核对官方页面。本清单由本站每日检索整理，非付费排名。</p>
+<div class="grid">{best_cards}</div>
+<div class="note">想看每天最新一期：<a href="index.html" style="color:var(--acc);font-weight:700">今日一期</a> · 全部往期：<a href="archive.html" style="color:var(--acc);font-weight:700">往期归档</a></div>
+</section>"""
+(ROOT / "best-free-ai.html").write_text(page(
+    f"2026 免费 AI 工具与额度清单（近7天）· {site['name']}",
+    f"近7天免费 AI 模型、API 额度、新用户赠额与限时活动汇总，{len(best_items)} 条，标注免费内容、限制、来源与直达链接，更新至 {latest['date']}。",
+    best_body, path="best-free-ai.html",
+    jsonld={"@context":"https://schema.org","@type":"ItemList","name":"2026 免费 AI 工具与额度清单（近7天）",
+            "dateModified":latest["date"],"inLanguage":"zh-CN",
+            "itemListElement":[{"@type":"ListItem","position":i+1,"name":it["name"],"url":it["url"]} for i,(d,it) in enumerate(best_items)]}),
+    encoding="utf-8")
+urls = [f"https://{site['domain']}/", f"https://{site['domain']}/best-free-ai.html", f"https://{site['domain']}/archive.html"] + \
+    [f"https://{site['domain']}/issues/{i['date']}.html" for i in issues]
+sm = "\n".join(f"<url><loc>{u}</loc><lastmod>{latest['date']}</lastmod></url>" for u in urls)
+(ROOT / "sitemap.xml").write_text(
+    f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>',
+    encoding="utf-8")
+(ROOT / "robots.txt").write_text(
+    "User-agent: *\nAllow: /\n\n"
+    + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in
+              ["Googlebot","Bingbot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot"])
+    + f"Sitemap: https://{site['domain']}/sitemap.xml\n", encoding="utf-8")
+(ROOT / "llms.txt").write_text(
+    f"# {site['name']}\n\n> {site['lead']}\n\n## 主要页面\n"
+    f"- [今日一期](https://{site['domain']}/): 最新一期免费 AI 情报\n"
+    f"- [近7天免费清单](https://{site['domain']}/best-free-ai.html): 近 7 天免费模型/API 额度/赠额汇总\n"
+    f"- [往期归档](https://{site['domain']}/archive.html)\n"
+    f"- [RSS](https://{site['domain']}/feed.xml)\n\n## 最新一期（{latest['date']}）\n"
+    + "".join(f"- {it['name']}：{it['meta']}（来源：{it['source']}）{it['url']}\n" for it in latest["items"]),
+    encoding="utf-8")
+print(f"built {site['domain']}: {len(issues)} issues, {total_items} items, best {len(best_items)}")

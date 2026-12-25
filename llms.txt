@@ -1,0 +1,22 @@
+# 大发 AI 免费情报站
+
+> 每天全网检索 AI 相关的免费信息：免费模型、免费 API 额度、新用户赠额、限时活动、开源权重、免费工具。每条标注类型、免费内容、限制、来源和直达链接，不凑数、不搬运标题党。
+
+## 主要页面
+- [今日一期](https://dafa.loc.cc/): 最新一期免费 AI 情报
+- [近7天免费清单](https://dafa.loc.cc/best-free-ai.html): 近 7 天免费模型/API 额度/赠额汇总
+- [往期归档](https://dafa.loc.cc/archive.html)
+- [RSS](https://dafa.loc.cc/feed.xml)
+
+## 最新一期（2026-12-25）
+- 腾讯混元 Hy4.1 flash 正式发布并开源：WorkBuddy 限免至 2027 年 1 月 31 日，OpenCode 也限时免费：权重免费下载；WorkBuddy 限免至 2027-01-31，OpenCode 限时免费（截止未公布）；API 收费，商用大厂需另行授权（来源：腾讯混元官方模型卡（Hugging Face）12-24 发布，WorkBuddy/OpenCode 限免经多家媒体同日核对）https://huggingface.co/tencent/Hy4.1-flash
+- Claude 付费档免费额度重置今天 15:59 到期：不手动点就作废，2 倍用量持续到 1 月 4 日：免费重置 1 次，今天北京时间 15:59 前手动使用；2 倍用量至北京时间 2027-01-04 08:00；仅限符合条件的付费套餐（来源：Anthropic 官方 Holiday 2026 usage promotion 帮助页，多家媒体 12-24 核对时区换算）https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
+- dl.new 免费档：GitHub 登录不用绑卡，每周 1000 万 DeepSeek V4.1 Flash Token：每周 1000 万 Token（95.5% 缓存口径），周一 UTC 零点重置；GitHub 登录、不用绑卡，一人一号（来源：dl.new 官方免费档与定价页（12-22 更新口径），12-24 经额度追踪站复核）https://dl.new/free
+- 上海电信 AI STORE 1 亿 Token 第三期今天开领：12 月 25–31 日，仅上海电信手机号：1 亿 Token/期，领后 31 天有效；12-25 至 12-31，仅上海电信手机号，限量（来源：据 All Agent 百科 12-24 核实清单报道，官方活动页口径未独立核到）https://www.allagent.wiki/blog/ai-freebies-20261224/
+- Fermion Neutrino-2：26.4B 推理模型压到 4.8GB，轻薄本可跑，许可证有限制：权重免费下载（4.8GB）；个人/研究免费，小组织注册后免费商用，大组织需商业授权（来源：Fermion Research 官方发布与更新日志 12-23，许可证条款经多家媒体读原文核对）https://www.fermionresearch.com/changelog/
+- 智谱 ZCode 新用户体验：5 天每天 800 万 Token，含旗舰 GLM-5.4（12-24 核实仍在）：5 天×每天 800 万 Token（GLM-5.4 300 万+Flash 500 万）；仅限 ZCode 客户端，新用户（来源：智谱 ZCode 官方文档口径，12-24 经多家福利清单复核仍在）https://zcode.z.ai
+- 阿里云万镜一刻新人礼：首次登录送 200 积分+标准版会员 5 天（12-24 核实）：200 积分+标准版会员 5 天；新用户首次登录，截止日官方未公布（来源：据 12-24 福利核实清单按阿里云官方页核对，积分可生成量未核到官方口径）https://www.myaizhinan.com/articles/how-to-use-wonderclip/
+- AxForge 新账号：每 30 天 300 万免费 Token，但要先过银行卡验证：每 30 天 300 万 Token；需银行卡验证（官方称不扣费），一卡一年解锁一次（来源：AxForge 官方条款与定价页，12-24 经额度追踪站复核）https://axforge.ai/
+- Nebius Builder Program 免费加入：Token Factory+AI Cloud+Tavily 等共 125 美元赠额：共 125 美元赠额（25+25+25+50），部分 90 天过期；免费加入，Token Factory 开账单可能需绑卡（来源：Nebius 官方 Builder Program 页与条款，12-24 经额度追踪站复核）https://dev.nebius.com/builders
+- Lyceum 新账号送 20 美元 API 赠额：需银行卡验证，赠额用完自动按量计费：20 美元赠额；需银行卡验证（官方称不扣费），用完自动按量计费，先设消费上限（来源：Lyceum 官方页面口径，12-23/24 经免费 API 清单复核）https://lyceum.technology/magazine/eu-llm-inference-providers-with-free-pocs-or-trial-credits/
+- OpenFrogNano-4B 全开源：4B 编程 Agent 权重+训练数据+代码 Apache 2.0 放出：权重+数据集+代码免费，Apache 2.0；跑分厂商自报（来源：据 InfoQ 12-24 报道，TPS Report 同日整理）https://tpsreport.news/news/openfrognano-4b-loop-rl-coding-agent
