@@ -8,15 +8,14 @@
 - [往期归档](https://dafa.loc.cc/archive.html)
 - [RSS](https://dafa.loc.cc/feed.xml)
 
-## 最新一期（2026-12-25）
-- 腾讯混元 Hy4.1 flash 正式发布并开源：WorkBuddy 限免至 2027 年 1 月 31 日，OpenCode 也限时免费：权重免费下载；WorkBuddy 限免至 2027-01-31，OpenCode 限时免费（截止未公布）；API 收费，商用大厂需另行授权（来源：腾讯混元官方模型卡（Hugging Face）12-24 发布，WorkBuddy/OpenCode 限免经多家媒体同日核对）https://huggingface.co/tencent/Hy4.1-flash
-- Claude 付费档免费额度重置今天 15:59 到期：不手动点就作废，2 倍用量持续到 1 月 4 日：免费重置 1 次，今天北京时间 15:59 前手动使用；2 倍用量至北京时间 2027-01-04 08:00；仅限符合条件的付费套餐（来源：Anthropic 官方 Holiday 2026 usage promotion 帮助页，多家媒体 12-24 核对时区换算）https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
-- dl.new 免费档：GitHub 登录不用绑卡，每周 1000 万 DeepSeek V4.1 Flash Token：每周 1000 万 Token（95.5% 缓存口径），周一 UTC 零点重置；GitHub 登录、不用绑卡，一人一号（来源：dl.new 官方免费档与定价页（12-22 更新口径），12-24 经额度追踪站复核）https://dl.new/free
-- 上海电信 AI STORE 1 亿 Token 第三期今天开领：12 月 25–31 日，仅上海电信手机号：1 亿 Token/期，领后 31 天有效；12-25 至 12-31，仅上海电信手机号，限量（来源：据 All Agent 百科 12-24 核实清单报道，官方活动页口径未独立核到）https://www.allagent.wiki/blog/ai-freebies-20261224/
-- Fermion Neutrino-2：26.4B 推理模型压到 4.8GB，轻薄本可跑，许可证有限制：权重免费下载（4.8GB）；个人/研究免费，小组织注册后免费商用，大组织需商业授权（来源：Fermion Research 官方发布与更新日志 12-23，许可证条款经多家媒体读原文核对）https://www.fermionresearch.com/changelog/
-- 智谱 ZCode 新用户体验：5 天每天 800 万 Token，含旗舰 GLM-5.4（12-24 核实仍在）：5 天×每天 800 万 Token（GLM-5.4 300 万+Flash 500 万）；仅限 ZCode 客户端，新用户（来源：智谱 ZCode 官方文档口径，12-24 经多家福利清单复核仍在）https://zcode.z.ai
-- 阿里云万镜一刻新人礼：首次登录送 200 积分+标准版会员 5 天（12-24 核实）：200 积分+标准版会员 5 天；新用户首次登录，截止日官方未公布（来源：据 12-24 福利核实清单按阿里云官方页核对，积分可生成量未核到官方口径）https://www.myaizhinan.com/articles/how-to-use-wonderclip/
-- AxForge 新账号：每 30 天 300 万免费 Token，但要先过银行卡验证：每 30 天 300 万 Token；需银行卡验证（官方称不扣费），一卡一年解锁一次（来源：AxForge 官方条款与定价页，12-24 经额度追踪站复核）https://axforge.ai/
-- Nebius Builder Program 免费加入：Token Factory+AI Cloud+Tavily 等共 125 美元赠额：共 125 美元赠额（25+25+25+50），部分 90 天过期；免费加入，Token Factory 开账单可能需绑卡（来源：Nebius 官方 Builder Program 页与条款，12-24 经额度追踪站复核）https://dev.nebius.com/builders
-- Lyceum 新账号送 20 美元 API 赠额：需银行卡验证，赠额用完自动按量计费：20 美元赠额；需银行卡验证（官方称不扣费），用完自动按量计费，先设消费上限（来源：Lyceum 官方页面口径，12-23/24 经免费 API 清单复核）https://lyceum.technology/magazine/eu-llm-inference-providers-with-free-pocs-or-trial-credits/
-- OpenFrogNano-4B 全开源：4B 编程 Agent 权重+训练数据+代码 Apache 2.0 放出：权重+数据集+代码免费，Apache 2.0；跑分厂商自报（来源：据 InfoQ 12-24 报道，TPS Report 同日整理）https://tpsreport.news/news/openfrognano-4b-loop-rl-coding-agent
+## 最新一期（2026-12-26）
+- 蚂蚁 Ling-3.3-flash MIT 开源：560B 总参/25B 激活、1M 上下文，权重免费但要 8 张大显卡：权重免费下载，MIT 协议；约 567GB，需 8 张大显卡自部署，无免费 API（来源：inclusionAI 官方模型卡（Hugging Face）12-25，多家媒体同日核对）https://huggingface.co/inclusionAI/Ling-3.3-flash
+- WorkBuddy 国际版 Kimi K3.2 Flash 零积分限免今天最后一天：国内版不参加（第 9 期后续）：零积分使用，今天（12-26）截止、具体时刻未公布；仅国际版客户端，不发 API Key（来源：WorkBuddy 国际版官方公告口径，12-24/25 经多家清单复核）https://blog.8ooc.cn/posts/workbuddy-free-models-intl-vs-cn/
+- 商汤 SenseNova Decision 4B 开源：GGUF 量化版已上架，Q4 约 3.24GB 显存本地跑：权重+代码免费，Apache 2.0；GGUF Q4 约 3.24GB 显存，本地可跑（来源：商汤官方新闻稿 12-23 与模型卡，量化版 12-24 上架经媒体读卡核对）https://poixeai.github.io/blog/posts/zh/sensenova-decision-4b/
+- 日本 LLM-jp-4.2-8B 开源：Apache 2.0，GGUF 5.5GB 本地跑，训练数据一并放出：权重+数据免费，Apache 2.0；GGUF Q4 约 5.5GB，本地可跑，研发模型勿直接上生产（来源：NII 官方发布 12-25 与 Hugging Face 模型卡）https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking
+- 范式智能 Phai-E1 开源：4B 端侧机器人规划模型，Apache 2.0，离线可跑：权重免费下载，Apache 2.0；约 9.1GB，16GB 以上内存端侧设备可部署（来源：据共识智能 12-25 报道，权重上架 Hugging Face/魔搭）https://info.consensusai.tech/news/1582
+- freecode 免费编程 Agent：不用 Key 不用绑卡，Gemini Helium 限时周额度（条款要看清）：免费使用，不用绑卡/Key；每日额度数字未公布，Helium 为限时周额度（来源：freecode 官方博客 12-19，12-25 经优惠清单复核；条款风险据竞品核对）https://freecode.sh/blog/gemini-helium
+- TokenRouter 两款模型标价 $0：免费 DeepSeek 已换成 1214 版，限额官方未公布：两款模型 $0 标价；限额/截止/绑卡官方未公布，共享代理勿发敏感内容（来源：TokenRouter 官方模型目录，12-24 经额度追踪站复核）https://www.tokenrouter.com/models/
+- 超算互联网纠偏+收窗：注册免费是 1000 万 Token 不是 1 亿，0.1 元首单最高 1 亿，12 月 31 日截止：注册免费 1000 万 Token（30 天有效）；0.1 元首单最高 1 亿；12-31 截止，赠额用完自动扣余额（来源：SCNet 官方活动页口径 12-22 核实，聚合站「免费 1 亿」说法不成立）https://blog.8ooc.cn/posts/scnet-free-10m-tokens/
+- TRAE 国内版每日签到已调低：免费用户 50 积分/天（旧帖写的 100 已过期）：免费用户签到 50 积分/天，31 天有效；每月登录另送 500 积分（来源：TRAE 官方社区支持口径，12-24 核实清单复核）https://blog.8ooc.cn/posts/daily-checkin-credits/
+- OpenAI 开源 openai-fm 更新：语音演示站代码 MIT 免费，但调用要自备付费 Key：代码免费，MIT；自部署需自备 OpenAI Key 并付 API 费，无免费语音额度（来源：OpenAI 官方 GitHub 仓库，AI增长社雷达 12-26 凌晨收录后回官方核实）https://github.com/openai/openai-fm
