@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOBIUS-1 决策模型免费 API + Alma 全端 MIT 开源 + 12月31日八项额度集中收口 · 大发 AI 免费情报站</title><meta name="description" content="周日新额度不多，今天的主线是「能直接用的免费 API 和开源工具，比大权重更实在」：vLLM Semantic Router 团队 12 月 24 日放出的 MOBIUS-1 是 30B 决策模型，Apache 2.0 权重之外还有免费托管 API，不用绑卡就能试；独立开发者 yetone 把打磨多年的 Agent 工作台 Alma 全端 MIT 开源，两天冲到近五千星。额度侧最要紧的是日历：12 月 31 日有八项免费额度同日收口，移动云 MoMA 的 2500 万 Token 本刊此前没报过，这次一并提醒领；Inception 的 1 亿免费 Token 则明天（12 月 28 日）随 API 关停一起作废，有账号的今天先导出数据。阿里百炼「每款 100 万」的旧说法也被官方价目表纠偏：64 个条目、9 种形态，只有 35 款是 100 万 Token。本期 9 条，周末真实新货不足，不拿旧闻凑数。">
+<meta property="og:title" content="MOBIUS-1 决策模型免费 API + Alma 全端 MIT 开源 + 12月31日八项额度集中收口 · 大发 AI 免费情报站"><meta property="og:description" content="周日新额度不多，今天的主线是「能直接用的免费 API 和开源工具，比大权重更实在」：vLLM Semantic Router 团队 12 月 24 日放出的 MOBIUS-1 是 30B 决策模型，Apache 2.0 权重之外还有免费托管 API，不用绑卡就能试；独立开发者 yetone 把打磨多年的 Agent 工作台 Alma 全端 MIT 开源，两天冲到近五千星。额度侧最要紧的是日历：12 月 31 日有八项免费额度同日收口，移动云 MoMA 的 2500 万 Token 本刊此前没报过，这次一并提醒领；Inception 的 1 亿免费 Token 则明天（12 月 28 日）随 API 关停一起作废，有账号的今天先导出数据。阿里百炼「每款 100 万」的旧说法也被官方价目表纠偏：64 个条目、9 种形态，只有 35 款是 100 万 Token。本期 9 条，周末真实新货不足，不拿旧闻凑数。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://dafa.loc.cc/issues/2026-12-27.html">
+<link rel="canonical" href="https://dafa.loc.cc/issues/2026-12-27.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "MOBIUS-1 决策模型免费 API + Alma 全端 MIT 开源 + 12月31日八项额度集中收口", "datePublished": "2026-12-27", "inLanguage": "zh-CN", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MOBIUS-1 决策模型开源+免费 API：30B Apache 2.0，不用绑卡先试 Space", "url": "https://huggingface.co/vllm-sr/mobius-1"}, {"@type": "ListItem", "position": 2, "name": "Alma 全端 MIT 开源：多 Agent 工作台桌面+手机全放出，两天近五千星", "url": "https://github.com/yetone/alma"}, {"@type": "ListItem", "position": 3, "name": "12月31日八项免费额度集中收口：移动云 MoMA 2500 万 Token 本刊首报，领后 30 天有效", "url": "https://www.cnesa.cn/13175.html"}, {"@type": "ListItem", "position": 4, "name": "Inception 1 亿免费 Token 明天作废：12月28日 API 关停，今天先导出数据", "url": "https://troiana.net/guides/inception/"}, {"@type": "ListItem", "position": 5, "name": "OpenMOSS ETA-RL-27B 开源：27B 机器人 Agent Apache 2.0，仿真 76% 是自评", "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"}, {"@type": "ListItem", "position": 6, "name": "英伟达 SimReady 3D 资产库这两天爆火：3285 个带物理属性模型 CC BY 免费商用", "url": "https://huggingface.co/datasets/nvidia/simready-assets"}, {"@type": "ListItem", "position": 7, "name": "阿里百炼免费额度纠偏：64 个条目 9 种形态，只有 35 款是 100 万 Token", "url": "https://www.cnesa.cn/13175.html"}, {"@type": "ListItem", "position": 8, "name": "Fireworks 两款模型免费训练到 1月7日：训练不要钱，部署推理照收费", "url": "https://forum.fireworks.ai/t/webinar-introducing-specialized-model-inference-on-december-17/156"}, {"@type": "ListItem", "position": 9, "name": "Freefall 0.3.2 安全补丁：开源语音桌面 Agent 免费，模型费自备", "url": "https://newreleases.io/project/github/walidboulanouar/freefall/release/v0.3.2"}]}</script>
+<style>:root{--acc:#d92b1f;--bg:#fff8f0;--card:#ffffff;--glow:rgba(255,140,40,.35);--grad:linear-gradient(135deg,#e63a1e,#f59e0b);--head:rgba(255,248,240,.88);--hot:#e8760a;--ink:#23150a;--line:#f3ddc8;--mut:#7a5c48;--tagbg:#fff0e2;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;backdrop-filter:blur(14px);background:var(--head);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:1px}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;box-shadow:0 8px 24px var(--glow)}
+.nav nav{margin-left:auto;display:flex;gap:20px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--acc)}
+.hero{padding:64px 0 34px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-40% -10% auto;height:520px;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.55;pointer-events:none}
+.kicker{display:inline-block;padding:4px 14px;border:1px solid var(--acc);color:var(--acc);border-radius:999px;font-size:13px;letter-spacing:3px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:20px 0 14px}
+h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--mut);max-width:760px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:140px}
+.stat b{display:block;font-size:26px;color:var(--acc)}
+.stat span{font-size:13px;color:var(--mut)}
+.issue-head{margin:44px 0 8px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.issue-head h2{font-size:28px;margin:0}
+.date{color:var(--mut);font-size:15px}
+.intro{color:var(--mut);max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .top{display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;padding:3px 11px;border-radius:999px;background:var(--tagbg);color:var(--acc);font-weight:700;letter-spacing:1px}
+.hot{margin-left:auto;font-size:13px;color:var(--hot);font-weight:800}
+.card h3{margin:0;font-size:19px;line-height:1.45}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.meta{font-size:14px;background:var(--tagbg);border-radius:12px;padding:10px 14px}
+.meta b{color:var(--acc)}
+.foot{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.go{margin-left:auto;background:var(--grad);color:#fff;padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.go:hover{opacity:.88}
+.archive{margin:30px 0 60px;display:grid;gap:12px}
+.arc{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.arc:hover{border-color:var(--acc)}
+.arc .d{color:var(--acc);font-weight:800;white-space:nowrap}
+.arc .t{font-weight:700}
+.arc .n{margin-left:auto;color:var(--mut);font-size:14px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:56px}
+.note{background:var(--tagbg);border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--mut);font-size:14px;margin:26px 0}
+@media(max-width:640px){.nav nav{gap:12px;font-size:14px}.hero{padding:42px 0 22px}}
+/* --- 2026-12-19 纯 CSS 高级感升级（借 React Bits/Aceternity 视觉思路，无 JS） --- */
+body{background-image:radial-gradient(900px 480px at 85% -5%,var(--glow),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(245,158,11,.14),transparent 60%)}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 80% 90% at 50% 0%,#000 30%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .kicker,.hero h1,.hero .lead,.hero .stats{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .stats{animation-delay:.24s}
+h1 .hl{background-size:200% 100%;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.kicker{background:var(--card);box-shadow:0 4px 18px var(--glow)}
+.stat{background:linear-gradient(160deg,var(--card),var(--tagbg));box-shadow:0 10px 30px rgba(35,21,10,.06);transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-3px);box-shadow:0 16px 36px var(--glow)}
+.card{position:relative;overflow:hidden;box-shadow:0 6px 24px rgba(35,21,10,.05);transition:transform .22s,border-color .22s,box-shadow .22s}
+.card::before{content:'';position:absolute;inset:0 0 auto;height:3px;background:var(--grad);opacity:0;transition:opacity .22s}
+.card::after{content:'';position:absolute;inset:0;background:radial-gradient(420px circle at 50% -10%,var(--glow),transparent 65%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(35,21,10,.12)}
+.card:hover::before,.card:hover::after{opacity:1}
+.card>*{position:relative;z-index:1}
+.go{box-shadow:0 6px 18px var(--glow);transition:transform .18s,opacity .18s}
+.go:hover{transform:translateY(-1px)}
+.arc{transition:transform .2s,border-color .2s,box-shadow .2s}
+.arc:hover{transform:translateX(4px);box-shadow:0 12px 30px rgba(35,21,10,.08)}
+.issue-head h2{letter-spacing:.5px}
+::selection{background:var(--acc);color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark">发</span>大发 AI 免费情报站</a>
+<nav><a href="../index.html">今日一期</a><a href="../best-free-ai.html">免费清单</a><a href="../archive.html">往期归档</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<section class="wrap">
+<div class="issue-head"><h2>MOBIUS-1 决策模型免费 API + Alma 全端 MIT 开源 + 12月31日八项额度集中收口</h2><span class="date">2026-12-27 · 第 12 期 · 9 条</span></div>
+<p class="intro"><b>先说结论（2026-12-27）：</b>本期 9 条免费 AI 情报，最值得先看 MOBIUS-1 决策模型开源+免费 API：30B Apache 2.0，不用绑卡先试 Space、Alma 全端 MIT 开源：多 Agent 工作台桌面+手机全放出，两天近五千星、12月31日八项免费额度集中收口：移动云 MoMA 2500 万 Token 本刊首报，领后 30 天有效。每条标注免费内容、限制、来源与直达链接，过期条目请以官方页面为准。</p>
+<p class="intro">周日新额度不多，今天的主线是「能直接用的免费 API 和开源工具，比大权重更实在」：vLLM Semantic Router 团队 12 月 24 日放出的 MOBIUS-1 是 30B 决策模型，Apache 2.0 权重之外还有免费托管 API，不用绑卡就能试；独立开发者 yetone 把打磨多年的 Agent 工作台 Alma 全端 MIT 开源，两天冲到近五千星。额度侧最要紧的是日历：12 月 31 日有八项免费额度同日收口，移动云 MoMA 的 2500 万 Token 本刊此前没报过，这次一并提醒领；Inception 的 1 亿免费 Token 则明天（12 月 28 日）随 API 关停一起作废，有账号的今天先导出数据。阿里百炼「每款 100 万」的旧说法也被官方价目表纠偏：64 个条目、9 种形态，只有 35 款是 100 万 Token。本期 9 条，周末真实新货不足，不拿旧闻凑数。</p>
+<div class="grid"><article class="card">
+<div class="top"><span class="tag">免费API层</span><span class="hot">热度 ★★★★★</span></div>
+<h3>1. MOBIUS-1 决策模型开源+免费 API：30B Apache 2.0，不用绑卡先试 Space</h3><p>vLLM Semantic Router 团队 12 月 24 日发布 MOBIUS-1，30B 开放决策模型：读一遍文本/图片/视频/PDF，一次回答最多上千个带概率的类型化问题（选择、是/否、打分、抽取、定位等），不生成文字、输出 Token 为 0，适合 Agent 路由、分类、审核、评测这类「只要判断不要作文」的活。权重 BF16/FP8/INT4 三档 Apache 2.0 免费下载；更实在的是免费托管 API：到 app.vllm-sr.ai/keys 领 Key 即可调（据 12 月 25–26 日实测口径，每 Key 每分钟 20 次请求、6 万输入 Token、并发 2），Hugging Face Space 不用 Key 直接试。冷水：免费 API 条款据报道仅限研究评估、不可商用，且会记录请求；官方称 Decision Bench 95.14% 居首，是自家 API 自测、无独立复现。</p>
+<div class="meta"><b>免费内容：</b> 权重免费 Apache 2.0；免费 API 不用绑卡，每分钟 20 次/6 万输入 Token（实测口径），仅限研究评估</div>
+<div class="foot"><span>来源：vllm-sr 官方模型卡（Hugging Face）12-24 发布，限额经 12-25/26 多家实测核对</span><a class="go" href="https://huggingface.co/vllm-sr/mobius-1" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★★★</span></div>
+<h3>2. Alma 全端 MIT 开源：多 Agent 工作台桌面+手机全放出，两天近五千星</h3><p>独立开发者 yetone 12 月 24 日把跨平台 AI Agent 工作台 Alma 以 MIT 协议全端开源：macOS/Windows/Linux 桌面端、iPhone/Android 手机端、服务端与端到端加密中继一并放出，仓库带着 2025 年 8 月以来近 1.5 万次提交的完整历史，不是演示仓库。它把 Claude Code、Codex、pi 等多个编程 Agent 的会话变成聊天窗口，哪个卡住等确认就置顶并推到手机，离开工位也能远程回复；自身也能接 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 等模型，带本地长期记忆、内置浏览器、Skill 与 MCP。官网有现成安装包不用自己编译。注意：免费的是软件，模型费照付；项目尚无正式 Release、版本滚动很快，服务端还在 Node 向 Go 迁移，只用一个聊天框的普通人用不上，同时跑多个 Agent 的开发者值得试。</p>
+<div class="meta"><b>免费内容：</b> 软件免费 MIT 开源，桌面+手机全端；模型调用自备 Key/订阅付费，无正式 Release</div>
+<div class="foot"><span>来源：yetone/alma 官方 GitHub 仓库 12-24 公开，12-26 星标快照核对</span><a class="go" href="https://github.com/yetone/alma" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新用户赠额</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>3. 12月31日八项免费额度集中收口：移动云 MoMA 2500 万 Token 本刊首报，领后 30 天有效</h3><p>据 12 月 26 日晚间按官方原文核实的清单，12 月 31 日是集中收口日：七牛 Conatus 每日 1 亿、腾讯 TokenHub 新人包、国家超算网新客 1000 万、华为云码道三项活动、Kimi K2 下线同日到期，其中本刊此前没报过的是移动云 MoMA：未领过的用户可领 2500 万 Token，领后 30 天有效，同一身份所有账户合计只领一次，限流 3000 Token/分钟，只覆盖部分自营模型（自营 Qwen3.5-35B-A3B 就不支持，合作与机密模型也不行），额度用完自动停服务、不转按量扣费。还剩 4 天，想领的先想好用在哪个模型再点确认，别领了放过期；已报过的七牛、TokenHub、超算网、微信小程序也都在 31 日关领取入口，没领的本周内补完。</p>
+<div class="meta"><b>免费内容：</b> MoMA 2500 万 Token，12-31 前领、领后 30 天有效；限流 3000/分钟，仅部分自营模型</div>
+<div class="foot"><span>来源：CNESA 免费模型日报 12-26 晚间版（引移动云官方帮助文档等原文核实）</span><a class="go" href="https://www.cnesa.cn/13175.html" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>4. Inception 1 亿免费 Token 明天作废：12月28日 API 关停，今天先导出数据</h3><p>本刊第 1、6 期报过的 Inception 新账号 1 亿免费 Token 进入最后一天多：官方关停通知（12 月 26 日复读核实）写明 Mercury API 与平台控制台只开放到 12 月 28 日，之后请求停服、平台与提交的数据都不可访问，没有宽限期、没有付费延期。新账号现在仍能领 1 亿、不用绑卡，但只够今天明天跑能立刻拿走结果的批处理；已有账号更要紧的是今天把请求日志、账单、发票和结果文件导出，并把代码里调用 api.inceptionlabs.ai 的地方迁走。别在这上面新搭任何要活过明天的服务。</p>
+<div class="meta"><b>免费内容：</b> 1 亿免费 Token 明天（12-28）随 API 关停作废；数据届时不可访问，今天先导出</div>
+<div class="foot"><span>来源：Inception 官方关停通知，12-26 复读核实</span><a class="go" href="https://troiana.net/guides/inception/" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">开源权重</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>5. OpenMOSS ETA-RL-27B 开源：27B 机器人 Agent Apache 2.0，仿真 76% 是自评</h3><p>上海创智学院 OpenMOSS 团队 12 月 26 日在 Hugging Face 放出 ETA-RL-27B：27B 多模态具身 Agent，由 Qwen3.8-27B 经端到端可验证强化学习微调，完整 BF16 权重（8 个分片、约 55GB）Apache 2.0、无门槛下载，262K 上下文，另有同日发布的投机解码草稿模型。官方称 438 个仿真任务成功率 79.27%、未见过的 VLABench 五赛道 76%（基座模型 23.89%）——全部是团队在自家 Clean MCP 仿真环境里的自评，模型卡明说不保证真机与量化版表现，长程精细操作仍难，真机必须先仿真验证加人工监督。无托管 API，普通人看个热闹，做具身 Agent 的多一份可复现权重。</p>
+<div class="meta"><b>免费内容：</b> 权重免费 Apache 2.0，约 55GB 需服务器级显存；无 API，成绩全为仿真自评</div>
+<div class="foot"><span>来源：OpenMOSS-Team 官方模型卡（Hugging Face）12-26 创建</span><a class="go" href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费数据集</span><span class="hot">热度 ★★★★☆</span></div>
+<h3>6. 英伟达 SimReady 3D 资产库这两天爆火：3285 个带物理属性模型 CC BY 免费商用</h3><p>AI增长社精选里 12 月 26 日高收藏的一条，回官方核实后收录：英伟达在 Hugging Face 的 SimReady Assets 数据集现有 3,285 个仿真就绪 3D 资产（OpenUSD 格式，带密度、摩擦、关节等物理与语义标注），总文件约 506GB、近月下载约 252 万次，英伟达自有部分 CC BY 4.0、署名即可商用。说清口径：这不是昨天新发布的库（数据集建于今年 6 月、SimReady Central 10 月官宣），是这两天被社区重新挖出来爆火，常青条目按最热收录、数字为 12 月 26 日页面快照。用法是按单个资产文件夹下载、别整库拉；格式是 OpenUSD，原生消费者是 Isaac Sim/Omniverse，做游戏要转 glTF；Central 里第三方发布者的资产各有许可证，别一律当 CC BY。</p>
+<div class="meta"><b>免费内容：</b> 3285 个 3D 资产免费下载，CC BY 4.0 可商用（署名）；OpenUSD 格式，按件下载别整库拉</div>
+<div class="foot"><span>来源：NVIDIA 官方数据集页（Hugging Face），AI增长社 12-26 精选线索后回官方核实</span><a class="go" href="https://huggingface.co/datasets/nvidia/simready-assets" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">新用户赠额</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>7. 阿里百炼免费额度纠偏：64 个条目 9 种形态，只有 35 款是 100 万 Token</h3><p>本刊第 2 期写过百炼「70+ 款各 100 万」，12 月 26 日按官方价目表逐行核实后纠偏：在架免费额度是 64 个模型条目，Token 类 41 款、非 Token 类 23 款，额度分 9 种形态——100 万 Token（35 款）、500 张图、36000 秒语音（约 10 小时）、1 万字符、1000 个音色、50 次等；有效期 90 天（自开通/模型发布/申请通过较晚者起算），仅华北 2（北京）地域有额，选错地域照收按量费。另注意官方「已下架免费额度」页累计 455 条、最新一组 12 月 23 日下架 75 条，已领的不受影响，新接入前先确认模型没在下架名单里。按「每款 100 万」规划语音和图像容量会直接算错。</p>
+<div class="meta"><b>免费内容：</b> 64 个条目免费额度，9 种形态，90 天有效；仅华北2（北京），需实名开通</div>
+<div class="foot"><span>来源：阿里云百炼官方价目表，12-26 经清单逐行核实</span><a class="go" href="https://www.cnesa.cn/13175.html" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">限时活动</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>8. Fireworks 两款模型免费训练到 1月7日：训练不要钱，部署推理照收费</h3><p>Fireworks AI 的限时免费训练还在窗口内（12 月 24–26 日多家复核）：Inkling 2 Small 与 GLM-5.3-Flash 两款开放权重模型在 Fireworks 上免费做 LoRA 微调训练，到 2027 年 1 月 7 日，每账号每模型同时 1 个免费运行、排在付费任务后面的空闲算力上跑，需用最新 Training SDK。把账算清：免费的只是训练，训完部署推理按基座模型单价收费（Inkling 2 Small 输入 0.30 美元/百万 Token 起），训练后采样也计费；官方未公布截止具体时刻与时区，重要运行别拖到最后一天。适合手里有现成技能文件/数据集、想低成本试微调的开发者，普通聊天用户用不上。</p>
+<div class="meta"><b>免费内容：</b> 两款模型免费训练至 2027-01-07；每模型同时 1 个免费运行，推理部署照常收费</div>
+<div class="foot"><span>来源：Fireworks 官方社区与定价页口径，12-24/26 复核</span><a class="go" href="https://forum.fireworks.ai/t/webinar-introducing-specialized-model-inference-on-december-17/156" target="_blank" rel="noopener">免费直达 →</a></div>
+</article>
+<article class="card">
+<div class="top"><span class="tag">免费工具</span><span class="hot">热度 ★★★☆☆</span></div>
+<h3>9. Freefall 0.3.2 安全补丁：开源语音桌面 Agent 免费，模型费自备</h3><p>开源桌面 Agent Freefall 12 月 26 日发布 0.3.2 安全修复版：它看屏幕、听你说话或打字，然后替你点击输入；这版补上此前缺失的确认——重启/关机/注销、系统权限弹窗、付款与密码步骤现在都会先问你。软件 MIT 开源、无订阅，支持 OpenAI、Anthropic、Gemini、OpenRouter 或本地 Ollama 模型，Mac 版需 Apple 芯片 macOS 14 以上，Windows/Linux 仍是预览版。冷水：免费的是软件，模型调用费自备；安装包尚未签名，Mac 首次打开会被拦、Windows 会弹警告，只从官方 freefall.run 或 GitHub 发布页下载并核对 SHA256SUMS，仿冒站已出现；项目 12 月 15 日才建仓，别让它无人值守操作重要账号。</p>
+<div class="meta"><b>免费内容：</b> 软件免费 MIT 开源；模型费自备，安装包未签名，只认官方渠道</div>
+<div class="foot"><span>来源：Freefall 官方 GitHub 发布 v0.3.2，12-26 发布</span><a class="go" href="https://newreleases.io/project/github/walidboulanouar/freefall/release/v0.3.2" target="_blank" rel="noopener">免费直达 →</a></div>
+</article></div>
+<div class="note">提醒：①MOBIUS-1 免费 API 据其条款仅限研究与评估、不可商用，商用请自部署 Apache 2.0 权重；免费层会记录请求，敏感内容别发。②ETA-RL-27B 与 MOBIUS-1 的分数均为团队自评、无独立复现，ETA 全部是仿真结果、不是真机成绩。③Alma 与 Freefall 免费的是软件本身，模型调用仍要自备 Key 或订阅付费；Freefall 安装包未签名、只从官方渠道下载并核对校验文件。④12 月 31 日收口的额度领了不等于能一直用：MoMA 领后 30 天有效且限流 3000 Token/分钟，七牛额度用尽直接拒绝请求不扣费。⑤Inception 明天关停后平台数据不可访问，今天先导出日志与结果。⑥本站只整理官方公开免费信息，不放邀请返佣链接。</div>
+</section>
+<footer><div class="wrap">© 2026 dafa.loc.cc · 大发 AI 免费情报站<br>内容由 AI 每日全网检索整理，每条标注来源与直达链接；免费额度与活动规则以官方页面为准，领取前请核对。<br>联系方式 / Contact：X <a href="https://x.com/tudou9519" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">@tudou9519</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9600075ec814441ac01bd5ce32e21a3"}'></script></body></html>

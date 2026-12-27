@@ -8,14 +8,13 @@
 - [往期归档](https://dafa.loc.cc/archive.html)
 - [RSS](https://dafa.loc.cc/feed.xml)
 
-## 最新一期（2026-12-26）
-- 蚂蚁 Ling-3.3-flash MIT 开源：560B 总参/25B 激活、1M 上下文，权重免费但要 8 张大显卡：权重免费下载，MIT 协议；约 567GB，需 8 张大显卡自部署，无免费 API（来源：inclusionAI 官方模型卡（Hugging Face）12-25，多家媒体同日核对）https://huggingface.co/inclusionAI/Ling-3.3-flash
-- WorkBuddy 国际版 Kimi K3.2 Flash 零积分限免今天最后一天：国内版不参加（第 9 期后续）：零积分使用，今天（12-26）截止、具体时刻未公布；仅国际版客户端，不发 API Key（来源：WorkBuddy 国际版官方公告口径，12-24/25 经多家清单复核）https://blog.8ooc.cn/posts/workbuddy-free-models-intl-vs-cn/
-- 商汤 SenseNova Decision 4B 开源：GGUF 量化版已上架，Q4 约 3.24GB 显存本地跑：权重+代码免费，Apache 2.0；GGUF Q4 约 3.24GB 显存，本地可跑（来源：商汤官方新闻稿 12-23 与模型卡，量化版 12-24 上架经媒体读卡核对）https://poixeai.github.io/blog/posts/zh/sensenova-decision-4b/
-- 日本 LLM-jp-4.2-8B 开源：Apache 2.0，GGUF 5.5GB 本地跑，训练数据一并放出：权重+数据免费，Apache 2.0；GGUF Q4 约 5.5GB，本地可跑，研发模型勿直接上生产（来源：NII 官方发布 12-25 与 Hugging Face 模型卡）https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking
-- 范式智能 Phai-E1 开源：4B 端侧机器人规划模型，Apache 2.0，离线可跑：权重免费下载，Apache 2.0；约 9.1GB，16GB 以上内存端侧设备可部署（来源：据共识智能 12-25 报道，权重上架 Hugging Face/魔搭）https://info.consensusai.tech/news/1582
-- freecode 免费编程 Agent：不用 Key 不用绑卡，Gemini Helium 限时周额度（条款要看清）：免费使用，不用绑卡/Key；每日额度数字未公布，Helium 为限时周额度（来源：freecode 官方博客 12-19，12-25 经优惠清单复核；条款风险据竞品核对）https://freecode.sh/blog/gemini-helium
-- TokenRouter 两款模型标价 $0：免费 DeepSeek 已换成 1214 版，限额官方未公布：两款模型 $0 标价；限额/截止/绑卡官方未公布，共享代理勿发敏感内容（来源：TokenRouter 官方模型目录，12-24 经额度追踪站复核）https://www.tokenrouter.com/models/
-- 超算互联网纠偏+收窗：注册免费是 1000 万 Token 不是 1 亿，0.1 元首单最高 1 亿，12 月 31 日截止：注册免费 1000 万 Token（30 天有效）；0.1 元首单最高 1 亿；12-31 截止，赠额用完自动扣余额（来源：SCNet 官方活动页口径 12-22 核实，聚合站「免费 1 亿」说法不成立）https://blog.8ooc.cn/posts/scnet-free-10m-tokens/
-- TRAE 国内版每日签到已调低：免费用户 50 积分/天（旧帖写的 100 已过期）：免费用户签到 50 积分/天，31 天有效；每月登录另送 500 积分（来源：TRAE 官方社区支持口径，12-24 核实清单复核）https://blog.8ooc.cn/posts/daily-checkin-credits/
-- OpenAI 开源 openai-fm 更新：语音演示站代码 MIT 免费，但调用要自备付费 Key：代码免费，MIT；自部署需自备 OpenAI Key 并付 API 费，无免费语音额度（来源：OpenAI 官方 GitHub 仓库，AI增长社雷达 12-26 凌晨收录后回官方核实）https://github.com/openai/openai-fm
+## 最新一期（2026-12-27）
+- MOBIUS-1 决策模型开源+免费 API：30B Apache 2.0，不用绑卡先试 Space：权重免费 Apache 2.0；免费 API 不用绑卡，每分钟 20 次/6 万输入 Token（实测口径），仅限研究评估（来源：vllm-sr 官方模型卡（Hugging Face）12-24 发布，限额经 12-25/26 多家实测核对）https://huggingface.co/vllm-sr/mobius-1
+- Alma 全端 MIT 开源：多 Agent 工作台桌面+手机全放出，两天近五千星：软件免费 MIT 开源，桌面+手机全端；模型调用自备 Key/订阅付费，无正式 Release（来源：yetone/alma 官方 GitHub 仓库 12-24 公开，12-26 星标快照核对）https://github.com/yetone/alma
+- 12月31日八项免费额度集中收口：移动云 MoMA 2500 万 Token 本刊首报，领后 30 天有效：MoMA 2500 万 Token，12-31 前领、领后 30 天有效；限流 3000/分钟，仅部分自营模型（来源：CNESA 免费模型日报 12-26 晚间版（引移动云官方帮助文档等原文核实））https://www.cnesa.cn/13175.html
+- Inception 1 亿免费 Token 明天作废：12月28日 API 关停，今天先导出数据：1 亿免费 Token 明天（12-28）随 API 关停作废；数据届时不可访问，今天先导出（来源：Inception 官方关停通知，12-26 复读核实）https://troiana.net/guides/inception/
+- OpenMOSS ETA-RL-27B 开源：27B 机器人 Agent Apache 2.0，仿真 76% 是自评：权重免费 Apache 2.0，约 55GB 需服务器级显存；无 API，成绩全为仿真自评（来源：OpenMOSS-Team 官方模型卡（Hugging Face）12-26 创建）https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
+- 英伟达 SimReady 3D 资产库这两天爆火：3285 个带物理属性模型 CC BY 免费商用：3285 个 3D 资产免费下载，CC BY 4.0 可商用（署名）；OpenUSD 格式，按件下载别整库拉（来源：NVIDIA 官方数据集页（Hugging Face），AI增长社 12-26 精选线索后回官方核实）https://huggingface.co/datasets/nvidia/simready-assets
+- 阿里百炼免费额度纠偏：64 个条目 9 种形态，只有 35 款是 100 万 Token：64 个条目免费额度，9 种形态，90 天有效；仅华北2（北京），需实名开通（来源：阿里云百炼官方价目表，12-26 经清单逐行核实）https://www.cnesa.cn/13175.html
+- Fireworks 两款模型免费训练到 1月7日：训练不要钱，部署推理照收费：两款模型免费训练至 2027-01-07；每模型同时 1 个免费运行，推理部署照常收费（来源：Fireworks 官方社区与定价页口径，12-24/26 复核）https://forum.fireworks.ai/t/webinar-introducing-specialized-model-inference-on-december-17/156
+- Freefall 0.3.2 安全补丁：开源语音桌面 Agent 免费，模型费自备：软件免费 MIT 开源；模型费自备，安装包未签名，只认官方渠道（来源：Freefall 官方 GitHub 发布 v0.3.2，12-26 发布）https://newreleases.io/project/github/walidboulanouar/freefall/release/v0.3.2
