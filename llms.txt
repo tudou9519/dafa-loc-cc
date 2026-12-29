@@ -8,14 +8,14 @@
 - [往期归档](https://dafa.loc.cc/archive.html)
 - [RSS](https://dafa.loc.cc/feed.xml)
 
-## 最新一期（2026-12-28）
-- 小红书 Dots API 当前免费体验：512K 多模态模型不用绑卡，恢复收费前会提前告知：当前免费体验暂不收费，截止未公布；不用绑卡，单 Key 60 RPM / 150 万 TPM（来源：Dots 官方接口文档 12-27 核实（经多家实测转述核对））https://dots.ai/platform/docs
-- Codex 第三次圣诞重置今早应到账：连送三天，付费用户先看用量页确认：第三次重置宣布 12-27 16:00 PST 前（北京时间今早 8 点前）；自动到账不叠加，覆盖套餐以用量页为准（来源：OpenAI Codex 负责人 Tibo 的 X 帖（12-26），多家 12-27 核对转述）https://aitoolsthisweek.com/codex-usage-reset
-- 蚂蚁 Uni-Merge 十合一开源：10 个专家模型免训练合并，Apache 2.0 带官方 GGUF：权重与工具免费 Apache 2.0；Q4_K_M 约 44GB，分数为团队自评（来源：inclusionAI 官方 Hugging Face 模型卡与 GitHub，12-27 发布）https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1-GGUF
-- 微软 MoGe-4D 权重放出：普通视频重建动态 3D，免费下载但禁止商用、代码未放：权重免费下载 CC BY-NC 4.0（禁商用），约 2.5GB；代码与数据未放出（来源：微软官方 Hugging Face 模型卡，12-27 发布）https://huggingface.co/microsoft/MoGe-4D
-- Replit Pro 免费两个月到 12月31日：不用绑卡，但只限合格企业邮箱新注册：Pro 免费 2 个月不用绑卡，12-31 23:59 PST 截止；仅合格企业邮箱新注册（来源：Replit 官方节日活动页，12-27 复读核实）https://replit.com/holiday-promo-2026
-- Fish Audio 语音两模型在 Vercel 网关免费到 12月31日：合成与转写都零价：两模型零价到 12-31，需 Vercel AI Gateway Key；免费端点版更慢无保障（来源：Vercel 官方更新日志（12-02 发布，12-27 复读核实））https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free
-- WorkBuddy 国际版 DeepSeek V4.1 Flash 免费到 12月31日：零积分，国内版不参加：国际版内零积分到 12-31，不用绑卡；国内版不参加，上限与时区官方未公布（来源：WorkBuddy 国际版官方 X 宣布（12-14），12-26/27 复核）https://rewardvane.com/news/55823fe5-3e9e-49e2-8ecd-03cd63c541f6
-- 顺德算力体验券个人 5000 万词元：政府发额度先领先得，材料口径先问清再申：个人 5000 万词元先领先得，限申一次；需近 7 天用量截图，属地口径先咨询（来源：顺德区政务平台「算力体验券」栏目，12-24 核实）https://sjysst.shunde.gov.cn/page/modelService/index.html
-- 蚂蚁数科 Token Plan 新客免费版 1000 Credit：约 2000 次对话或 48 张图：新客 1000 Credit 限领一次；须用 Token Plan 专属 Key，认准 0 元免费版（来源：蚂蚁数科 DTMaaS 官方套餐页，12-27 核实（经额度清单转述））https://tiennm99.github.io/penny-pincher-provider/provider/ant-digital/
-- Prompt Finder 免费上线：浏览器本地语义搜 3800+ 提示词，查询不出本机：完全免费零注册，本地搜索不上传查询；首次下载约 5MB（来源：Show HN 发布帖（12-27）与工具页核对）https://aiservicesindex.com/tools/prompt-finder
+## 最新一期（2026-12-29）
+- 阶跃 Step Code Desktop 上线：打开应用领限量免费额度，不用订阅：限量免费额度不用订阅，数量与截止官方未公布；仅桌面端内使用（来源：StepFun 官方 X 宣布（12-28 22:52 北京时间），多家同日核对）http://platform.stepfun.ai/step-code
+- Inferaft DeepSeek 每天 1000 万 Token 免费到 1月8日：谷歌登录不用绑卡，前 2.5 万工作区：每天 1000 万 Token 至 2027-01-08，5 小时上限 400 万；谷歌登录不用绑卡，前 2.5 万工作区（来源：Inferaft 官方定价页，12-28 核实）https://inferaft.com/llms.txt
+- Sybil 全模型免费只剩 3 天：到 1月1日上午 9 点（太平洋时间），之后没有免费档：全模型免费至 2027-01-01 09:00 PT，之后无免费档；免费请求可能被存储（来源：Sybil 官方定价页与隐私条款，12-27/28 核实；目录缩水据 12-28 清单）https://cybereggs.net/en/stations/sybil-free-preview-20261226/
+- Perplexity 付费用户两模型免扣额度到 1月31日，另有 1000 美元节日额度 1月2日过期：付费用户主模型免扣至 2027-01-31；10 万节日 credits 至 01-02 23:59 PT 过期（来源：Perplexity 官方宣布（12-27）与 12-28 更新的计费指南，经多家核对）https://fluxaivory.com/ai-briefing-20261228-18h-perplexity-free-deepseek-ergo/
+- MAGI-2 482B 音视频权重放出：免费下载但严禁商用，要 8 张 240GB 显卡：权重免费下载，仅限非商用；商用需书面许可，推理需 8×240GB 显卡（来源：Sand AI 官方模型卡与许可证，12-28 发布）https://tsnmedia.org/sand-ai-magi-2-weights-licence/
+- AMD 中国站 Token Factory 每日免费 API：DeepSeek、Qwen4、GLM 都在，d3 模型 12月31日退役：每日免费点数零点重置，数额因账户而异；仅限开发评估，禁生产与转售（来源：AMD 官方 Token Factory 控制台与文档，12-28 核实）https://developer.amd.com.cn/radeon/tokenfactory
+- Munito AI 免费档每天每模型 100 万–400 万 Token：要验手机号，闲置算力可能 503：每模型每天 100 万–400 万 Token，不用绑卡需验手机号；闲置算力可能 503（来源：Munito 官方限流文档，12-28 核实）https://munito.ai/pricing
+- Liquid AI 新工作区送 2 美元试用额度：不用绑卡，364 天有效：一次性 2 美元额度，364 天有效，不用绑卡；无长期免费层（来源：Liquid AI 官方计费文档与定价页，12-28 核实）https://docs.liquid.ai/api/guides/billing
+- OpenRouter 免费模型名单 12月28日版：14 个 :free 模型，GLM 5.3 与 Particle-1 都在：14 个 :free 模型，每天 50 次（买过 10 美元额度后 1000 次），每分钟 20 次（来源：OpenRouter 官方模型 API，12-28 多家清点核对）https://cheapintel.com/blog/openrouter-free-models
+- AI Engineering from Scratch 542 节免费课昨天冲上 Product Hunt 第 2：MIT 开源，含中文：542 节课完全免费 MIT 开源，含中文，不用注册，无证书（来源：Product Hunt 12-28 榜单与官方仓库核对）https://www.producthunt.com/p/ai-engineering-from-scratch/ai-engineering-from-scratch
