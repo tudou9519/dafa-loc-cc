@@ -8,14 +8,15 @@
 - [往期归档](https://dafa.loc.cc/archive.html)
 - [RSS](https://dafa.loc.cc/feed.xml)
 
-## 最新一期（2026-12-29）
-- 阶跃 Step Code Desktop 上线：打开应用领限量免费额度，不用订阅：限量免费额度不用订阅，数量与截止官方未公布；仅桌面端内使用（来源：StepFun 官方 X 宣布（12-28 22:52 北京时间），多家同日核对）http://platform.stepfun.ai/step-code
-- Inferaft DeepSeek 每天 1000 万 Token 免费到 1月8日：谷歌登录不用绑卡，前 2.5 万工作区：每天 1000 万 Token 至 2027-01-08，5 小时上限 400 万；谷歌登录不用绑卡，前 2.5 万工作区（来源：Inferaft 官方定价页，12-28 核实）https://inferaft.com/llms.txt
-- Sybil 全模型免费只剩 3 天：到 1月1日上午 9 点（太平洋时间），之后没有免费档：全模型免费至 2027-01-01 09:00 PT，之后无免费档；免费请求可能被存储（来源：Sybil 官方定价页与隐私条款，12-27/28 核实；目录缩水据 12-28 清单）https://cybereggs.net/en/stations/sybil-free-preview-20261226/
-- Perplexity 付费用户两模型免扣额度到 1月31日，另有 1000 美元节日额度 1月2日过期：付费用户主模型免扣至 2027-01-31；10 万节日 credits 至 01-02 23:59 PT 过期（来源：Perplexity 官方宣布（12-27）与 12-28 更新的计费指南，经多家核对）https://fluxaivory.com/ai-briefing-20261228-18h-perplexity-free-deepseek-ergo/
-- MAGI-2 482B 音视频权重放出：免费下载但严禁商用，要 8 张 240GB 显卡：权重免费下载，仅限非商用；商用需书面许可，推理需 8×240GB 显卡（来源：Sand AI 官方模型卡与许可证，12-28 发布）https://tsnmedia.org/sand-ai-magi-2-weights-licence/
-- AMD 中国站 Token Factory 每日免费 API：DeepSeek、Qwen4、GLM 都在，d3 模型 12月31日退役：每日免费点数零点重置，数额因账户而异；仅限开发评估，禁生产与转售（来源：AMD 官方 Token Factory 控制台与文档，12-28 核实）https://developer.amd.com.cn/radeon/tokenfactory
-- Munito AI 免费档每天每模型 100 万–400 万 Token：要验手机号，闲置算力可能 503：每模型每天 100 万–400 万 Token，不用绑卡需验手机号；闲置算力可能 503（来源：Munito 官方限流文档，12-28 核实）https://munito.ai/pricing
-- Liquid AI 新工作区送 2 美元试用额度：不用绑卡，364 天有效：一次性 2 美元额度，364 天有效，不用绑卡；无长期免费层（来源：Liquid AI 官方计费文档与定价页，12-28 核实）https://docs.liquid.ai/api/guides/billing
-- OpenRouter 免费模型名单 12月28日版：14 个 :free 模型，GLM 5.3 与 Particle-1 都在：14 个 :free 模型，每天 50 次（买过 10 美元额度后 1000 次），每分钟 20 次（来源：OpenRouter 官方模型 API，12-28 多家清点核对）https://cheapintel.com/blog/openrouter-free-models
-- AI Engineering from Scratch 542 节免费课昨天冲上 Product Hunt 第 2：MIT 开源，含中文：542 节课完全免费 MIT 开源，含中文，不用注册，无证书（来源：Product Hunt 12-28 榜单与官方仓库核对）https://www.producthunt.com/p/ai-engineering-from-scratch/ai-engineering-from-scratch
+## 最新一期（2026-12-30）
+- MiniCPM-o 5.5 权重开源：35B 边看边听边说话还能调工具，Apache 2.0 可商用：权重免费下载，Apache 2.0 可商用；完整版约72GB，实时用需大显存显卡（来源：OpenBMB 官方 GitHub 12-29 公告，多家同日核对权重仓库）https://github.com/OpenBMB/MiniCPM-o
+- 蚂蚁 LLaDA3.0-Live 开源：中英全双工语音边听边说，权重许可证要看清：权重免费下载约22.1GB；需24GB+显存，语音合成权重许可证未明示（来源：蚂蚁官方发布与 Hugging Face 仓库，12-29 多家核对）https://huggingface.co/inclusionAI/LLaDA3.0-Live
+- Antigravity 全员再次重置 Gemini 额度：免费用户也有，每周刷新时间不变：全员 Gemini 额度重置，不改每周刷新时间；仅 Antigravity 内 Gemini 模型（来源：Antigravity 负责人官方 X 宣布（12-29 05:11 北京时间），多家同日核对）https://sysnote.net/news/google-resets-antigravity-gemini-quota-again-on-december-28-varun-mohan-s-second
+- Codex 第四轮重置昨天到账、今天还有一轮；MiniMax 订阅用户昨天也重置：Codex 今天还有一轮重置（时间档位未公布）；MiniMax 订阅用户已重置（来源：Codex 与 MiniMax 团队官方 X 原帖，12-29 核实）https://blog.8ooc.cn/posts/quota-reset-monitor/
+- AlphaBrain 2.0 权重放出：机器人模型能下载，但没附权重许可证：两套18.83GB预览权重免费下载；权重许可证缺失，不可默认商用（来源：智平方12-29发布与 arXiv 技术报告；许可证情况据12-29仓库核查）https://huggingface.co/AlphaBrain2/RoboTwin
+- KlearData 昨天上线：每月1000免费积分查电商与社交数据，不用绑卡：每月1000免费积分自然月重置，不用绑卡；10次/分钟、1并发（来源：KlearData 官方定价页与 Product Hunt 12-29 上线页）https://kleardata.ai/pricing
+- Runta 新账号送50美元云运行额度：不用绑卡，跑智能体沙箱够用一阵：一次性50美元额度不用绑卡；只抵按量费，暂停仍计内存磁盘费（来源：Runta 官方定价页与服务条款，12-29 核实）https://runta.com/pricing/
+- Logits 创业计划：最低档1000美元免费推理额度起，要审核还要绑卡：Build档1000美元免费+最高4000美元匹配；申请审核、需绑卡，6个月过期（来源：Logits 官方创业计划页，经12-29多家额度索引核对）https://that.promo/changes?kind=new
+- Cartesia 创业补助：通过审核免费一年 Scale 语音套餐，每月800万积分：免费12个月Scale：每月800万语音积分+299美元Agent额度；需审核，期满转付费（来源：Cartesia 官方创业补助页，12-29 核实）https://www.cartesia.ai/startups
+- Shotstack 新账号10免费积分：约10分钟无水印视频，30天内用完：10免费积分不用绑卡，30天过期；约10分钟无水印视频（来源：Shotstack 官方定价页，12-29 核实）https://shotstack.io/pricing/
+- Xpectrum AI 注册送10美元额度：不用绑卡，多智能体应用按次计费：注册送10美元不用绑卡；之后0.001美元/次执行，模型费另算（来源：Xpectrum AI 官方定价页，12-29 核实）https://xpectrum.dev/pricing
