@@ -8,15 +8,12 @@
 - [往期归档](https://dafa.loc.cc/archive.html)
 - [RSS](https://dafa.loc.cc/feed.xml)
 
-## 最新一期（2026-12-30）
-- MiniCPM-o 5.5 权重开源：35B 边看边听边说话还能调工具，Apache 2.0 可商用：权重免费下载，Apache 2.0 可商用；完整版约72GB，实时用需大显存显卡（来源：OpenBMB 官方 GitHub 12-29 公告，多家同日核对权重仓库）https://github.com/OpenBMB/MiniCPM-o
-- 蚂蚁 LLaDA3.0-Live 开源：中英全双工语音边听边说，权重许可证要看清：权重免费下载约22.1GB；需24GB+显存，语音合成权重许可证未明示（来源：蚂蚁官方发布与 Hugging Face 仓库，12-29 多家核对）https://huggingface.co/inclusionAI/LLaDA3.0-Live
-- Antigravity 全员再次重置 Gemini 额度：免费用户也有，每周刷新时间不变：全员 Gemini 额度重置，不改每周刷新时间；仅 Antigravity 内 Gemini 模型（来源：Antigravity 负责人官方 X 宣布（12-29 05:11 北京时间），多家同日核对）https://sysnote.net/news/google-resets-antigravity-gemini-quota-again-on-december-28-varun-mohan-s-second
-- Codex 第四轮重置昨天到账、今天还有一轮；MiniMax 订阅用户昨天也重置：Codex 今天还有一轮重置（时间档位未公布）；MiniMax 订阅用户已重置（来源：Codex 与 MiniMax 团队官方 X 原帖，12-29 核实）https://blog.8ooc.cn/posts/quota-reset-monitor/
-- AlphaBrain 2.0 权重放出：机器人模型能下载，但没附权重许可证：两套18.83GB预览权重免费下载；权重许可证缺失，不可默认商用（来源：智平方12-29发布与 arXiv 技术报告；许可证情况据12-29仓库核查）https://huggingface.co/AlphaBrain2/RoboTwin
-- KlearData 昨天上线：每月1000免费积分查电商与社交数据，不用绑卡：每月1000免费积分自然月重置，不用绑卡；10次/分钟、1并发（来源：KlearData 官方定价页与 Product Hunt 12-29 上线页）https://kleardata.ai/pricing
-- Runta 新账号送50美元云运行额度：不用绑卡，跑智能体沙箱够用一阵：一次性50美元额度不用绑卡；只抵按量费，暂停仍计内存磁盘费（来源：Runta 官方定价页与服务条款，12-29 核实）https://runta.com/pricing/
-- Logits 创业计划：最低档1000美元免费推理额度起，要审核还要绑卡：Build档1000美元免费+最高4000美元匹配；申请审核、需绑卡，6个月过期（来源：Logits 官方创业计划页，经12-29多家额度索引核对）https://that.promo/changes?kind=new
-- Cartesia 创业补助：通过审核免费一年 Scale 语音套餐，每月800万积分：免费12个月Scale：每月800万语音积分+299美元Agent额度；需审核，期满转付费（来源：Cartesia 官方创业补助页，12-29 核实）https://www.cartesia.ai/startups
-- Shotstack 新账号10免费积分：约10分钟无水印视频，30天内用完：10免费积分不用绑卡，30天过期；约10分钟无水印视频（来源：Shotstack 官方定价页，12-29 核实）https://shotstack.io/pricing/
-- Xpectrum AI 注册送10美元额度：不用绑卡，多智能体应用按次计费：注册送10美元不用绑卡；之后0.001美元/次执行，模型费另算（来源：Xpectrum AI 官方定价页，12-29 核实）https://xpectrum.dev/pricing
+## 最新一期（2026-12-31）
+- Adaption 新账号送 1000 美元额度：不用绑卡，可调 DeepSeek/GLM/Qwen 还能训模型：新账号 1000 美元平台额度，不用绑卡；免费档成果禁商用、导出默认公开（来源：Adaption 官方 12-29 宣布，12-30 多家实测到账核对）https://adaptionlabs.ai
+- Telegram TinyASR 改 Apache 2.0：34MB 离线语音转文字，闭源应用也能商用：权重与代码免费下载，Apache 2.0 可商用；单语言包约34MB，离线运行（来源：TelegramMessenger Hugging Face 模型卡与 GitHub 仓库，12-29 许可证变更、12-30 核对）https://github.com/dkaraush/tinyasr
+- mili-tts 中文语音合成开源：单音色 5.1MB，浏览器离线朗读，Apache 2.0：免费下载，Apache 2.0 可商用；单音色5.1MB，中英混排弱（来源：kevinzhow 官方 GitHub 仓库，12-30 核对）https://github.com/kevinzhow/mili-tts
+- Codex 第五次节日重置昨天到账，官方明说「近期最后一次」：自动重置已到账，近期不再连送；覆盖档位以用量页为准（来源：OpenAI Codex 负责人 X 原帖 12-30，多家重置追踪核对）https://gpt-resets.com/
+- Kimi 生命科学套件昨天上线：20 个科研技能 + 10 多个生物医学数据库，套件不单独收费：套件不单独收费，用量按现有 Kimi 套餐；早期版本需复核结论（来源：月之暗面官方博客 12-30）https://www.kimi.com/news/open-model-for-science
+- SambaNova 免费档已结束：没绑支付方式直接报 402，免费备胎赶紧换：免费档终止，需绑支付方式+预购额度；模型均为 Preview（来源：SambaNova 官方限速文档 12-28 更新，12-30 核对）https://docs.sambanova.ai/docs/en/models/rate-limits
+- Blockworks 送 100 美元 API/MCP 额度：不用绑卡，30 天内用完，适合查币圈数据：100美元额度不用绑卡，领取后30天过期；用完转销售跟进（来源：Blockworks 官方领取页，12-30 复核（活动11月已开））https://app.blockworks.com/claim
+- 今天截止清单：七牛、TokenHub、微信小程序、Replit Pro 等一批免费活动12月31日收口：多项活动12月31日截止，时区口径各异；已领额度有效期看各平台（来源：12-30 核实清单汇总，细节以各官方页为准）https://blog.8ooc.cn/posts/free-offers-current/
