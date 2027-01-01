@@ -8,12 +8,13 @@
 - [往期归档](https://dafa.loc.cc/archive.html)
 - [RSS](https://dafa.loc.cc/feed.xml)
 
-## 最新一期（2026-12-31）
-- Adaption 新账号送 1000 美元额度：不用绑卡，可调 DeepSeek/GLM/Qwen 还能训模型：新账号 1000 美元平台额度，不用绑卡；免费档成果禁商用、导出默认公开（来源：Adaption 官方 12-29 宣布，12-30 多家实测到账核对）https://adaptionlabs.ai
-- Telegram TinyASR 改 Apache 2.0：34MB 离线语音转文字，闭源应用也能商用：权重与代码免费下载，Apache 2.0 可商用；单语言包约34MB，离线运行（来源：TelegramMessenger Hugging Face 模型卡与 GitHub 仓库，12-29 许可证变更、12-30 核对）https://github.com/dkaraush/tinyasr
-- mili-tts 中文语音合成开源：单音色 5.1MB，浏览器离线朗读，Apache 2.0：免费下载，Apache 2.0 可商用；单音色5.1MB，中英混排弱（来源：kevinzhow 官方 GitHub 仓库，12-30 核对）https://github.com/kevinzhow/mili-tts
-- Codex 第五次节日重置昨天到账，官方明说「近期最后一次」：自动重置已到账，近期不再连送；覆盖档位以用量页为准（来源：OpenAI Codex 负责人 X 原帖 12-30，多家重置追踪核对）https://gpt-resets.com/
-- Kimi 生命科学套件昨天上线：20 个科研技能 + 10 多个生物医学数据库，套件不单独收费：套件不单独收费，用量按现有 Kimi 套餐；早期版本需复核结论（来源：月之暗面官方博客 12-30）https://www.kimi.com/news/open-model-for-science
-- SambaNova 免费档已结束：没绑支付方式直接报 402，免费备胎赶紧换：免费档终止，需绑支付方式+预购额度；模型均为 Preview（来源：SambaNova 官方限速文档 12-28 更新，12-30 核对）https://docs.sambanova.ai/docs/en/models/rate-limits
-- Blockworks 送 100 美元 API/MCP 额度：不用绑卡，30 天内用完，适合查币圈数据：100美元额度不用绑卡，领取后30天过期；用完转销售跟进（来源：Blockworks 官方领取页，12-30 复核（活动11月已开））https://app.blockworks.com/claim
-- 今天截止清单：七牛、TokenHub、微信小程序、Replit Pro 等一批免费活动12月31日收口：多项活动12月31日截止，时区口径各异；已领额度有效期看各平台（来源：12-30 核实清单汇总，细节以各官方页为准）https://blog.8ooc.cn/posts/free-offers-current/
+## 最新一期（2027-01-01）
+- WorkBuddy 新增两模型限免到 1 月 14 日：DeepSeek 与 GLM 每天送免费额度，个人版可用：客户端内限免至1月14日，每日额度官方未公布数字；混元限免至1月31日（来源：IT之家 12-31 报道腾讯 WorkBuddy 官方宣布，多家核对）https://www.ithome.com/1/050/193.htm
+- Codex 又加一轮重置：定在北京时间今天上午 9 点，昨天说的「近期最后一次」作废：已宣布定于北京时间1月1日9点，截稿时未确认到账；以用量页为准（来源：Codex 负责人 X 原帖经多家重置追踪站 12-31 记录核对）https://retroaitracker.com/news/2026-12
+- Sybil 全模型免费最后一天：北京时间 1 月 2 日凌晨 1 点结束，之后没有免费档：全模型免费至北京时间1月2日1点，之后无免费档；内容可能被存储（来源：Sybil 官方计费文档口径，12-29 社区追踪、12-31 复核）https://acp.dpdns.org/en/resources/sybil-free-models-api-bf57bc3c
+- River-1-Base 权重放出：2.66 万亿参数、4 人 60 天训完，下载 5.32TB 是基座不是聊天模型：权重免费下载，自有许可可商用但衍生须保留 River 命名；约5.32TB（来源：River AI 官方发布与 Hugging Face 模型卡 12-31，多家报道核对）https://runtimewire.com/article/river-ai-river-1-base-open-weights
+- 蚂蚁 LLaDA3.0-Air-Preview 开源：124B 视觉语言模型 MIT 许可，自称解码快 3.27 倍：权重免费，MIT 可商用；约233GiB，需四张显卡自部署，无托管 API（来源：inclusionAI Hugging Face 模型卡 12-30，12-31 多家报道核对）https://aiweekly.co/alerts/inclusionai-opens-124b-llada30-air-vlm-reports-327x-speedup
+- 中国电信 Xing4.1-Flash 开源：285B 参数 Apache 2.0，8192 张昇腾芯片训练：权重免费，Apache 2.0 可商用；约572GB，需约8张80GB显卡（来源：XingChen-AGI Hugging Face 模型卡 12-30，IT之家 12-31 报道核对）https://tsnmedia.org/xing4-1-flash-open-weights/
+- Agnes 3.1 双模型权重放出：Flash 是 Apache 2.0，Pro 许可证带条件，别混为一谈：权重免费下载；Flash Apache 2.0，Pro 为 Qwen 社区许可带商用条件（来源：Agnes AI Hugging Face 模型卡 12-31，多家报道核对）https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31
+- Render 送 15 美元云额度：兑换码 GITPUSH2027，1 月 3 日下午截止，要先绑卡：15美元云额度，码 GITPUSH2027，北京时间1月3日15:59截止；必须绑卡（来源：Render 官方博客 12-23，12-31 复核仍在架）https://render.com/blog/git-push-into-2027
+- Hyperset 免费到 1 月 4 日清晨：送 100 托管积分不用绑卡，但只有 Mac 版：免费+100积分至北京时间1月4日7:59，不用绑卡；仅 macOS（来源：Hyperset 官方活动页，12-31 复核）https://hypersetai.com/december
