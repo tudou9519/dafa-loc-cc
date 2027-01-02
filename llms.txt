@@ -8,13 +8,13 @@
 - [往期归档](https://dafa.loc.cc/archive.html)
 - [RSS](https://dafa.loc.cc/feed.xml)
 
-## 最新一期（2027-01-01）
-- WorkBuddy 新增两模型限免到 1 月 14 日：DeepSeek 与 GLM 每天送免费额度，个人版可用：客户端内限免至1月14日，每日额度官方未公布数字；混元限免至1月31日（来源：IT之家 12-31 报道腾讯 WorkBuddy 官方宣布，多家核对）https://www.ithome.com/1/050/193.htm
-- Codex 又加一轮重置：定在北京时间今天上午 9 点，昨天说的「近期最后一次」作废：已宣布定于北京时间1月1日9点，截稿时未确认到账；以用量页为准（来源：Codex 负责人 X 原帖经多家重置追踪站 12-31 记录核对）https://retroaitracker.com/news/2026-12
-- Sybil 全模型免费最后一天：北京时间 1 月 2 日凌晨 1 点结束，之后没有免费档：全模型免费至北京时间1月2日1点，之后无免费档；内容可能被存储（来源：Sybil 官方计费文档口径，12-29 社区追踪、12-31 复核）https://acp.dpdns.org/en/resources/sybil-free-models-api-bf57bc3c
-- River-1-Base 权重放出：2.66 万亿参数、4 人 60 天训完，下载 5.32TB 是基座不是聊天模型：权重免费下载，自有许可可商用但衍生须保留 River 命名；约5.32TB（来源：River AI 官方发布与 Hugging Face 模型卡 12-31，多家报道核对）https://runtimewire.com/article/river-ai-river-1-base-open-weights
-- 蚂蚁 LLaDA3.0-Air-Preview 开源：124B 视觉语言模型 MIT 许可，自称解码快 3.27 倍：权重免费，MIT 可商用；约233GiB，需四张显卡自部署，无托管 API（来源：inclusionAI Hugging Face 模型卡 12-30，12-31 多家报道核对）https://aiweekly.co/alerts/inclusionai-opens-124b-llada30-air-vlm-reports-327x-speedup
-- 中国电信 Xing4.1-Flash 开源：285B 参数 Apache 2.0，8192 张昇腾芯片训练：权重免费，Apache 2.0 可商用；约572GB，需约8张80GB显卡（来源：XingChen-AGI Hugging Face 模型卡 12-30，IT之家 12-31 报道核对）https://tsnmedia.org/xing4-1-flash-open-weights/
-- Agnes 3.1 双模型权重放出：Flash 是 Apache 2.0，Pro 许可证带条件，别混为一谈：权重免费下载；Flash Apache 2.0，Pro 为 Qwen 社区许可带商用条件（来源：Agnes AI Hugging Face 模型卡 12-31，多家报道核对）https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31
-- Render 送 15 美元云额度：兑换码 GITPUSH2027，1 月 3 日下午截止，要先绑卡：15美元云额度，码 GITPUSH2027，北京时间1月3日15:59截止；必须绑卡（来源：Render 官方博客 12-23，12-31 复核仍在架）https://render.com/blog/git-push-into-2027
-- Hyperset 免费到 1 月 4 日清晨：送 100 托管积分不用绑卡，但只有 Mac 版：免费+100积分至北京时间1月4日7:59，不用绑卡；仅 macOS（来源：Hyperset 官方活动页，12-31 复核）https://hypersetai.com/december
+## 最新一期（2027-01-02）
+- Perplexity Computer 送额度：免费号 25 美元、Pro/Max 50 美元，验 GitHub 账号领、不用绑卡：免费号25美元/Pro·Max 50美元，GitHub 账号须满90天；活动至1月31日，失效口径未公布（来源：Perplexity 官方12-31宣布，1-1多家核对）https://freeandcheapllm.com/blog/perplexity-computer-free-25-credits-github
+- ZCode 跨年再送 1 亿 GLM-5.4 Token：限量弹窗领，只能用到 1 月 4 日上午 9 点：1亿 GLM-5.4 Token，限量领、至1月4日9点失效；仅客户端 Start Plan（来源：ZCode 活动口径，1-1多家核对）https://yangmaoradar.loc.cc/deals/zcode-newyear-100m-glm54-jan1/
+- BosAgent 国内版送 10000 积分到 1 月 14 日：宣传约 1 亿 Token，换算口径对不上要打折看：10000积分至1月14日领、领后30天有效；仅国内版客户端内用，不导 Key（来源：开发者 V2EX 12-30原帖，1-1官网口径核对）https://us.v2ex.com/t/1268836
+- Codex 新年重置确认到账：昨天说的「未确认」已落地，看自己用量页别浪费 banked 重置：已确认1月1日北京时间9:10落地；覆盖套餐未公布，以用量页为准（来源：Codex 负责人原帖经追踪站1-1复核，OpenAI 帮助页口径）https://limitdigest.com/guides/codex-reset-new-year-2027/
+- Devin 给付费 ChatGPT 用户 200 美元云额度：1 月 3 日截止兑换，不用绑卡但模型吃你自己套餐：200美元云额度、30天有效，1月3日截止兑换；须付费 ChatGPT+GitHub，不用绑卡（来源：Devin 官方文档与定价页，12-30至1-1复核）https://docs.devin.ai/admin/billing/chatgpt
+- 蚂蚁 LingDT-Decision-Fast-1.1 开源：7.9B 小模型专做多选决策，权重在 Hugging Face 与 ModelScope：权重免费下载；许可证模型卡未注明，免费端点为1.0版（来源：蚂蚁 Ling 1-1发布，多家报道核对）https://theindependentai.com/news/2027-01-01/ant-ling-open-sources-fast-model
+- Meta Stem Fission 开源：把一首歌拆成四轨，MIT 许可，小版 1.8GB 约 4GB 显存能跑：代码权重免费，MIT 可商用；小版1.8GB、约4GB显存，无网页版（来源：Meta FAIR 官方仓库，12-31至1-1多家报道核对）https://www.stackinfive.com/edition/016
+- Arcee Neo 双基座开源：426B 与 206B、512K 上下文，OpenMDW 许可但都是基座不是聊天模型：权重免费下载，OpenMDW-1.1；基座模型，Flash 权重约852GB（来源：Arcee AI 官方1-1发布，多家报道核对）https://testedintelligence.com/arcee-neo-flash-neo-lite-open-models/
+- OpenRouter 免费模型清单 1 月 1 日核实：GLM 5.3、Nemotron 3 Ultra 等 13 款标免费，有限流：13款免费模型（1-1核实），有限流、可能随时下架；部分模型可能留存内容（来源：OpenRouter/Kilo 公开模型列表1-1读取，多家汇总核对）https://emergent.fm/free
